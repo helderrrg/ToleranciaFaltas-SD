@@ -1,0 +1,11 @@
+DEBUG:root:received {"id":0,"src":"c0","dest":"n0","body":{"type":"init","node_id":"n0","node_ids":["n0"],"msg_id":1}}
+INFO:root:node n0 initialized
+DEBUG:root:sending {"dest": "c0", "src": "n0", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":2,"src":"c2","dest":"n0","body":{"echo":"Please echo 18","type":"echo","msg_id":1}}
+WARNING:root:unknown message type echo
+DEBUG:root:received {"id":3,"src":"c3","dest":"n0","body":{"echo":"Please echo 76","type":"echo","msg_id":1}}
+WARNING:root:unknown message type echo
+DEBUG:root:received {"id":4,"src":"c4","dest":"n0","body":{"echo":"Please echo 37","type":"echo","msg_id":1}}
+WARNING:root:unknown message type echo
+DEBUG:root:received {"id":5,"src":"c5","dest":"n0","body":{"echo":"Please echo 73","type":"echo","msg_id":1}}
+WARNING:root:unknown message type echo

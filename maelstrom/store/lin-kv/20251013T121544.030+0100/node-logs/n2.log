@@ -1,0 +1,12 @@
+DEBUG:root:received {"id":0,"src":"c0","dest":"n2","body":{"type":"init","node_id":"n2","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n2 initialized
+DEBUG:root:sending {"dest": "c0", "src": "n2", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":16,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":28,"src":"c19","dest":"n2","body":{"key":0,"from":2,"to":0,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c19", "src": "n2", "body": {"msg_id": 3, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":42,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":2}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 4, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":68,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":3}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 5, "in_reply_to": 3, "type": "error", "code": 20, "text": "Key does not exist"}}

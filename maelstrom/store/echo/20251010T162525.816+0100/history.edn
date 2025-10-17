@@ -1,0 +1,40 @@
+{:index 0, :time 9167130, :type :invoke, :process 3, :f :echo, :value "Please echo 25"}
+{:index 1, :time 382107637, :type :invoke, :process 7, :f :echo, :value "Please echo 61"}
+{:index 2, :time 620525690, :type :invoke, :process 6, :f :echo, :value "Please echo 23"}
+{:index 3, :time 762967886, :type :invoke, :process 8, :f :echo, :value "Please echo 107"}
+{:index 4, :time 1045223560, :type :invoke, :process 9, :f :echo, :value "Please echo 60"}
+{:index 5, :time 1200293012, :type :invoke, :process 4, :f :echo, :value "Please echo 115"}
+{:index 6, :time 1333214203, :type :invoke, :process 2, :f :echo, :value "Please echo 115"}
+{:index 7, :time 1405044484, :type :invoke, :process 0, :f :echo, :value "Please echo 34"}
+{:index 8, :time 1584338661, :type :invoke, :process 5, :f :echo, :value "Please echo 83"}
+{:index 9, :time 1945327317, :type :invoke, :process 1, :f :echo, :value "Please echo 46"}
+{:index 10, :time 5018248876, :type :info, :process 3, :f :echo, :value "Please echo 25", :error :net-timeout}
+{:index 11, :time 5018867743, :type :invoke, :process 13, :f :echo, :value "Please echo 87"}
+{:index 12, :time 5387508020, :type :info, :process 7, :f :echo, :value "Please echo 61", :error :net-timeout}
+{:index 13, :time 5387958293, :type :invoke, :process 17, :f :echo, :value "Please echo 101"}
+{:index 14, :time 5625305606, :type :info, :process 6, :f :echo, :value "Please echo 23", :error :net-timeout}
+{:index 15, :time 5625549177, :type :invoke, :process 16, :f :echo, :value "Please echo 112"}
+{:index 16, :time 5765899292, :type :info, :process 8, :f :echo, :value "Please echo 107", :error :net-timeout}
+{:index 17, :time 5968318999, :type :invoke, :process 18, :f :echo, :value "Please echo 5"}
+{:index 18, :time 6050140234, :type :info, :process 9, :f :echo, :value "Please echo 60", :error :net-timeout}
+{:index 19, :time 6135646426, :type :invoke, :process 19, :f :echo, :value "Please echo 64"}
+{:index 20, :time 6203898278, :type :info, :process 4, :f :echo, :value "Please echo 115", :error :net-timeout}
+{:index 21, :time 6337361988, :type :info, :process 2, :f :echo, :value "Please echo 115", :error :net-timeout}
+{:index 22, :time 6382625948, :type :invoke, :process 14, :f :echo, :value "Please echo 90"}
+{:index 23, :time 6409155847, :type :info, :process 0, :f :echo, :value "Please echo 34", :error :net-timeout}
+{:index 24, :time 6587930556, :type :info, :process 5, :f :echo, :value "Please echo 83", :error :net-timeout}
+{:index 25, :time 6730901134, :type :invoke, :process 15, :f :echo, :value "Please echo 99"}
+{:index 26, :time 6840501882, :type :invoke, :process 10, :f :echo, :value "Please echo 125"}
+{:index 27, :time 6948705499, :type :info, :process 1, :f :echo, :value "Please echo 46", :error :net-timeout}
+{:index 28, :time 7181896355, :type :invoke, :process 12, :f :echo, :value "Please echo 17"}
+{:index 29, :time 7537050708, :type :invoke, :process 11, :f :echo, :value "Please echo 83"}
+{:index 30, :time 10022855131, :type :info, :process 13, :f :echo, :value "Please echo 87", :error :net-timeout}
+{:index 31, :time 10389407699, :type :info, :process 17, :f :echo, :value "Please echo 101", :error :net-timeout}
+{:index 32, :time 10627412810, :type :info, :process 16, :f :echo, :value "Please echo 112", :error :net-timeout}
+{:index 33, :time 10970558072, :type :info, :process 18, :f :echo, :value "Please echo 5", :error :net-timeout}
+{:index 34, :time 11137972599, :type :info, :process 19, :f :echo, :value "Please echo 64", :error :net-timeout}
+{:index 35, :time 11383791082, :type :info, :process 14, :f :echo, :value "Please echo 90", :error :net-timeout}
+{:index 36, :time 11732880808, :type :info, :process 15, :f :echo, :value "Please echo 99", :error :net-timeout}
+{:index 37, :time 11842300644, :type :info, :process 10, :f :echo, :value "Please echo 125", :error :net-timeout}
+{:index 38, :time 12183723790, :type :info, :process 12, :f :echo, :value "Please echo 17", :error :net-timeout}
+{:index 39, :time 12538719887, :type :info, :process 11, :f :echo, :value "Please echo 83", :error :net-timeout}

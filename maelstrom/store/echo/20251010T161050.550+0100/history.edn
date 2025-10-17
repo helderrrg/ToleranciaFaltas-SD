@@ -1,0 +1,4 @@
+{:index 0, :time 7120966, :type :invoke, :process 1, :f :echo, :value "Please echo 45"}
+{:index 1, :time 74032925, :type :invoke, :process 0, :f :echo, :value "Please echo 45"}
+{:index 2, :time 5015351025, :type :info, :process 1, :f :echo, :value "Please echo 45", :error :net-timeout}
+{:index 3, :time 5075112043, :type :info, :process 0, :f :echo, :value "Please echo 45", :error :net-timeout}

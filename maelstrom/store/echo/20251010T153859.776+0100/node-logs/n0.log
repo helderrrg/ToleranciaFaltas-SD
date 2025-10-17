@@ -1,0 +1,5 @@
+/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py: line 1: from: command not found
+/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py: line 2: import: command not found
+/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py: line 3: from: command not found
+/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py: line 5: syntax error near unexpected token `.setLevel'
+/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py: line 5: `logging.getLogger().setLevel(logging.DEBUG)'

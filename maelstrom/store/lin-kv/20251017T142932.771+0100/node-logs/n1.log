@@ -1,0 +1,28 @@
+DEBUG:root:received {"id":4,"src":"c4","dest":"n1","body":{"type":"init","node_id":"n1","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n1 initialized
+DEBUG:root:sending {"dest": "c4", "src": "n1", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":26,"src":"c18","dest":"n1","body":{"key":0,"from":0,"to":3,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":52,"src":"c21","dest":"n1","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c21", "src": "n1", "body": {"msg_id": 3, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":61,"src":"c21","dest":"n1","body":{"key":0,"type":"read","msg_id":2}}
+DEBUG:root:sending {"dest": "c21", "src": "n1", "body": {"msg_id": 4, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":64,"src":"c18","dest":"n1","body":{"key":0,"from":2,"to":1,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 5, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":66,"src":"c18","dest":"n1","body":{"key":0,"value":4,"type":"write","msg_id":3}}
+INFO:root:write 0 = 4
+DEBUG:root:sending {"dest": "n1", "src": "n1", "body": {"msg_id": 6, "type": "write_alignment", "key": 0}}
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 7, "in_reply_to": 3, "type": "write_ok"}}
+DEBUG:root:received {"id":67,"src":"n1","dest":"n1","body":{"msg_id":6,"type":"write_alignment","key":0}}
+INFO:root:write alignment for key 0
+ERROR:root:fatal exception in handler
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/ms.py", line 27, in exitOnError
+    fn(*args)
+    ~~^^^^^^^
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py", line 59, in handle
+    value = msg.body.value
+            ^^^^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'value'

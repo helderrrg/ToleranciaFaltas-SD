@@ -1,0 +1,90 @@
+{:index 0, :time 9807887, :type :invoke, :process 3, :f :write, :value 4}
+{:index 1, :time 25802651, :type :ok, :process 3, :f :write, :value 4}
+{:index 2, :time 408602159, :type :invoke, :process 1, :f :read, :value nil}
+{:index 3, :time 439241453, :type :fail, :process 1, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 4, :time 785405243, :type :invoke, :process 2, :f :read, :value nil}
+{:index 5, :time 791507864, :type :fail, :process 2, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 6, :time 933677920, :type :invoke, :process 3, :f :write, :value 1}
+{:index 7, :time 940800614, :type :ok, :process 3, :f :write, :value 1}
+{:index 8, :time 1201704406, :type :invoke, :process 0, :f :read, :value nil}
+{:index 9, :time 1209928387, :type :ok, :process 0, :f :read, :value 1}
+{:index 10, :time 1548703498, :type :invoke, :process 0, :f :read, :value nil}
+{:index 11, :time 1553599102, :type :ok, :process 0, :f :read, :value 1}
+{:index 12, :time 1695933982, :type :invoke, :process 3, :f :cas, :value [4 1]}
+{:index 13, :time 1703076212, :type :fail, :process 3, :f :cas, :value [4 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 14, :time 1791339003, :type :invoke, :process 0, :f :read, :value nil}
+{:index 15, :time 1797643780, :type :ok, :process 0, :f :read, :value 1}
+{:index 16, :time 1800113534, :type :invoke, :process 3, :f :cas, :value [0 1]}
+{:index 17, :time 1806325116, :type :fail, :process 3, :f :cas, :value [0 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 18, :time 1846496257, :type :invoke, :process 2, :f :read, :value nil}
+{:index 19, :time 1849018956, :type :fail, :process 2, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 20, :time 2149838592, :type :invoke, :process 0, :f :read, :value nil}
+{:index 21, :time 2157680501, :type :ok, :process 0, :f :read, :value 1}
+{:index 22, :time 2532836914, :type :invoke, :process 4, :f :cas, :value [0 1]}
+{:index 23, :time 2538359207, :type :fail, :process 4, :f :cas, :value [0 1], :error [:key-does-not-exist "Key does not exist"]}
+{:index 24, :time 2880150193, :type :invoke, :process 0, :f :read, :value nil}
+{:index 25, :time 2886932515, :type :ok, :process 0, :f :read, :value 1}
+{:index 26, :time 3226519990, :type :invoke, :process 0, :f :read, :value nil}
+{:index 27, :time 3232146265, :type :ok, :process 0, :f :read, :value 1}
+{:index 28, :time 3360470649, :type :invoke, :process 0, :f :read, :value nil}
+{:index 29, :time 3368199626, :type :ok, :process 0, :f :read, :value 1}
+{:index 30, :time 3457163389, :type :invoke, :process 1, :f :read, :value nil}
+{:index 31, :time 3463386365, :type :fail, :process 1, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 32, :time 3852842839, :type :invoke, :process 3, :f :write, :value 2}
+{:index 33, :time 3855357596, :type :ok, :process 3, :f :write, :value 2}
+{:index 34, :time 3953810785, :type :invoke, :process 0, :f :read, :value nil}
+{:index 35, :time 3959871186, :type :ok, :process 0, :f :read, :value 2}
+{:index 36, :time 4050120876, :type :invoke, :process 4, :f :cas, :value [4 3]}
+{:index 37, :time 4056579224, :type :fail, :process 4, :f :cas, :value [4 3], :error [:key-does-not-exist "Key does not exist"]}
+{:index 38, :time 4294283607, :type :invoke, :process 0, :f :read, :value nil}
+{:index 39, :time 4299834137, :type :ok, :process 0, :f :read, :value 2}
+{:index 40, :time 4571715261, :type :invoke, :process 0, :f :read, :value nil}
+{:index 41, :time 4578320509, :type :ok, :process 0, :f :read, :value 2}
+{:index 42, :time 4723534307, :type :invoke, :process 3, :f :cas, :value [4 2]}
+{:index 43, :time 4730573831, :type :fail, :process 3, :f :cas, :value [4 2], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 44, :time 5013855952, :type :invoke, :process 3, :f :cas, :value [1 1]}
+{:index 45, :time 5021295845, :type :fail, :process 3, :f :cas, :value [1 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 46, :time 5029427591, :type :invoke, :process 3, :f :cas, :value [4 0]}
+{:index 47, :time 5036576916, :type :fail, :process 3, :f :cas, :value [4 0], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 48, :time 5384101596, :type :invoke, :process 0, :f :read, :value nil}
+{:index 49, :time 5390157748, :type :ok, :process 0, :f :read, :value 2}
+{:index 50, :time 5693834782, :type :invoke, :process 0, :f :read, :value nil}
+{:index 51, :time 5700319690, :type :ok, :process 0, :f :read, :value 2}
+{:index 52, :time 5926328236, :type :invoke, :process 5, :f :write, :value 2}
+{:index 53, :time 5934789272, :type :ok, :process 5, :f :write, :value 2}
+{:index 54, :time 6251080930, :type :invoke, :process 3, :f :write, :value 2}
+{:index 55, :time 6256951590, :type :ok, :process 3, :f :write, :value 2}
+{:index 56, :time 6570412851, :type :invoke, :process 0, :f :read, :value nil}
+{:index 57, :time 6576545018, :type :ok, :process 0, :f :read, :value 2}
+{:index 58, :time 6811893111, :type :invoke, :process 1, :f :read, :value nil}
+{:index 59, :time 6818332579, :type :fail, :process 1, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 60, :time 7206954402, :type :invoke, :process 2, :f :read, :value nil}
+{:index 61, :time 7213174385, :type :ok, :process 2, :f :read, :value 2}
+{:index 62, :time 7412075848, :type :invoke, :process 0, :f :read, :value nil}
+{:index 63, :time 7418308115, :type :ok, :process 0, :f :read, :value 2}
+{:index 64, :time 7570042232, :type :invoke, :process 0, :f :read, :value nil}
+{:index 65, :time 7573670745, :type :ok, :process 0, :f :read, :value 2}
+{:index 66, :time 7637415377, :type :invoke, :process 5, :f :cas, :value [1 1]}
+{:index 67, :time 7639819515, :type :fail, :process 5, :f :cas, :value [1 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 68, :time 7672696004, :type :invoke, :process 3, :f :cas, :value [2 4]}
+{:index 69, :time 7674633173, :type :ok, :process 3, :f :cas, :value [2 4]}
+{:index 70, :time 7829220306, :type :invoke, :process 0, :f :read, :value nil}
+{:index 71, :time 7834737107, :type :ok, :process 0, :f :read, :value 4}
+{:index 72, :time 7975617999, :type :invoke, :process 1, :f :read, :value nil}
+{:index 73, :time 7981664826, :type :fail, :process 1, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 74, :time 8185547039, :type :invoke, :process 2, :f :read, :value nil}
+{:index 75, :time 8191026075, :type :ok, :process 2, :f :read, :value 2}
+{:index 76, :time 8548503871, :type :invoke, :process 0, :f :read, :value nil}
+{:index 77, :time 8554383234, :type :ok, :process 0, :f :read, :value 4}
+{:index 78, :time 8642879078, :type :invoke, :process 4, :f :write, :value 0}
+{:index 79, :time 8646141953, :type :ok, :process 4, :f :write, :value 0}
+{:index 80, :time 8833498459, :type :invoke, :process 0, :f :read, :value nil}
+{:index 81, :time 8839011860, :type :ok, :process 0, :f :read, :value 4}
+{:index 82, :time 9055411080, :type :invoke, :process 3, :f :cas, :value [3 4]}
+{:index 83, :time 9062928588, :type :fail, :process 3, :f :cas, :value [3 4], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 84, :time 9448016910, :type :invoke, :process 3, :f :cas, :value [3 3]}
+{:index 85, :time 9451679223, :type :fail, :process 3, :f :cas, :value [3 3], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 86, :time 9646044225, :type :invoke, :process 3, :f :cas, :value [4 4]}
+{:index 87, :time 9651886918, :type :ok, :process 3, :f :cas, :value [4 4]}
+{:index 88, :time 9916206818, :type :invoke, :process 3, :f :cas, :value [4 0]}
+{:index 89, :time 9922132597, :type :ok, :process 3, :f :cas, :value [4 0]}

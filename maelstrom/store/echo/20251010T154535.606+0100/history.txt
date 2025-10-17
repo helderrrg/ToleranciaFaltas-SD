@@ -1,0 +1,4 @@
+0	:invoke	:echo	"Please echo 65"
+1	:invoke	:echo	"Please echo 25"
+0	:info	:echo	"Please echo 65"	:net-timeout
+1	:info	:echo	"Please echo 25"	:net-timeout

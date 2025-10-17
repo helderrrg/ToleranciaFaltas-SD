@@ -1,0 +1,47 @@
+DEBUG:root:received {"id":0,"src":"c0","dest":"n1","body":{"type":"init","node_id":"n1","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n1 initialized
+DEBUG:root:sending {"dest": "c0", "src": "n1", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":14,"src":"c13","dest":"n1","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c13", "src": "n1", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":21,"src":"n0","dest":"n1","body":{"msg_id":5,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 3, "in_reply_to": 5, "type": "align_store_ok"}}
+DEBUG:root:received {"id":38,"src":"c17","dest":"n1","body":{"key":0,"from":1,"to":1,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n1", "body": {"msg_id": 4, "in_reply_to": 1, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":52,"src":"c13","dest":"n1","body":{"key":0,"type":"read","msg_id":2}}
+INFO:root:read 0 -> 2
+DEBUG:root:sending {"dest": "c13", "src": "n1", "body": {"msg_id": 5, "in_reply_to": 2, "type": "read_ok", "value": 2}}
+DEBUG:root:received {"id":77,"src":"n0","dest":"n1","body":{"msg_id":26,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 6, "in_reply_to": 26, "type": "align_store_ok"}}
+DEBUG:root:received {"id":90,"src":"c13","dest":"n1","body":{"key":0,"type":"read","msg_id":3}}
+INFO:root:read 0 -> 0
+DEBUG:root:sending {"dest": "c13", "src": "n1", "body": {"msg_id": 7, "in_reply_to": 3, "type": "read_ok", "value": 0}}
+DEBUG:root:received {"id":97,"src":"n0","dest":"n1","body":{"msg_id":35,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 8, "in_reply_to": 35, "type": "align_store_ok"}}
+DEBUG:root:received {"id":111,"src":"n0","dest":"n1","body":{"msg_id":43,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 9, "in_reply_to": 43, "type": "align_store_ok"}}
+DEBUG:root:received {"id":139,"src":"n0","dest":"n1","body":{"msg_id":56,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 10, "in_reply_to": 56, "type": "align_store_ok"}}
+DEBUG:root:received {"id":152,"src":"c13","dest":"n1","body":{"key":0,"type":"read","msg_id":4}}
+INFO:root:read 0 -> 4
+DEBUG:root:sending {"dest": "c13", "src": "n1", "body": {"msg_id": 11, "in_reply_to": 4, "type": "read_ok", "value": 4}}
+DEBUG:root:received {"id":159,"src":"n0","dest":"n1","body":{"msg_id":66,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 12, "in_reply_to": 66, "type": "align_store_ok"}}
+DEBUG:root:received {"id":175,"src":"n0","dest":"n1","body":{"msg_id":75,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 13, "in_reply_to": 75, "type": "align_store_ok"}}
+DEBUG:root:received {"id":189,"src":"n0","dest":"n1","body":{"msg_id":83,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 14, "in_reply_to": 83, "type": "align_store_ok"}}
+DEBUG:root:received {"id":200,"src":"c17","dest":"n1","body":{"key":0,"from":3,"to":2,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n1", "body": {"msg_id": 15, "in_reply_to": 2, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":214,"src":"c13","dest":"n1","body":{"key":0,"type":"read","msg_id":5}}
+INFO:root:read 0 -> 2
+DEBUG:root:sending {"dest": "c13", "src": "n1", "body": {"msg_id": 16, "in_reply_to": 5, "type": "read_ok", "value": 2}}

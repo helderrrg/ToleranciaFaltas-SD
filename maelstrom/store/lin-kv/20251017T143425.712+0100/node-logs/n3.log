@@ -1,0 +1,159 @@
+DEBUG:root:received {"id":0,"src":"c0","dest":"n3","body":{"type":"init","node_id":"n3","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n3 initialized
+DEBUG:root:sending {"dest": "c0", "src": "n3", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":25,"src":"n0","dest":"n3","body":{"msg_id":8,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 2, "in_reply_to": 8, "type": "align_store_ok"}}
+DEBUG:root:received {"id":42,"src":"c17","dest":"n3","body":{"key":0,"from":3,"to":4,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 3, "in_reply_to": 1, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":50,"src":"n4","dest":"n3","body":{"msg_id":8,"type":"align_store","key":0,"value":3}}
+INFO:root:align store 0 = 3
+DEBUG:root:sending {"dest": "n4", "src": "n3", "body": {"msg_id": 4, "in_reply_to": 8, "type": "align_store_ok"}}
+DEBUG:root:received {"id":68,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":1}}
+INFO:root:read 0 -> 3
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 5, "in_reply_to": 1, "type": "read_ok", "value": 3}}
+DEBUG:root:received {"id":94,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":2}}
+INFO:root:read 0 -> 3
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 6, "in_reply_to": 2, "type": "read_ok", "value": 3}}
+DEBUG:root:received {"id":103,"src":"n0","dest":"n3","body":{"msg_id":33,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 7, "in_reply_to": 33, "type": "align_store_ok"}}
+DEBUG:root:received {"id":155,"src":"n0","dest":"n3","body":{"msg_id":55,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 8, "in_reply_to": 55, "type": "align_store_ok"}}
+DEBUG:root:received {"id":183,"src":"n1","dest":"n3","body":{"msg_id":14,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n1", "src": "n3", "body": {"msg_id": 9, "in_reply_to": 14, "type": "align_store_ok"}}
+DEBUG:root:received {"id":194,"src":"c17","dest":"n3","body":{"key":0,"from":3,"to":2,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 10, "in_reply_to": 2, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":208,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":3}}
+INFO:root:read 0 -> 1
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 11, "in_reply_to": 3, "type": "read_ok", "value": 1}}
+DEBUG:root:received {"id":217,"src":"n0","dest":"n3","body":{"msg_id":71,"type":"align_store","key":0,"value":3}}
+INFO:root:align store 0 = 3
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 12, "in_reply_to": 71, "type": "align_store_ok"}}
+DEBUG:root:received {"id":232,"src":"c17","dest":"n3","body":{"key":0,"from":3,"to":0,"type":"cas","msg_id":3}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 13, "in_reply_to": 3, "type": "cas_ok"}}
+DEBUG:root:received {"id":245,"src":"n0","dest":"n3","body":{"msg_id":84,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 14, "in_reply_to": 84, "type": "align_store_ok"}}
+DEBUG:root:received {"id":261,"src":"n0","dest":"n3","body":{"msg_id":92,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 15, "in_reply_to": 92, "type": "align_store_ok"}}
+DEBUG:root:received {"id":277,"src":"n0","dest":"n3","body":{"msg_id":101,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 16, "in_reply_to": 101, "type": "align_store_ok"}}
+DEBUG:root:received {"id":294,"src":"c17","dest":"n3","body":{"key":0,"value":3,"type":"write","msg_id":4}}
+INFO:root:write 0 = 3
+DEBUG:root:sending {"dest": "n3", "src": "n3", "body": {"msg_id": 17, "type": "write_alignment", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 18, "in_reply_to": 4, "type": "write_ok"}}
+DEBUG:root:received {"id":295,"src":"n3","dest":"n3","body":{"msg_id":17,"type":"write_alignment","key":0,"value":3}}
+INFO:root:write alignment for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 19, "type": "align_store", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "n1", "src": "n3", "body": {"msg_id": 20, "type": "align_store", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "n2", "src": "n3", "body": {"msg_id": 21, "type": "align_store", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "n4", "src": "n3", "body": {"msg_id": 22, "type": "align_store", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "n5", "src": "n3", "body": {"msg_id": 23, "type": "align_store", "key": 0, "value": 3}}
+DEBUG:root:sending {"dest": "n3", "src": "n3", "body": {"msg_id": 24, "in_reply_to": 17, "type": "write_alignment_ok"}}
+DEBUG:root:received {"id":302,"src":"n3","dest":"n3","body":{"msg_id":24,"in_reply_to":17,"type":"write_alignment_ok"}}
+DEBUG:root:received {"id":303,"src":"n0","dest":"n3","body":{"msg_id":107,"in_reply_to":19,"type":"align_store_ok"}}
+DEBUG:root:received {"id":304,"src":"n1","dest":"n3","body":{"msg_id":24,"in_reply_to":20,"type":"align_store_ok"}}
+WARNING:root:unknown message type write_alignment_ok
+WARNING:root:unknown message type align_store_ok
+WARNING:root:unknown message type align_store_ok
+DEBUG:root:received {"id":305,"src":"n2","dest":"n3","body":{"msg_id":18,"in_reply_to":21,"type":"align_store_ok"}}
+DEBUG:root:received {"id":306,"src":"n4","dest":"n3","body":{"msg_id":27,"in_reply_to":22,"type":"align_store_ok"}}
+DEBUG:root:received {"id":307,"src":"n5","dest":"n3","body":{"msg_id":14,"in_reply_to":23,"type":"align_store_ok"}}
+WARNING:root:unknown message type align_store_ok
+WARNING:root:unknown message type align_store_ok
+WARNING:root:unknown message type align_store_ok
+DEBUG:root:received {"id":320,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":4}}
+INFO:root:read 0 -> 3
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 25, "in_reply_to": 4, "type": "read_ok", "value": 3}}
+DEBUG:root:received {"id":331,"src":"n0","dest":"n3","body":{"msg_id":118,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 26, "in_reply_to": 118, "type": "align_store_ok"}}
+DEBUG:root:received {"id":344,"src":"c17","dest":"n3","body":{"key":0,"from":2,"to":1,"type":"cas","msg_id":5}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 27, "in_reply_to": 5, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":358,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":5}}
+INFO:root:read 0 -> 4
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 28, "in_reply_to": 5, "type": "read_ok", "value": 4}}
+DEBUG:root:received {"id":371,"src":"n1","dest":"n3","body":{"msg_id":32,"type":"align_store","key":0,"value":3}}
+INFO:root:align store 0 = 3
+DEBUG:root:sending {"dest": "n1", "src": "n3", "body": {"msg_id": 29, "in_reply_to": 32, "type": "align_store_ok"}}
+DEBUG:root:received {"id":382,"src":"c17","dest":"n3","body":{"key":0,"from":4,"to":3,"type":"cas","msg_id":6}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 30, "in_reply_to": 6, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":407,"src":"n0","dest":"n3","body":{"msg_id":140,"type":"align_store","key":0,"value":3}}
+INFO:root:align store 0 = 3
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 31, "in_reply_to": 140, "type": "align_store_ok"}}
+DEBUG:root:received {"id":421,"src":"n1","dest":"n3","body":{"msg_id":42,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n1", "src": "n3", "body": {"msg_id": 32, "in_reply_to": 42, "type": "align_store_ok"}}
+DEBUG:root:received {"id":435,"src":"n2","dest":"n3","body":{"msg_id":29,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n2", "src": "n3", "body": {"msg_id": 33, "in_reply_to": 29, "type": "align_store_ok"}}
+DEBUG:root:received {"id":444,"src":"c17","dest":"n3","body":{"key":0,"from":4,"to":2,"type":"cas","msg_id":7}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 34, "in_reply_to": 7, "type": "cas_ok"}}
+DEBUG:root:received {"id":452,"src":"n4","dest":"n3","body":{"msg_id":42,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n4", "src": "n3", "body": {"msg_id": 35, "in_reply_to": 42, "type": "align_store_ok"}}
+DEBUG:root:received {"id":467,"src":"n0","dest":"n3","body":{"msg_id":151,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 36, "in_reply_to": 151, "type": "align_store_ok"}}
+DEBUG:root:received {"id":487,"src":"n0","dest":"n3","body":{"msg_id":161,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 37, "in_reply_to": 161, "type": "align_store_ok"}}
+DEBUG:root:received {"id":514,"src":"n4","dest":"n3","body":{"msg_id":53,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n4", "src": "n3", "body": {"msg_id": 38, "in_reply_to": 53, "type": "align_store_ok"}}
+DEBUG:root:received {"id":532,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":6}}
+INFO:root:read 0 -> 1
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 39, "in_reply_to": 6, "type": "read_ok", "value": 1}}
+DEBUG:root:received {"id":539,"src":"n0","dest":"n3","body":{"msg_id":178,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 40, "in_reply_to": 178, "type": "align_store_ok"}}
+DEBUG:root:received {"id":555,"src":"n0","dest":"n3","body":{"msg_id":186,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 41, "in_reply_to": 186, "type": "align_store_ok"}}
+DEBUG:root:received {"id":568,"src":"c17","dest":"n3","body":{"key":0,"from":1,"to":3,"type":"cas","msg_id":8}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 42, "in_reply_to": 8, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":582,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":7}}
+INFO:root:read 0 -> 0
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 43, "in_reply_to": 7, "type": "read_ok", "value": 0}}
+DEBUG:root:received {"id":602,"src":"n4","dest":"n3","body":{"msg_id":64,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n4", "src": "n3", "body": {"msg_id": 44, "in_reply_to": 64, "type": "align_store_ok"}}
+DEBUG:root:received {"id":625,"src":"n0","dest":"n3","body":{"msg_id":209,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 45, "in_reply_to": 209, "type": "align_store_ok"}}
+DEBUG:root:received {"id":647,"src":"n2","dest":"n3","body":{"msg_id":47,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n2", "src": "n3", "body": {"msg_id": 46, "in_reply_to": 47, "type": "align_store_ok"}}
+DEBUG:root:received {"id":656,"src":"c17","dest":"n3","body":{"key":0,"from":0,"to":0,"type":"cas","msg_id":9}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c17", "src": "n3", "body": {"msg_id": 47, "in_reply_to": 9, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":670,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":8}}
+INFO:root:read 0 -> 4
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 48, "in_reply_to": 8, "type": "read_ok", "value": 4}}
+DEBUG:root:received {"id":692,"src":"n5","dest":"n3","body":{"msg_id":42,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n5", "src": "n3", "body": {"msg_id": 49, "in_reply_to": 42, "type": "align_store_ok"}}
+DEBUG:root:received {"id":708,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":9}}
+INFO:root:read 0 -> 4
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 50, "in_reply_to": 9, "type": "read_ok", "value": 4}}
+DEBUG:root:received {"id":719,"src":"n0","dest":"n3","body":{"msg_id":232,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 51, "in_reply_to": 232, "type": "align_store_ok"}}
+DEBUG:root:received {"id":733,"src":"n1","dest":"n3","body":{"msg_id":67,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n1", "src": "n3", "body": {"msg_id": 52, "in_reply_to": 67, "type": "align_store_ok"}}
+DEBUG:root:received {"id":758,"src":"c19","dest":"n3","body":{"key":0,"type":"read","msg_id":10}}
+INFO:root:read 0 -> 2
+DEBUG:root:sending {"dest": "c19", "src": "n3", "body": {"msg_id": 53, "in_reply_to": 10, "type": "read_ok", "value": 2}}

@@ -1,0 +1,8 @@
+{:index 0, :time 8273658, :type :invoke, :process 0, :f :echo, :value "Please echo 18"}
+{:index 1, :time 357556159, :type :invoke, :process 1, :f :echo, :value "Please echo 76"}
+{:index 2, :time 5016078406, :type :info, :process 0, :f :echo, :value "Please echo 18", :error :net-timeout}
+{:index 3, :time 5016501014, :type :invoke, :process 2, :f :echo, :value "Please echo 37"}
+{:index 4, :time 5361826789, :type :info, :process 1, :f :echo, :value "Please echo 76", :error :net-timeout}
+{:index 5, :time 5362266143, :type :invoke, :process 3, :f :echo, :value "Please echo 73"}
+{:index 6, :time 10020037734, :type :info, :process 2, :f :echo, :value "Please echo 37", :error :net-timeout}
+{:index 7, :time 10364170364, :type :info, :process 3, :f :echo, :value "Please echo 73", :error :net-timeout}

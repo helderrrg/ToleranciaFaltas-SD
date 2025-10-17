@@ -1,0 +1,320 @@
+2025-10-17 14:29:32,796{GMT}	INFO	[jepsen test runner] jepsen.core: Command line:
+lein run test -w lin-kv --bin kit/lin-kv.py --time-limit 10 --node-count 6 --concurrency 12
+2025-10-17 14:29:32,866{GMT}	INFO	[jepsen test runner] jepsen.core: Running test:
+{:args []
+ :remote
+ #jepsen.control.retry.Remote{:remote #jepsen.control.scp.Remote{:cmd-remote #jepsen.control.sshj.SSHJRemote{:concurrency-limit 6,
+                                                                                                             :conn-spec nil,
+                                                                                                             :client nil,
+                                                                                                             :semaphore nil},
+                                                                 :conn-spec nil},
+                              :conn nil}
+ :log-net-send false
+ :node-count 6
+ :availability nil
+ :max-txn-length 4
+ :concurrency 12
+ :db
+ #object[maelstrom.db$db$reify__16612
+         "0x2102eb7a"
+         "maelstrom.db$db$reify__16612@2102eb7a"]
+ :max-writes-per-key 16
+ :leave-db-running? false
+ :name "lin-kv"
+ :logging-json? false
+ :start-time
+ #object[org.joda.time.DateTime "0x4f3d49e4" "2025-10-17T14:29:32.771+01:00"]
+ :nemesis-interval 10
+ :net
+ #object[maelstrom.net$jepsen_net$reify__15721
+         "0x7d26b390"
+         "maelstrom.net$jepsen_net$reify__15721@7d26b390"]
+ :client
+ #object[maelstrom.workload.lin_kv$client$reify__20973
+         "0x6ff5eeed"
+         "maelstrom.workload.lin_kv$client$reify__20973@6ff5eeed"]
+ :barrier
+ #object[java.util.concurrent.CyclicBarrier
+         "0x76b49d0"
+         "java.util.concurrent.CyclicBarrier@76b49d0"]
+ :log-stderr false
+ :pure-generators true
+ :ssh {:dummy? true}
+ :rate 5
+ :checker
+ #object[jepsen.checker$compose$reify__11089
+         "0x223c42b0"
+         "jepsen.checker$compose$reify__11089@223c42b0"]
+ :argv
+ ("test"
+  "-w"
+  "lin-kv"
+  "--bin"
+  "kit/lin-kv.py"
+  "--time-limit"
+  "10"
+  "--node-count"
+  "6"
+  "--concurrency"
+  "12")
+ :nemesis
+ (jepsen.nemesis.ReflCompose
+  {:fm {:start-partition 0,
+        :stop-partition 0,
+        :kill 1,
+        :start 1,
+        :pause 1,
+        :resume 1},
+   :nemeses [#unprintable "jepsen.nemesis.combined$partition_nemesis$reify__16905@6acedf54"
+             #unprintable "jepsen.nemesis.combined$db_nemesis$reify__16886@2a0cc666"]})
+ :nodes ["n0" "n1" "n2" "n3" "n4" "n5"]
+ :test-count 1
+ :latency {:mean 0, :dist :constant}
+ :bin "kit/lin-kv.py"
+ :generator
+ #object[jepsen.util.Forgettable
+         "0x3acae925"
+         (jepsen.generator.TimeLimit
+          {:limit 10000000000,
+           :cutoff nil,
+           :gen (jepsen.generator.Any
+                 {:gens [(jepsen.generator.OnThreads
+                          {:f #{:nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x92a584f"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@92a584f"],
+                           :gen nil})
+                         (jepsen.generator.OnThreads
+                          {:f #jepsen.generator.context.AllBut{:element :nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x36e23af"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@36e23af"],
+                           :gen (jepsen.generator.Stagger
+                                 {:dt 400000000,
+                                  :next-time nil,
+                                  :gen (jepsen.generator.OnThreads
+                                        {:f #jepsen.generator.context.AllBut{:element :nemesis},
+                                         :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                                 "0x5e4a9c16"
+                                                                 "jepsen.generator.context$make_thread_filter$lazy_filter__12077@5e4a9c16"],
+                                         :gen (jepsen.independent.ConcurrentGenerator
+                                               {:n 12,
+                                                :fgen #object[jepsen.tests.linearizable_register$test$fn__17385
+                                                              "0x544ee437"
+                                                              "jepsen.tests.linearizable_register$test$fn__17385@544ee437"],
+                                                :group->threads nil,
+                                                :thread->group nil,
+                                                :group->context-filter nil,
+                                                :keys (0 1 2 3 4 5 6 7 ...),
+                                                :gens nil})})})})]})})]
+ :log-net-recv false
+ :os
+ #object[maelstrom.net$jepsen_os$reify__15724
+         "0x7dfc0fda"
+         "maelstrom.net$jepsen_os$reify__15724@7dfc0fda"]
+ :time-limit 10
+ :workload :lin-kv
+ :consistency-models [:strict-serializable]
+ :topology :grid}
+
+2025-10-17 14:29:34,114{GMT}	INFO	[jepsen node n0] maelstrom.net: Starting Maelstrom network
+2025-10-17 14:29:34,118{GMT}	INFO	[jepsen test runner] jepsen.db: Tearing down DB
+2025-10-17 14:29:34,121{GMT}	INFO	[jepsen test runner] jepsen.db: Setting up DB
+2025-10-17 14:29:34,122{GMT}	INFO	[jepsen node n1] maelstrom.db: Setting up n1
+2025-10-17 14:29:34,122{GMT}	INFO	[jepsen node n2] maelstrom.db: Setting up n2
+2025-10-17 14:29:34,122{GMT}	INFO	[jepsen node n3] maelstrom.db: Setting up n3
+2025-10-17 14:29:34,122{GMT}	INFO	[jepsen node n2] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,123{GMT}	INFO	[jepsen node n5] maelstrom.db: Setting up n5
+2025-10-17 14:29:34,123{GMT}	INFO	[jepsen node n5] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,123{GMT}	INFO	[jepsen node n1] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,124{GMT}	INFO	[jepsen node n0] maelstrom.service: Starting services: (lin-kv lin-tso lww-kv seq-kv)
+2025-10-17 14:29:34,122{GMT}	INFO	[jepsen node n3] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,124{GMT}	INFO	[jepsen node n4] maelstrom.db: Setting up n4
+2025-10-17 14:29:34,124{GMT}	INFO	[jepsen node n4] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,126{GMT}	INFO	[jepsen node n0] maelstrom.db: Setting up n0
+2025-10-17 14:29:34,127{GMT}	INFO	[jepsen node n0] maelstrom.process: launching kit/lin-kv.py []
+2025-10-17 14:29:34,222{GMT}	INFO	[jepsen test runner] jepsen.core: Relative time begins now
+2025-10-17 14:29:34,267{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:34,283{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:34,653{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:cas	[0 [4 3]]
+2025-10-17 14:29:34,656{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:fail	:cas	[0 [4 3]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:34,898{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-17 14:29:34,901{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:35,208{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[0 nil]
+2025-10-17 14:29:35,211{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:35,599{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[0 nil]
+2025-10-17 14:29:35,606{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:35,942{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:read	[0 nil]
+2025-10-17 14:29:35,949{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:36,249{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:36,254{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:36,292{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:cas	[0 [0 3]]
+2025-10-17 14:29:36,299{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:fail	:cas	[0 [0 3]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:36,413{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:36,418{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:36,572{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:invoke	:write	[0 4]
+2025-10-17 14:29:36,581{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:ok	:write	[0 4]
+2025-10-17 14:29:36,788{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:invoke	:cas	[0 [2 4]]
+2025-10-17 14:29:36,790{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:fail	:cas	[0 [2 4]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:36,880{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:36,881{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:37,139{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:cas	[0 [1 3]]
+2025-10-17 14:29:37,141{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:fail	:cas	[0 [1 3]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:37,252{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:37,254{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:37,364{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:write	[0 2]
+2025-10-17 14:29:37,366{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:ok	:write	[0 2]
+2025-10-17 14:29:37,760{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-17 14:29:37,762{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:37,899{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[0 nil]
+2025-10-17 14:29:37,941{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[0 nil]
+2025-10-17 14:29:37,943{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:38,264{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:read	[0 nil]
+2025-10-17 14:29:38,266{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:38,519{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:38,835{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-17 14:29:38,837{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:38,885{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:cas	[0 [2 3]]
+2025-10-17 14:29:38,888{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:fail	:cas	[0 [2 3]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:38,899{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:39,239{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:invoke	:write	[0 0]
+2025-10-17 14:29:39,519{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:39,635{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:39,676{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:invoke	:write	[0 2]
+2025-10-17 14:29:39,678{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:ok	:write	[0 2]
+2025-10-17 14:29:39,817{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-17 14:29:39,819{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:40,175{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:write	[0 1]
+2025-10-17 14:29:40,239{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:info	:write	[0 0]	:net-timeout
+2025-10-17 14:29:40,490{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:cas	[0 [2 1]]
+2025-10-17 14:29:40,493{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:fail	:cas	[0 [2 1]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:40,510{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:write	[0 4]
+2025-10-17 14:29:40,513{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:ok	:write	[0 4]
+2025-10-17 14:29:40,574{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[0 nil]
+2025-10-17 14:29:40,638{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:40,754{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:cas	[0 [4 3]]
+2025-10-17 14:29:40,894{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:read	[0 nil]
+2025-10-17 14:29:41,050{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:41,115{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-17 14:29:41,175{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:info	:write	[0 1]	:net-timeout
+2025-10-17 14:29:41,307{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-17 14:29:41,314{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:41,462{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-17 14:29:41,469{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:41,574{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:41,597{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:invoke	:write	[0 1]
+2025-10-17 14:29:41,603{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:ok	:write	[0 1]
+2025-10-17 14:29:41,760{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:info	:cas	[0 [4 3]]	:net-timeout
+2025-10-17 14:29:41,827{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:invoke	:write	[0 0]
+2025-10-17 14:29:41,896{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:42,051{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:42,118{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:42,221{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:42,310{GMT}	INFO	[jepsen worker 6] jepsen.util: 18	:invoke	:cas	[0 [1 3]]
+2025-10-17 14:29:42,447{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:invoke	:cas	[0 [2 2]]
+2025-10-17 14:29:42,521{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:cas	[0 [3 3]]
+2025-10-17 14:29:42,524{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:fail	:cas	[0 [3 3]]	[:key-does-not-exist "Key does not exist"]
+2025-10-17 14:29:42,759{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:write	[0 1]
+2025-10-17 14:29:42,769{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:ok	:write	[0 1]
+2025-10-17 14:29:42,832{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:info	:write	[0 0]	:net-timeout
+2025-10-17 14:29:43,009{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[0 nil]
+2025-10-17 14:29:43,221{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:cas	[0 [3 0]]
+2025-10-17 14:29:43,222{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:43,313{GMT}	INFO	[jepsen worker 6] jepsen.util: 18	:info	:cas	[0 [1 3]]	:net-timeout
+2025-10-17 14:29:43,449{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:info	:cas	[0 [2 2]]	:net-timeout
+2025-10-17 14:29:43,511{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-17 14:29:43,773{GMT}	INFO	[jepsen worker 7] jepsen.util: 31	:invoke	:cas	[0 [4 3]]
+2025-10-17 14:29:44,012{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:44,027{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-17 14:29:44,228{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:info	:cas	[0 [3 0]]	:net-timeout
+2025-10-17 14:29:44,512{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:44,775{GMT}	INFO	[jepsen worker 7] jepsen.util: 31	:info	:cas	[0 [4 3]]	:net-timeout
+2025-10-17 14:29:45,030{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	:net-timeout
+2025-10-17 14:29:45,082{GMT}	INFO	[jepsen test runner] jepsen.core: Run complete, writing
+2025-10-17 14:29:45,176{GMT}	INFO	[jepsen node n0] maelstrom.db: Tearing down n0
+2025-10-17 14:29:45,177{GMT}	INFO	[jepsen node n1] maelstrom.db: Tearing down n1
+2025-10-17 14:29:45,177{GMT}	INFO	[jepsen node n3] maelstrom.db: Tearing down n3
+2025-10-17 14:29:45,178{GMT}	INFO	[jepsen node n4] maelstrom.db: Tearing down n4
+2025-10-17 14:29:45,179{GMT}	INFO	[jepsen node n2] maelstrom.db: Tearing down n2
+2025-10-17 14:29:45,179{GMT}	INFO	[jepsen node n5] maelstrom.db: Tearing down n5
+2025-10-17 14:29:45,239{GMT}	INFO	[jepsen node n0] maelstrom.net: Shutting down Maelstrom network
+2025-10-17 14:29:45,241{GMT}	WARN	[jepsen test runner] jepsen.core: Test crashed!
+clojure.lang.ExceptionInfo: Node n2 crashed with exit status 1. Before crashing, it wrote to STDOUT:
+
+{"dest": "c0", "src": "n2", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+{"dest": "c14", "src": "n2", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "c14", "src": "n2", "body": {"msg_id": 3, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "c22", "src": "n2", "body": {"msg_id": 4, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "c14", "src": "n2", "body": {"msg_id": 5, "in_reply_to": 3, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "c14", "src": "n2", "body": {"msg_id": 6, "in_reply_to": 4, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "c22", "src": "n2", "body": {"msg_id": 7, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+{"dest": "n2", "src": "n2", "body": {"msg_id": 8, "type": "write_alignment", "key": 0}}
+{"dest": "c22", "src": "n2", "body": {"msg_id": 9, "in_reply_to": 3, "type": "write_ok"}}
+
+And to STDERR:
+
+DEBUG:root:received {"id":0,"src":"c0","dest":"n2","body":{"type":"init","node_id":"n2","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n2 initialized
+DEBUG:root:sending {"dest": "c0", "src": "n2", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":16,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":44,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":2}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 3, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":54,"src":"c22","dest":"n2","body":{"key":0,"from":2,"to":3,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c22", "src": "n2", "body": {"msg_id": 4, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":74,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":3}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 5, "in_reply_to": 3, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":76,"src":"c14","dest":"n2","body":{"key":0,"type":"read","msg_id":4}}
+DEBUG:root:sending {"dest": "c14", "src": "n2", "body": {"msg_id": 6, "in_reply_to": 4, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":85,"src":"c22","dest":"n2","body":{"key":0,"from":3,"to":3,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c22", "src": "n2", "body": {"msg_id": 7, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":87,"src":"c22","dest":"n2","body":{"key":0,"value":1,"type":"write","msg_id":3}}
+INFO:root:write 0 = 1
+DEBUG:root:sending {"dest": "n2", "src": "n2", "body": {"msg_id": 8, "type": "write_alignment", "key": 0}}
+DEBUG:root:sending {"dest": "c22", "src": "n2", "body": {"msg_id": 9, "in_reply_to": 3, "type": "write_ok"}}
+DEBUG:root:received {"id":88,"src":"n2","dest":"n2","body":{"msg_id":8,"type":"write_alignment","key":0}}
+INFO:root:write alignment for key 0
+ERROR:root:fatal exception in handler
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/ms.py", line 27, in exitOnError
+    fn(*args)
+    ~~^^^^^^^
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py", line 59, in handle
+    value = msg.body.value
+            ^^^^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'value'
+
+Full STDERR logs are available in /home/helder/uni/4ano/1sem/tf/maelstrom/store/lin-kv/20251017T142932.771+0100/node-logs/n2.log
+	at slingshot.support$stack_trace.invoke(support.clj:201)
+	at maelstrom.process$stop_node_BANG_.invokeStatic(process.clj:239)
+	at maelstrom.process$stop_node_BANG_.invoke(process.clj:217)
+	at maelstrom.db$db$reify__16612.teardown_BANG_(db.clj:75)
+	at jepsen.db$fn__11629$G__11610__11633.invoke(db.clj:12)
+	at jepsen.db$fn__11629$G__11609__11638.invoke(db.clj:12)
+	at clojure.core$partial$fn__5927.invoke(core.clj:2642)
+	at jepsen.control$on_nodes$fn__9552.invoke(control.clj:319)
+	at clojure.lang.AFn.applyToHelper(AFn.java:154)
+	at clojure.lang.AFn.applyTo(AFn.java:144)
+	at clojure.core$apply.invokeStatic(core.clj:667)
+	at clojure.core$with_bindings_STAR_.invokeStatic(core.clj:1990)
+	at clojure.core$with_bindings_STAR_.doInvoke(core.clj:1990)
+	at clojure.lang.RestFn.applyTo(RestFn.java:145)
+	at clojure.core$apply.invokeStatic(core.clj:671)
+	at clojure.core$bound_fn_STAR_$fn__5837.doInvoke(core.clj:2020)
+	at clojure.lang.RestFn.invoke(RestFn.java:411)
+	at dom_top.core$real_pmap_helper$build_thread__730$fn__731.invoke(core.clj:163)
+	at clojure.lang.AFn.applyToHelper(AFn.java:152)
+	at clojure.lang.AFn.applyTo(AFn.java:144)
+	at clojure.core$apply.invokeStatic(core.clj:667)
+	at clojure.core$with_bindings_STAR_.invokeStatic(core.clj:1990)
+	at clojure.core$with_bindings_STAR_.doInvoke(core.clj:1990)
+	at clojure.lang.RestFn.invoke(RestFn.java:428)
+	at clojure.lang.AFn.applyToHelper(AFn.java:156)
+	at clojure.lang.RestFn.applyTo(RestFn.java:135)
+	at clojure.core$apply.invokeStatic(core.clj:671)
+	at clojure.core$bound_fn_STAR_$fn__5837.doInvoke(core.clj:2020)
+	at clojure.lang.RestFn.invoke(RestFn.java:400)
+	at clojure.lang.AFn.run(AFn.java:22)
+	at java.base/java.lang.Thread.run(Thread.java:1474)

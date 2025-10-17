@@ -1,0 +1,108 @@
+{:index 0, :time 8244825, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 1, :time 31315386, :type :fail, :process 0, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 2, :time 367616162, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 3, :time 376498914, :type :fail, :process 1, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 4, :time 619963310, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 5, :time 628406690, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 6, :time 902747216, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 7, :time 910413693, :type :fail, :process 0, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 8, :time 1017445017, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 9, :time 1024398845, :type :fail, :process 0, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 10, :time 1317876371, :type :invoke, :process 5, :f :cas, :value [0 [2 2]]}
+{:index 11, :time 1325068357, :type :fail, :process 5, :f :cas, :value [0 [2 2]], :error [:key-does-not-exist "Key does not exist"]}
+{:index 12, :time 1653911707, :type :invoke, :process 3, :f :write, :value [0 4]}
+{:index 13, :time 1662265621, :type :ok, :process 3, :f :write, :value [0 4]}
+{:index 14, :time 1740983298, :type :invoke, :process 3, :f :write, :value [0 3]}
+{:index 15, :time 1744807457, :type :ok, :process 3, :f :write, :value [0 3]}
+{:index 16, :time 2123399981, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 17, :time 2130785778, :type :fail, :process 1, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 18, :time 2296936432, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 19, :time 2304662476, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 20, :time 2426778054, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 21, :time 2432652461, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 22, :time 2578886818, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 23, :time 2585948241, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 24, :time 2717704713, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 25, :time 2723669648, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 26, :time 2870877931, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 27, :time 2876700475, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 28, :time 3179701399, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 29, :time 3185006825, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 30, :time 3342939756, :type :invoke, :process 3, :f :cas, :value [0 [1 2]]}
+{:index 31, :time 3349970238, :type :fail, :process 3, :f :cas, :value [0 [1 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 32, :time 3427319720, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 33, :time 3429646308, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 34, :time 3672440278, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 35, :time 3678077935, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 36, :time 3824922963, :type :invoke, :process 4, :f :cas, :value [0 [2 0]]}
+{:index 37, :time 3832419672, :type :fail, :process 4, :f :cas, :value [0 [2 0]], :error [:key-does-not-exist "Key does not exist"]}
+{:index 38, :time 3982731860, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 39, :time 3988287453, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 40, :time 4166470268, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 41, :time 4171827622, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 42, :time 4438646448, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 43, :time 4444273246, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 44, :time 4594197416, :type :invoke, :process 3, :f :cas, :value [0 [1 1]]}
+{:index 45, :time 4600962280, :type :fail, :process 3, :f :cas, :value [0 [1 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 46, :time 4796800494, :type :invoke, :process 3, :f :cas, :value [0 [3 4]]}
+{:index 47, :time 4803217589, :type :ok, :process 3, :f :cas, :value [0 [3 4]]}
+{:index 48, :time 5106273038, :type :invoke, :process 3, :f :cas, :value [0 [1 4]]}
+{:index 49, :time 5113035984, :type :fail, :process 3, :f :cas, :value [0 [1 4]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 50, :time 5242013592, :type :invoke, :process 4, :f :cas, :value [0 [4 0]]}
+{:index 51, :time 5249752134, :type :fail, :process 4, :f :cas, :value [0 [4 0]], :error [:key-does-not-exist "Key does not exist"]}
+{:index 52, :time 5417724456, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 53, :time 5424127854, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 54, :time 5564561333, :type :invoke, :process 3, :f :cas, :value [0 [3 2]]}
+{:index 55, :time 5571568009, :type :fail, :process 3, :f :cas, :value [0 [3 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 56, :time 5628135589, :type :invoke, :process 3, :f :cas, :value [0 [2 4]]}
+{:index 57, :time 5630961148, :type :fail, :process 3, :f :cas, :value [0 [2 4]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 58, :time 5809456981, :type :invoke, :process 3, :f :cas, :value [0 [1 3]]}
+{:index 59, :time 5815891228, :type :fail, :process 3, :f :cas, :value [0 [1 3]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 60, :time 5941687286, :type :invoke, :process 3, :f :write, :value [0 0]}
+{:index 61, :time 5948201023, :type :ok, :process 3, :f :write, :value [0 0]}
+{:index 62, :time 5954513813, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 63, :time 5960899350, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 64, :time 5982207152, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 65, :time 5987863014, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 66, :time 6173436582, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 67, :time 6178973822, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 68, :time 6544108103, :type :invoke, :process 3, :f :write, :value [0 4]}
+{:index 69, :time 6549505517, :type :ok, :process 3, :f :write, :value [0 4]}
+{:index 70, :time 6873613087, :type :invoke, :process 3, :f :write, :value [0 0]}
+{:index 71, :time 6877557007, :type :ok, :process 3, :f :write, :value [0 0]}
+{:index 72, :time 6907361231, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 73, :time 6909585224, :type :fail, :process 1, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 74, :time 6976725551, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 75, :time 6980773442, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 76, :time 7222881600, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 77, :time 7228432606, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 78, :time 7383019264, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 79, :time 7388893865, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 80, :time 7700678756, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 81, :time 7706698520, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 82, :time 7946674941, :type :invoke, :process 3, :f :write, :value [0 4]}
+{:index 83, :time 7949630367, :type :ok, :process 3, :f :write, :value [0 4]}
+{:index 84, :time 8173222292, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 85, :time 8179189752, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 86, :time 8311633026, :type :invoke, :process 3, :f :cas, :value [0 [4 0]]}
+{:index 87, :time 8317730256, :type :ok, :process 3, :f :cas, :value [0 [4 0]]}
+{:index 88, :time 8554522371, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 89, :time 8560368042, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 90, :time 8709527518, :type :invoke, :process 3, :f :write, :value [0 1]}
+{:index 91, :time 8714840433, :type :ok, :process 3, :f :write, :value [0 1]}
+{:index 92, :time 8805545363, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 93, :time 8807188351, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 94, :time 8807813634, :type :invoke, :process 5, :f :cas, :value [0 [1 1]]}
+{:index 95, :time 8809505788, :type :fail, :process 5, :f :cas, :value [0 [1 1]], :error [:key-does-not-exist "Key does not exist"]}
+{:index 96, :time 8878499221, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 97, :time 8880981108, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 98, :time 9158836086, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 99, :time 9164862892, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 100, :time 9359686079, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 101, :time 9365411022, :type :fail, :process 1, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 102, :time 9514175240, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 103, :time 9520287882, :type :fail, :process 2, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 104, :time 9630703878, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 105, :time 9635386115, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 106, :time 9864193531, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 107, :time 9866245919, :type :ok, :process 0, :f :read, :value [0 1]}

@@ -1,0 +1,40 @@
+2	:invoke	:echo	"Please echo 16"
+6	:invoke	:echo	"Please echo 32"
+0	:invoke	:echo	"Please echo 126"
+9	:invoke	:echo	"Please echo 105"
+5	:invoke	:echo	"Please echo 63"
+7	:invoke	:echo	"Please echo 80"
+1	:invoke	:echo	"Please echo 16"
+3	:invoke	:echo	"Please echo 45"
+4	:invoke	:echo	"Please echo 113"
+8	:invoke	:echo	"Please echo 91"
+2	:info	:echo	"Please echo 16"	:net-timeout
+12	:invoke	:echo	"Please echo 43"
+6	:info	:echo	"Please echo 32"	:net-timeout
+0	:info	:echo	"Please echo 126"	:net-timeout
+10	:invoke	:echo	"Please echo 63"
+9	:info	:echo	"Please echo 105"	:net-timeout
+5	:info	:echo	"Please echo 63"	:net-timeout
+7	:info	:echo	"Please echo 80"	:net-timeout
+1	:info	:echo	"Please echo 16"	:net-timeout
+19	:invoke	:echo	"Please echo 125"
+3	:info	:echo	"Please echo 45"	:net-timeout
+13	:invoke	:echo	"Please echo 98"
+4	:info	:echo	"Please echo 113"	:net-timeout
+16	:invoke	:echo	"Please echo 22"
+8	:info	:echo	"Please echo 91"	:net-timeout
+18	:invoke	:echo	"Please echo 30"
+17	:invoke	:echo	"Please echo 81"
+11	:invoke	:echo	"Please echo 100"
+15	:invoke	:echo	"Please echo 84"
+14	:invoke	:echo	"Please echo 90"
+12	:info	:echo	"Please echo 43"	:net-timeout
+10	:info	:echo	"Please echo 63"	:net-timeout
+19	:info	:echo	"Please echo 125"	:net-timeout
+13	:info	:echo	"Please echo 98"	:net-timeout
+16	:info	:echo	"Please echo 22"	:net-timeout
+18	:info	:echo	"Please echo 30"	:net-timeout
+17	:info	:echo	"Please echo 81"	:net-timeout
+11	:info	:echo	"Please echo 100"	:net-timeout
+15	:info	:echo	"Please echo 84"	:net-timeout
+14	:info	:echo	"Please echo 90"	:net-timeout

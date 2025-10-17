@@ -1,0 +1,33 @@
+DEBUG:root:received {"id":5,"src":"c5","dest":"n3","body":{"type":"init","node_id":"n3","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n3 initialized
+DEBUG:root:sending {"dest": "c5", "src": "n3", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":23,"src":"n0","dest":"n3","body":{"msg_id":7,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 2, "in_reply_to": 7, "type": "align_store_ok"}}
+DEBUG:root:received {"id":42,"src":"c18","dest":"n3","body":{"key":0,"from":4,"to":1,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 3, "in_reply_to": 1, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}
+DEBUG:root:received {"id":79,"src":"n0","dest":"n3","body":{"msg_id":28,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 4, "in_reply_to": 28, "type": "align_store_ok"}}
+DEBUG:root:received {"id":99,"src":"n0","dest":"n3","body":{"msg_id":37,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 5, "in_reply_to": 37, "type": "align_store_ok"}}
+DEBUG:root:received {"id":113,"src":"n0","dest":"n3","body":{"msg_id":45,"type":"align_store","key":0,"value":1}}
+INFO:root:align store 0 = 1
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 6, "in_reply_to": 45, "type": "align_store_ok"}}
+DEBUG:root:received {"id":141,"src":"n0","dest":"n3","body":{"msg_id":58,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 7, "in_reply_to": 58, "type": "align_store_ok"}}
+DEBUG:root:received {"id":161,"src":"n0","dest":"n3","body":{"msg_id":68,"type":"align_store","key":0,"value":4}}
+INFO:root:align store 0 = 4
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 8, "in_reply_to": 68, "type": "align_store_ok"}}
+DEBUG:root:received {"id":177,"src":"n0","dest":"n3","body":{"msg_id":77,"type":"align_store","key":0,"value":0}}
+INFO:root:align store 0 = 0
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 9, "in_reply_to": 77, "type": "align_store_ok"}}
+DEBUG:root:received {"id":191,"src":"n0","dest":"n3","body":{"msg_id":85,"type":"align_store","key":0,"value":2}}
+INFO:root:align store 0 = 2
+DEBUG:root:sending {"dest": "n0", "src": "n3", "body": {"msg_id": 10, "in_reply_to": 85, "type": "align_store_ok"}}
+DEBUG:root:received {"id":204,"src":"c18","dest":"n3","body":{"key":0,"from":0,"to":1,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 11, "in_reply_to": 2, "type": "error", "code": 22, "text": "CAS pre-condition failed"}}

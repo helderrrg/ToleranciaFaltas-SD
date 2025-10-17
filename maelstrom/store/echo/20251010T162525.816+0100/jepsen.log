@@ -1,0 +1,197 @@
+2025-10-10 16:25:25,831{GMT}	INFO	[jepsen test runner] jepsen.core: Command line:
+lein run test -w echo --bin kit/lin-kv.py --time-limit 10 --node-count 1 --concurrency 10
+2025-10-10 16:25:25,884{GMT}	INFO	[jepsen test runner] jepsen.core: Running test:
+{:args []
+ :remote
+ #jepsen.control.retry.Remote{:remote #jepsen.control.scp.Remote{:cmd-remote #jepsen.control.sshj.SSHJRemote{:concurrency-limit 6,
+                                                                                                             :conn-spec nil,
+                                                                                                             :client nil,
+                                                                                                             :semaphore nil},
+                                                                 :conn-spec nil},
+                              :conn nil}
+ :log-net-send false
+ :node-count 1
+ :availability nil
+ :max-txn-length 4
+ :concurrency 10
+ :db
+ #object[maelstrom.db$db$reify__16612
+         "0x48c42253"
+         "maelstrom.db$db$reify__16612@48c42253"]
+ :max-writes-per-key 16
+ :leave-db-running? false
+ :name "echo"
+ :logging-json? false
+ :start-time
+ #object[org.joda.time.DateTime "0x352b5f3c" "2025-10-10T16:25:25.816+01:00"]
+ :nemesis-interval 10
+ :net
+ #object[maelstrom.net$jepsen_net$reify__15721
+         "0x24305eca"
+         "maelstrom.net$jepsen_net$reify__15721@24305eca"]
+ :client
+ #object[maelstrom.workload.echo$client$reify__17402
+         "0x5ca9a6a8"
+         "maelstrom.workload.echo$client$reify__17402@5ca9a6a8"]
+ :barrier
+ #object[java.util.concurrent.CyclicBarrier
+         "0x2102eb7a"
+         "java.util.concurrent.CyclicBarrier@2102eb7a"]
+ :log-stderr false
+ :pure-generators true
+ :ssh {:dummy? true}
+ :rate 5
+ :checker
+ #object[jepsen.checker$compose$reify__11089
+         "0x4ebf82d9"
+         "jepsen.checker$compose$reify__11089@4ebf82d9"]
+ :argv
+ ("test"
+  "-w"
+  "echo"
+  "--bin"
+  "kit/lin-kv.py"
+  "--time-limit"
+  "10"
+  "--node-count"
+  "1"
+  "--concurrency"
+  "10")
+ :nemesis
+ (jepsen.nemesis.ReflCompose
+  {:fm {:start-partition 0,
+        :stop-partition 0,
+        :kill 1,
+        :start 1,
+        :pause 1,
+        :resume 1},
+   :nemeses [#unprintable "jepsen.nemesis.combined$partition_nemesis$reify__16905@685f43ca"
+             #unprintable "jepsen.nemesis.combined$db_nemesis$reify__16886@7952348f"]})
+ :nodes ["n0"]
+ :test-count 1
+ :latency {:mean 0, :dist :constant}
+ :bin "kit/lin-kv.py"
+ :generator
+ #object[jepsen.util.Forgettable
+         "0x77f43f3e"
+         (jepsen.generator.TimeLimit
+          {:limit 10000000000,
+           :cutoff nil,
+           :gen (jepsen.generator.Any
+                 {:gens [(jepsen.generator.OnThreads
+                          {:f #{:nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x3acae925"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@3acae925"],
+                           :gen nil})
+                         (jepsen.generator.OnThreads
+                          {:f #jepsen.generator.context.AllBut{:element :nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x67a6f2c4"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@67a6f2c4"],
+                           :gen (jepsen.generator.Stagger
+                                 {:dt 400000000,
+                                  :next-time nil,
+                                  :gen (jepsen.generator.EachThread
+                                        {:fresh-gen #object[maelstrom.workload.echo$workload$fn__17421
+                                                            "0x6bac199f"
+                                                            "maelstrom.workload.echo$workload$fn__17421@6bac199f"],
+                                         :context-filters #object[clojure.core$promise$reify__8621
+                                                                  "0x2a47fb5d"
+                                                                  {:status :pending,
+                                                                   :val nil}],
+                                         :gens {}})})})]})})]
+ :log-net-recv false
+ :os
+ #object[maelstrom.net$jepsen_os$reify__15724
+         "0x47a9bcf1"
+         "maelstrom.net$jepsen_os$reify__15724@47a9bcf1"]
+ :time-limit 10
+ :workload :echo
+ :consistency-models [:strict-serializable]
+ :topology :grid}
+
+2025-10-10 16:25:27,109{GMT}	INFO	[jepsen node n0] maelstrom.net: Starting Maelstrom network
+2025-10-10 16:25:27,110{GMT}	INFO	[jepsen test runner] jepsen.db: Tearing down DB
+2025-10-10 16:25:27,110{GMT}	INFO	[jepsen test runner] jepsen.db: Setting up DB
+2025-10-10 16:25:27,112{GMT}	INFO	[jepsen node n0] maelstrom.service: Starting services: (lin-kv lin-tso lww-kv seq-kv)
+2025-10-10 16:25:27,113{GMT}	INFO	[jepsen node n0] maelstrom.db: Setting up n0
+2025-10-10 16:25:27,113{GMT}	INFO	[jepsen node n0] maelstrom.process: launching kit/lin-kv.py []
+2025-10-10 16:25:27,156{GMT}	INFO	[jepsen test runner] jepsen.core: Relative time begins now
+2025-10-10 16:25:27,170{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:echo	"Please echo 25"
+2025-10-10 16:25:27,540{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:echo	"Please echo 61"
+2025-10-10 16:25:27,778{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:echo	"Please echo 23"
+2025-10-10 16:25:27,919{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:echo	"Please echo 107"
+2025-10-10 16:25:28,202{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:invoke	:echo	"Please echo 60"
+2025-10-10 16:25:28,357{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:echo	"Please echo 115"
+2025-10-10 16:25:28,490{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:echo	"Please echo 115"
+2025-10-10 16:25:28,562{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:echo	"Please echo 34"
+2025-10-10 16:25:28,741{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:echo	"Please echo 83"
+2025-10-10 16:25:29,101{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:echo	"Please echo 46"
+2025-10-10 16:25:32,173{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:info	:echo	"Please echo 25"	:net-timeout
+2025-10-10 16:25:32,177{GMT}	INFO	[jepsen worker 3] jepsen.util: 13	:invoke	:echo	"Please echo 87"
+2025-10-10 16:25:32,543{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:info	:echo	"Please echo 61"	:net-timeout
+2025-10-10 16:25:32,544{GMT}	INFO	[jepsen worker 7] jepsen.util: 17	:invoke	:echo	"Please echo 101"
+2025-10-10 16:25:32,780{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:info	:echo	"Please echo 23"	:net-timeout
+2025-10-10 16:25:32,781{GMT}	INFO	[jepsen worker 6] jepsen.util: 16	:invoke	:echo	"Please echo 112"
+2025-10-10 16:25:32,921{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:info	:echo	"Please echo 107"	:net-timeout
+2025-10-10 16:25:33,124{GMT}	INFO	[jepsen worker 8] jepsen.util: 18	:invoke	:echo	"Please echo 5"
+2025-10-10 16:25:33,205{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:info	:echo	"Please echo 60"	:net-timeout
+2025-10-10 16:25:33,292{GMT}	INFO	[jepsen worker 9] jepsen.util: 19	:invoke	:echo	"Please echo 64"
+2025-10-10 16:25:33,359{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:info	:echo	"Please echo 115"	:net-timeout
+2025-10-10 16:25:33,493{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:info	:echo	"Please echo 115"	:net-timeout
+2025-10-10 16:25:33,538{GMT}	INFO	[jepsen worker 4] jepsen.util: 14	:invoke	:echo	"Please echo 90"
+2025-10-10 16:25:33,564{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:info	:echo	"Please echo 34"	:net-timeout
+2025-10-10 16:25:33,743{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:info	:echo	"Please echo 83"	:net-timeout
+2025-10-10 16:25:33,887{GMT}	INFO	[jepsen worker 5] jepsen.util: 15	:invoke	:echo	"Please echo 99"
+2025-10-10 16:25:33,997{GMT}	INFO	[jepsen worker 0] jepsen.util: 10	:invoke	:echo	"Please echo 125"
+2025-10-10 16:25:34,104{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:info	:echo	"Please echo 46"	:net-timeout
+2025-10-10 16:25:34,338{GMT}	INFO	[jepsen worker 2] jepsen.util: 12	:invoke	:echo	"Please echo 17"
+2025-10-10 16:25:34,693{GMT}	INFO	[jepsen worker 1] jepsen.util: 11	:invoke	:echo	"Please echo 83"
+2025-10-10 16:25:37,178{GMT}	INFO	[jepsen worker 3] jepsen.util: 13	:info	:echo	"Please echo 87"	:net-timeout
+2025-10-10 16:25:37,544{GMT}	INFO	[jepsen worker 7] jepsen.util: 17	:info	:echo	"Please echo 101"	:net-timeout
+2025-10-10 16:25:37,783{GMT}	INFO	[jepsen worker 6] jepsen.util: 16	:info	:echo	"Please echo 112"	:net-timeout
+2025-10-10 16:25:38,126{GMT}	INFO	[jepsen worker 8] jepsen.util: 18	:info	:echo	"Please echo 5"	:net-timeout
+2025-10-10 16:25:38,293{GMT}	INFO	[jepsen worker 9] jepsen.util: 19	:info	:echo	"Please echo 64"	:net-timeout
+2025-10-10 16:25:38,539{GMT}	INFO	[jepsen worker 4] jepsen.util: 14	:info	:echo	"Please echo 90"	:net-timeout
+2025-10-10 16:25:38,888{GMT}	INFO	[jepsen worker 5] jepsen.util: 15	:info	:echo	"Please echo 99"	:net-timeout
+2025-10-10 16:25:38,997{GMT}	INFO	[jepsen worker 0] jepsen.util: 10	:info	:echo	"Please echo 125"	:net-timeout
+2025-10-10 16:25:39,339{GMT}	INFO	[jepsen worker 2] jepsen.util: 12	:info	:echo	"Please echo 17"	:net-timeout
+2025-10-10 16:25:39,694{GMT}	INFO	[jepsen worker 1] jepsen.util: 11	:info	:echo	"Please echo 83"	:net-timeout
+2025-10-10 16:25:39,709{GMT}	INFO	[jepsen test runner] jepsen.core: Run complete, writing
+2025-10-10 16:25:39,741{GMT}	INFO	[jepsen node n0] maelstrom.db: Tearing down n0
+2025-10-10 16:25:41,119{GMT}	INFO	[jepsen node n0] maelstrom.net: Shutting down Maelstrom network
+2025-10-10 16:25:41,121{GMT}	INFO	[jepsen test runner] jepsen.core: Analyzing...
+2025-10-10 16:25:41,344{GMT}	INFO	[jepsen test runner] jepsen.core: Analysis complete
+2025-10-10 16:25:41,351{GMT}	INFO	[jepsen results] jepsen.store: Wrote /home/helder/uni/4ano/1sem/tf/maelstrom/store/echo/20251010T162525.816+0100/results.edn
+2025-10-10 16:25:41,372{GMT}	INFO	[jepsen test runner] jepsen.core: {:perf {:latency-graph {:valid? true},
+        :rate-graph {:valid? true},
+        :valid? true},
+ :timeline {:valid? true},
+ :exceptions {:valid? true},
+ :stats {:valid? false,
+         :count 20,
+         :ok-count 0,
+         :fail-count 0,
+         :info-count 20,
+         :by-f {:echo {:valid? false,
+                       :count 20,
+                       :ok-count 0,
+                       :fail-count 0,
+                       :info-count 20}}},
+ :availability {:valid? true, :ok-fraction 0.0},
+ :net {:all {:send-count 22,
+             :recv-count 22,
+             :msg-count 22,
+             :msgs-per-op 1.1},
+       :clients {:send-count 22, :recv-count 22, :msg-count 22},
+       :servers {:send-count 0,
+                 :recv-count 0,
+                 :msg-count 0,
+                 :msgs-per-op 0.0},
+       :valid? true},
+ :workload {:valid? true, :errors ()},
+ :valid? false}
+
+
+Analysis invalid! (ﾉಥ益ಥ）ﾉ ┻━┻

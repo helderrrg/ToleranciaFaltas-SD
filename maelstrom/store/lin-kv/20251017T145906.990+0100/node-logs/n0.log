@@ -1,0 +1,16 @@
+DEBUG:root:received {"id":5,"src":"c5","dest":"n0","body":{"type":"init","node_id":"n0","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n0 initialized
+DEBUG:root:sending {"dest": "c5", "src": "n0", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":12,"src":"c12","dest":"n0","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c12", "src": "n0", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":14,"src":"c13","dest":"n0","body":{"key":0,"value":2,"type":"write","msg_id":1}}
+INFO:root:write 0 = 2
+ERROR:root:fatal exception in handler
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/ms.py", line 27, in exitOnError
+    fn(*args)
+    ~~^^^^^^^
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py", line 40, in handle
+    send(node_id,dest, type='align_store', key=msg.body.key, value=msg.body.to)
+                                                                   ^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'to'

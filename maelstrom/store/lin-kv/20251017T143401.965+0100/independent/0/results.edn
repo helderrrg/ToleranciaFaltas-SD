@@ -1,0 +1,58 @@
+{:linearizable
+ {:valid? false,
+  :configs
+  ({:model {:value 4},
+    :last-op
+    {:process 8,
+     :type :ok,
+     :f :cas,
+     :value [1 4],
+     :index 69,
+     :time 6002859732},
+    :pending
+    [{:process 0,
+      :type :invoke,
+      :f :read,
+      :value 1,
+      :index 70,
+      :time 6036861700}]}),
+  :final-paths
+  ([{:op
+     {:process 8,
+      :type :ok,
+      :f :cas,
+      :value [1 4],
+      :index 69,
+      :time 6002859732},
+     :model {:value 4}}
+    {:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 1,
+      :index 71,
+      :time 6041563778},
+     :model {:msg "can't read 1 from register 4"}}]),
+  :previous-ok
+  {:process 8,
+   :type :ok,
+   :f :cas,
+   :value [1 4],
+   :index 69,
+   :time 6002859732},
+  :last-op
+  {:process 8,
+   :type :ok,
+   :f :cas,
+   :value [1 4],
+   :index 69,
+   :time 6002859732},
+  :op
+  {:process 0,
+   :type :ok,
+   :f :read,
+   :value 1,
+   :index 71,
+   :time 6041563778}},
+ :timeline {:valid? true},
+ :valid? false}

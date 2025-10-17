@@ -1,0 +1,7 @@
+DEBUG:root:received {"id":3,"src":"c3","dest":"n3","body":{"type":"init","node_id":"n3","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n3 initialized
+DEBUG:root:sending {"dest": "c3", "src": "n3", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":70,"src":"c21","dest":"n3","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c21", "src": "n3", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":96,"src":"c21","dest":"n3","body":{"key":0,"type":"read","msg_id":2}}
+DEBUG:root:sending {"dest": "c21", "src": "n3", "body": {"msg_id": 3, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}

@@ -1,0 +1,55 @@
+DEBUG:root:received {"id":1,"src":"c1","dest":"n3","body":{"type":"init","node_id":"n3","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n3 initialized
+DEBUG:root:sending {"dest": "c1", "src": "n3", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":17,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":1}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 2, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":24,"src":"c18","dest":"n3","body":{"key":0,"from":1,"to":0,"type":"cas","msg_id":1}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 3, "in_reply_to": 1, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":26,"src":"c18","dest":"n3","body":{"key":0,"from":1,"to":3,"type":"cas","msg_id":2}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 4, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":31,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":2}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 5, "in_reply_to": 2, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":33,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":3}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 6, "in_reply_to": 3, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":35,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":4}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 7, "in_reply_to": 4, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":37,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":5}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 8, "in_reply_to": 5, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":47,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":6}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 9, "in_reply_to": 6, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":49,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":7}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 10, "in_reply_to": 7, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":52,"src":"c18","dest":"n3","body":{"key":0,"from":3,"to":3,"type":"cas","msg_id":3}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 11, "in_reply_to": 3, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":54,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":8}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 12, "in_reply_to": 8, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":58,"src":"c18","dest":"n3","body":{"key":0,"from":0,"to":4,"type":"cas","msg_id":4}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 13, "in_reply_to": 4, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":62,"src":"c18","dest":"n3","body":{"key":0,"from":2,"to":2,"type":"cas","msg_id":5}}
+INFO:root:casing 0
+DEBUG:root:sending {"dest": "c18", "src": "n3", "body": {"msg_id": 14, "in_reply_to": 5, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":67,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":9}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 15, "in_reply_to": 9, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":69,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":10}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 16, "in_reply_to": 10, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":72,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":11}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 17, "in_reply_to": 11, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":74,"src":"c15","dest":"n3","body":{"key":0,"type":"read","msg_id":12}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 18, "in_reply_to": 12, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":80,"src":"c15","dest":"n3","body":{"key":1,"type":"read","msg_id":13}}
+DEBUG:root:sending {"dest": "c15", "src": "n3", "body": {"msg_id": 19, "in_reply_to": 13, "type": "error", "code": 20, "text": "Key does not exist"}}
+DEBUG:root:received {"id":83,"src":"c18","dest":"n3","body":{"key":1,"value":0,"type":"write","msg_id":6}}
+INFO:root:write 1 = 0
+ERROR:root:fatal exception in handler
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/ms.py", line 27, in exitOnError
+    fn(*args)
+    ~~^^^^^^^
+  File "/home/helder/uni/4ano/1sem/tf/maelstrom/kit/lin-kv.py", line 40, in handle
+    send(node_id,dest, type='align_store', key=msg.body.key, value=msg.body.to)
+                                                                   ^^^^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'to'

@@ -1,0 +1,206 @@
+0	:invoke	:read	[0 nil]
+0	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+6	:invoke	:write	[0 2]
+7	:invoke	:cas	[0 [1 1]]
+7	:fail	:cas	[0 [1 1]]	[:key-does-not-exist Key does not exist]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+7	:invoke	:write	[0 3]
+5	:invoke	:read	[0 nil]
+5	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+0	:invoke	:read	[0 nil]
+8	:invoke	:write	[0 0]
+9	:invoke	:cas	[0 [1 0]]
+9	:fail	:cas	[0 [1 0]]	[:key-does-not-exist Key does not exist]
+9	:invoke	:cas	[0 [1 3]]
+9	:fail	:cas	[0 [1 3]]	[:key-does-not-exist Key does not exist]
+1	:invoke	:read	[0 nil]
+11	:invoke	:write	[0 2]
+6	:info	:write	[0 2]	:net-timeout
+2	:invoke	:read	[0 nil]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+7	:info	:write	[0 3]	:net-timeout
+0	:fail	:read	[0 nil]	:net-timeout
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+8	:info	:write	[0 0]	:net-timeout
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+4	:invoke	:read	[0 nil]
+1	:fail	:read	[0 nil]	:net-timeout
+4	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+11	:info	:write	[0 2]	:net-timeout
+5	:invoke	:read	[0 nil]
+18	:invoke	:cas	[0 [1 4]]
+2	:fail	:read	[0 nil]	:net-timeout
+19	:invoke	:write	[0 1]
+0	:invoke	:read	[0 nil]
+1	:invoke	:read	[0 nil]
+2	:invoke	:read	[0 nil]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+20	:invoke	:cas	[0 [1 2]]
+5	:fail	:read	[0 nil]	:net-timeout
+9	:invoke	:cas	[0 [3 3]]
+9	:fail	:cas	[0 [3 3]]	[:key-does-not-exist Key does not exist]
+18	:info	:cas	[0 [1 4]]	:net-timeout
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+30	:invoke	:cas	[0 [4 4]]
+19	:info	:write	[0 1]	:net-timeout
+31	:invoke	:cas	[0 [2 3]]
+0	:fail	:read	[0 nil]	:net-timeout
+1	:fail	:read	[0 nil]	:net-timeout
+9	:invoke	:cas	[0 [0 4]]
+9	:fail	:cas	[0 [0 4]]	[:key-does-not-exist Key does not exist]
+2	:fail	:read	[0 nil]	:net-timeout
+0	:invoke	:read	[0 nil]
+1	:invoke	:read	[0 nil]
+9	:invoke	:cas	[0 [2 2]]
+9	:fail	:cas	[0 [2 2]]	[:key-does-not-exist Key does not exist]
+2	:invoke	:read	[0 nil]
+10	:invoke	:cas	[0 [2 0]]
+10	:fail	:cas	[0 [2 0]]	[:key-does-not-exist Key does not exist]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+20	:info	:cas	[0 [1 2]]	:net-timeout
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+32	:invoke	:write	[0 4]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+3	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	[:key-does-not-exist Key does not exist]
+30	:info	:cas	[0 [4 4]]	:net-timeout
+42	:invoke	:cas	[0 [3 0]]
+31	:info	:cas	[0 [2 3]]	:net-timeout
+4	:invoke	:read	[1 nil]
+4	:fail	:read	[1 nil]	[:key-does-not-exist Key does not exist]
+5	:invoke	:read	[1 nil]
+3	:invoke	:read	[1 nil]
+3	:fail	:read	[1 nil]	[:key-does-not-exist Key does not exist]
+0	:fail	:read	[0 nil]	:net-timeout
+43	:invoke	:write	[1 0]
+1	:fail	:read	[0 nil]	:net-timeout
+9	:invoke	:write	[1 0]
+2	:fail	:read	[0 nil]	:net-timeout
+0	:invoke	:read	[1 nil]
+1	:invoke	:read	[1 nil]
+2	:invoke	:read	[1 nil]
+3	:invoke	:read	[1 nil]
+32	:info	:write	[0 4]	:net-timeout
+4	:invoke	:read	[1 nil]
+4	:fail	:read	[1 nil]	[:key-does-not-exist Key does not exist]
+4	:invoke	:read	[1 nil]
+4	:fail	:read	[1 nil]	[:key-does-not-exist Key does not exist]
+44	:invoke	:cas	[1 [1 2]]
+42	:info	:cas	[0 [3 0]]	:net-timeout
+54	:invoke	:cas	[1 [4 4]]
+10	:invoke	:write	[1 1]
+4	:invoke	:read	[1 nil]
+5	:fail	:read	[1 nil]	:net-timeout
+5	:invoke	:read	[1 nil]
+23	:invoke	:cas	[1 [0 4]]
+43	:info	:write	[1 0]	:net-timeout
+55	:invoke	:write	[1 3]
+9	:info	:write	[1 0]	:net-timeout
+21	:invoke	:cas	[1 [0 4]]
+0	:fail	:read	[1 nil]	:net-timeout
+1	:fail	:read	[1 nil]	:net-timeout
+0	:invoke	:read	[1 nil]
+1	:invoke	:read	[1 nil]
+2	:fail	:read	[1 nil]	:net-timeout
+2	:invoke	:read	[1 nil]
+3	:fail	:read	[1 nil]	:net-timeout
+3	:invoke	:read	[1 nil]
+44	:info	:cas	[1 [1 2]]	:net-timeout
+56	:invoke	:write	[1 4]
+54	:info	:cas	[1 [4 4]]	:net-timeout
+66	:invoke	:cas	[1 [4 3]]
+10	:info	:write	[1 1]	:net-timeout
+22	:invoke	:cas	[1 [0 4]]
+4	:fail	:read	[1 nil]	:net-timeout
+4	:invoke	:read	[1 nil]
+5	:fail	:read	[1 nil]	:net-timeout
+5	:invoke	:read	[1 nil]
+23	:info	:cas	[1 [0 4]]	:net-timeout
+55	:info	:write	[1 3]	:net-timeout
+67	:invoke	:write	[2 0]
+21	:info	:cas	[1 [0 4]]	:net-timeout
+33	:invoke	:cas	[2 [3 4]]
+35	:invoke	:write	[2 1]
+1	:fail	:read	[1 nil]	:net-timeout
+0	:fail	:read	[1 nil]	:net-timeout
+2	:fail	:read	[1 nil]	:net-timeout
+0	:invoke	:read	[2 nil]
+1	:invoke	:read	[2 nil]
+3	:fail	:read	[1 nil]	:net-timeout
+2	:invoke	:read	[2 nil]
+3	:invoke	:read	[2 nil]
+56	:info	:write	[1 4]	:net-timeout
+68	:invoke	:cas	[2 [0 3]]
+66	:info	:cas	[1 [4 3]]	:net-timeout
+78	:invoke	:write	[2 0]
+22	:info	:cas	[1 [0 4]]	:net-timeout
+34	:invoke	:write	[2 1]
+4	:fail	:read	[1 nil]	:net-timeout
+4	:invoke	:read	[2 nil]
+5	:fail	:read	[1 nil]	:net-timeout
+5	:invoke	:read	[2 nil]
+67	:info	:write	[2 0]	:net-timeout
+79	:invoke	:cas	[2 [1 2]]
+33	:info	:cas	[2 [3 4]]	:net-timeout
+45	:invoke	:write	[2 4]
+35	:info	:write	[2 1]	:net-timeout
+47	:invoke	:write	[2 2]
+0	:fail	:read	[2 nil]	:net-timeout
+0	:invoke	:read	[2 nil]
+1	:fail	:read	[2 nil]	:net-timeout
+2	:fail	:read	[2 nil]	:net-timeout
+1	:invoke	:read	[2 nil]
+3	:fail	:read	[2 nil]	:net-timeout
+2	:invoke	:read	[2 nil]
+68	:info	:cas	[2 [0 3]]	:net-timeout
+78	:info	:write	[2 0]	:net-timeout
+90	:invoke	:cas	[3 [0 3]]
+80	:invoke	:write	[3 2]
+34	:info	:write	[2 1]	:net-timeout
+46	:invoke	:cas	[3 [1 3]]
+4	:fail	:read	[2 nil]	:net-timeout
+3	:invoke	:read	[3 nil]
+5	:fail	:read	[2 nil]	:net-timeout
+4	:invoke	:read	[3 nil]
+79	:info	:cas	[2 [1 2]]	:net-timeout
+45	:info	:write	[2 4]	:net-timeout
+5	:invoke	:read	[3 nil]
+47	:info	:write	[2 2]	:net-timeout
+0	:fail	:read	[2 nil]	:net-timeout
+0	:invoke	:read	[3 nil]
+1	:fail	:read	[2 nil]	:net-timeout
+1	:invoke	:read	[3 nil]
+2	:fail	:read	[2 nil]	:net-timeout
+91	:invoke	:cas	[3 [1 3]]
+90	:info	:cas	[3 [0 3]]	:net-timeout
+80	:info	:write	[3 2]	:net-timeout
+92	:invoke	:cas	[3 [0 1]]
+46	:info	:cas	[3 [1 3]]	:net-timeout
+3	:fail	:read	[3 nil]	:net-timeout
+57	:invoke	:write	[3 0]
+2	:invoke	:read	[3 nil]
+4	:fail	:read	[3 nil]	:net-timeout
+58	:invoke	:cas	[3 [1 1]]
+5	:fail	:read	[3 nil]	:net-timeout
+0	:fail	:read	[3 nil]	:net-timeout
+59	:invoke	:write	[3 2]
+1	:fail	:read	[3 nil]	:net-timeout
+91	:info	:cas	[3 [1 3]]	:net-timeout
+92	:info	:cas	[3 [0 1]]	:net-timeout
+57	:info	:write	[3 0]	:net-timeout
+2	:fail	:read	[3 nil]	:net-timeout
+58	:info	:cas	[3 [1 1]]	:net-timeout
+59	:info	:write	[3 2]	:net-timeout

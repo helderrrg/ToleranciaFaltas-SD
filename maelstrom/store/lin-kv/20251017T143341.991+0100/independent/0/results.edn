@@ -1,0 +1,58 @@
+{:linearizable
+ {:valid? false,
+  :configs
+  ({:model {:value 2},
+    :last-op
+    {:process 8,
+     :type :ok,
+     :f :cas,
+     :value [4 2],
+     :index 69,
+     :time 6308158301},
+    :pending
+    [{:process 9,
+      :type :invoke,
+      :f :cas,
+      :value [4 3],
+      :index 70,
+      :time 6700501903}]}),
+  :final-paths
+  ([{:op
+     {:process 8,
+      :type :ok,
+      :f :cas,
+      :value [4 2],
+      :index 69,
+      :time 6308158301},
+     :model {:value 2}}
+    {:op
+     {:process 9,
+      :type :ok,
+      :f :cas,
+      :value [4 3],
+      :index 71,
+      :time 6706011780},
+     :model {:msg "can't CAS 2 from 4 to 3"}}]),
+  :previous-ok
+  {:process 8,
+   :type :ok,
+   :f :cas,
+   :value [4 2],
+   :index 69,
+   :time 6308158301},
+  :last-op
+  {:process 8,
+   :type :ok,
+   :f :cas,
+   :value [4 2],
+   :index 69,
+   :time 6308158301},
+  :op
+  {:process 9,
+   :type :ok,
+   :f :cas,
+   :value [4 3],
+   :index 71,
+   :time 6706011780}},
+ :timeline {:valid? true},
+ :valid? false}
