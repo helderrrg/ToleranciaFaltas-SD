@@ -1,0 +1,42 @@
+{:index 0, :time 14501507, :type :invoke, :process 0, :f :read, :value nil}
+{:index 1, :time 23608880, :type :info, :process :nemesis, :f :start-partition, :value :majorities-ring}
+{:index 2, :time 33026989, :type :info, :process :nemesis, :f :start-partition, :value [:isolated {"n0" #{"n5" "n4"}, "n1" #{"n2" "n3"}, "n2" #{"n1" "n3"}, "n3" #{"n2" "n1"}, "n4" #{"n5" "n0"}, "n5" #{"n4" "n0"}}]}
+{:index 3, :time 214396756, :type :invoke, :process 6, :f :cas, :value [2 1]}
+{:index 4, :time 579655790, :type :invoke, :process 7, :f :write, :value 3}
+{:index 5, :time 595656796, :type :invoke, :process 8, :f :cas, :value [0 1]}
+{:index 6, :time 766264301, :type :invoke, :process 9, :f :cas, :value [1 1]}
+{:index 7, :time 1029665686, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}
+{:index 8, :time 1107756990, :type :invoke, :process 0, :f :read, :value nil}
+{:index 9, :time 1220712034, :type :info, :process 6, :f :cas, :value [2 1], :error :net-timeout}
+{:index 10, :time 1506204490, :type :invoke, :process 10, :f :cas, :value [1 4]}
+{:index 11, :time 1583572855, :type :info, :process 7, :f :write, :value 3, :error :net-timeout}
+{:index 12, :time 1600662293, :type :info, :process 8, :f :cas, :value [0 1], :error :net-timeout}
+{:index 13, :time 1664481420, :type :invoke, :process 20, :f :cas, :value [1 0]}
+{:index 14, :time 1769973021, :type :info, :process 9, :f :cas, :value [1 1], :error :net-timeout}
+{:index 15, :time 1874503472, :type :invoke, :process 1, :f :read, :value nil}
+{:index 16, :time 2109628740, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}
+{:index 17, :time 2122412337, :type :invoke, :process 0, :f :read, :value nil}
+{:index 18, :time 2150571456, :type :invoke, :process 2, :f :read, :value nil}
+{:index 19, :time 2487693197, :type :invoke, :process 18, :f :write, :value 2}
+{:index 20, :time 2509463478, :type :info, :process 10, :f :cas, :value [1 4], :error :net-timeout}
+{:index 21, :time 2561571900, :type :invoke, :process 3, :f :read, :value nil}
+{:index 22, :time 2665124317, :type :info, :process 20, :f :cas, :value [1 0], :error :net-timeout}
+{:index 23, :time 2875304261, :type :fail, :process 1, :f :read, :value nil, :error :net-timeout}
+{:index 24, :time 2949397173, :type :invoke, :process 1, :f :read, :value nil}
+{:index 25, :time 3013407490, :type :invoke, :process 4, :f :read, :value nil}
+{:index 26, :time 3111064605, :type :invoke, :process 19, :f :cas, :value [3 4]}
+{:index 27, :time 3124223392, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}
+{:index 28, :time 3151376525, :type :fail, :process 2, :f :read, :value nil, :error :net-timeout}
+{:index 29, :time 3320961477, :type :invoke, :process 32, :f :cas, :value [1 0]}
+{:index 30, :time 3488344938, :type :info, :process 18, :f :write, :value 2, :error :net-timeout}
+{:index 31, :time 3562345716, :type :fail, :process 3, :f :read, :value nil, :error :net-timeout}
+{:index 32, :time 3658009969, :type :invoke, :process 5, :f :read, :value nil}
+{:index 33, :time 3836257939, :type :invoke, :process 30, :f :cas, :value [2 4]}
+{:index 34, :time 3950622041, :type :fail, :process 1, :f :read, :value nil, :error :net-timeout}
+{:index 35, :time 4015019928, :type :fail, :process 4, :f :read, :value nil, :error :net-timeout}
+{:index 36, :time 4105050807, :type :invoke, :process 0, :f :read, :value nil}
+{:index 37, :time 4112812773, :type :info, :process 19, :f :cas, :value [3 4], :error :net-timeout}
+{:index 38, :time 4322192512, :type :info, :process 32, :f :cas, :value [1 0], :error :net-timeout}
+{:index 41, :time 4659326232, :type :fail, :process 5, :f :read, :value nil, :error :net-timeout}
+{:index 42, :time 4838474389, :type :info, :process 30, :f :cas, :value [2 4], :error :net-timeout}
+{:index 46, :time 5107092555, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}

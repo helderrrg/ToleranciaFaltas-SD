@@ -1,0 +1,246 @@
+<html><head><style>.ops        { position: absolute; }
+.op         { position: absolute; padding: 2px; border-radius: 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); transition: all 0.3s cubic-bezier(.25,.8,.25,1); overflow: hidden; }
+.op.invoke  { background: #eeeeee; }
+.op.ok      { background: #6DB6FE; }
+.op.info    { background: #FFAA26; }
+.op.fail    { background: #FEB5DA; }
+.op:target  { box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22); }
+</style></head><body><div><a href="/">jepsen</a> / <a href="/files/lin-kv">lin-kv</a> / <a href="/files/lin-kv/20251121T144446.347Z">20251121T144446.347Z</a> / <a href="/files/lin-kv/20251121T144446.347Z/">independent</a> / <a href="/files/lin-kv/20251121T144446.347Z/independent/1">1</a></div><h1>lin-kv key 1</h1><div class="ops"><a href="#i1"><div class="op info" id="i1" style="width:100;left:0;top:0;height:16" title="Msg: :majorities-ring
+Err: nil
+Wall-clock Time: 2025-11-21T14:44:46.370Z
+
+Op:
+{:process :nemesis
+ :type :info
+ :f :start-partition
+ :index 1
+ :value :majorities-ring}">:nemesis start-partition <br /></div></a><a href="#i2"><div class="op info" id="i2" style="width:100;left:0;top:16;height:16" title="Msg: [:isolated {&quot;n0&quot; #{&quot;n5&quot; &quot;n4&quot;}, &quot;n1&quot; #{&quot;n2&quot; &quot;n3&quot;}, &quot;n2&quot; #{&quot;n1&quot; &quot;n3&quot;}, &quot;n3&quot; #{&quot;n2&quot; &quot;n1&quot;}, &quot;n4&quot; #{&quot;n5&quot; &quot;n0&quot;}, &quot;n5&quot; #{&quot;n4&quot; &quot;n0&quot;}}]
+Err: nil
+Wall-clock Time: 2025-11-21T14:44:46.380Z
+
+Op:
+{:process :nemesis
+ :type :info
+ :f :start-partition
+ :index 2
+ :value [:isolated {&quot;n0&quot; #{&quot;n5&quot; &quot;n4&quot;}, &quot;n1&quot; #{&quot;n2&quot; &quot;n3&quot;}, &quot;n2&quot; #{&quot;n1&quot; &quot;n3&quot;}, &quot;n3&quot; #{&quot;n2&quot; &quot;n1&quot;}, &quot;n4&quot; #{&quot;n5&quot; &quot;n0&quot;}, &quot;n5&quot; #{&quot;n4&quot; &quot;n0&quot;}}]}">:nemesis start-partition <br /></div></a><a href="#i48"><div class="op info" id="i48" style="width:100;left:1166;top:32;height:720" title="Dur: 1004 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:51.813Z
+
+Op:
+{:process 44
+ :type :info
+ :f :write
+ :index 48
+ :error :net-timeout
+ :value 4}">44 write 4</div></a><a href="#i49"><div class="op fail" id="i49" style="width:100;left:212;top:48;height:96" title="Dur: 1003 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:51.907Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 49
+ :error :net-timeout
+ :value }">1 read </div></a><a href="#i52"><div class="op info" id="i52" style="width:100;left:742;top:64;height:688" title="Dur: 1003 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:52.196Z
+
+Op:
+{:process 22
+ :type :info
+ :f :write
+ :index 52
+ :error :net-timeout
+ :value 2}">22 write 2</div></a><a href="#i53"><div class="op fail" id="i53" style="width:100;left:318;top:80;height:128" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:52.210Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 53
+ :error :net-timeout
+ :value }">2 read </div></a><a href="#i54"><div class="op fail" id="i54" style="width:100;left:424;top:96;height:128" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:52.286Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 54
+ :error :net-timeout
+ :value }">3 read </div></a><a href="#i56"><div class="op fail" id="i56" style="width:100;left:106;top:112;height:144" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:52.607Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 56
+ :error :net-timeout
+ :value }">0 read </div></a><a href="#i58"><div class="op info" id="i58" style="width:100;left:954;top:160;height:592" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:52.985Z
+
+Op:
+{:process 42
+ :type :info
+ :f :cas
+ :index 58
+ :error :net-timeout
+ :value [0 0]}">42 cas [0 0]</div></a><a href="#i60"><div class="op fail" id="i60" style="width:100;left:530;top:176;height:144" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:53.180Z
+
+Op:
+{:process 4
+ :type :fail
+ :f :read
+ :index 60
+ :error :net-timeout
+ :value }">4 read </div></a><a href="#i62"><div class="op info" id="i62" style="width:100;left:848;top:240;height:512" title="Dur: 1003 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:53.542Z
+
+Op:
+{:process 31
+ :type :info
+ :f :cas
+ :index 62
+ :error :net-timeout
+ :value [3 4]}">31 cas [3 4]</div></a><a href="#i64"><div class="op fail" id="i64" style="width:100;left:636;top:272;height:112" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:53.834Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 64
+ :error :net-timeout
+ :value }">5 read </div></a><a href="#i66"><div class="op info" id="i66" style="width:100;left:1272;top:304;height:448" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:54.110Z
+
+Op:
+{:process 54
+ :type :info
+ :f :cas
+ :index 66
+ :error :net-timeout
+ :value [1 1]}">54 cas [1 1]</div></a><a href="#i67"><div class="op fail" id="i67" style="width:100;left:106;top:336;height:96" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:54.249Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 67
+ :error :net-timeout
+ :value }">0 read </div></a><a href="#i70"><div class="op info" id="i70" style="width:100;left:1060;top:368;height:384" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:54.593Z
+
+Op:
+{:process 43
+ :type :info
+ :f :write
+ :index 70
+ :error :net-timeout
+ :value 2}">43 write 2</div></a><a href="#i72"><div class="op fail" id="i72" style="width:100;left:212;top:400;height:112" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:54.981Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 72
+ :error :net-timeout
+ :value }">1 read </div></a><a href="#i74"><div class="op fail" id="i74" style="width:100;left:106;top:448;height:96" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:55.251Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 74
+ :error :net-timeout
+ :value }">0 read </div></a><a href="#i76"><div class="op fail" id="i76" style="width:100;left:318;top:464;height:112" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:55.476Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 76
+ :error :net-timeout
+ :value }">2 read </div></a><a href="#i77"><div class="op fail" id="i77" style="width:100;left:424;top:496;height:96" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:55.738Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 77
+ :error :net-timeout
+ :value }">3 read </div></a><a href="#i80"><div class="op info" id="i80" style="width:100;left:1590;top:528;height:224" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:56.115Z
+
+Op:
+{:process 66
+ :type :info
+ :f :cas
+ :index 80
+ :error :net-timeout
+ :value [3 3]}">66 cas [3 3]</div></a><a href="#i82"><div class="op fail" id="i82" style="width:100;left:106;top:560;height:112" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:56.477Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 82
+ :error :net-timeout
+ :value }">0 read </div></a><a href="#i83"><div class="op info" id="i83" style="width:100;left:1378;top:608;height:144" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:56.812Z
+
+Op:
+{:process 55
+ :type :info
+ :f :write
+ :index 83
+ :error :net-timeout
+ :value 4}">55 write 4</div></a><a href="#i84"><div class="op info" id="i84" style="width:100;left:1484;top:624;height:128" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:56.917Z
+
+Op:
+{:process 56
+ :type :info
+ :f :cas
+ :index 84
+ :error :net-timeout
+ :value [1 2]}">56 cas [1 2]</div></a><a href="#i85"><div class="op fail" id="i85" style="width:100;left:424;top:656;height:64" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-11-21T14:44:57.280Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 85
+ :error :net-timeout
+ :value }">3 read </div></a></div></body></html>

@@ -1,0 +1,240 @@
+6	:invoke	:cas	[0 [4 0]]
+:nemesis	:info	:start-partition	:minority-third
+2	:invoke	:read	[0 nil]
+:nemesis	:info	:start-partition	[:isolated {"n3" #{"n2" "n5" "n1" "n4" "n0"}, "n2" #{"n3"}, "n5" #{"n3"}, "n1" #{"n3"}, "n4" #{"n3"}, "n0" #{"n3"}}]
+6	:fail	:cas	[0 [4 0]]	[:not-supported nil]
+3	:invoke	:read	[0 nil]
+6	:invoke	:cas	[0 [2 4]]
+6	:fail	:cas	[0 [2 4]]	[:not-supported nil]
+6	:invoke	:cas	[0 [4 3]]
+6	:fail	:cas	[0 [4 3]]	[:not-supported nil]
+6	:invoke	:cas	[0 [4 0]]
+6	:fail	:cas	[0 [4 0]]	[:not-supported nil]
+0	:invoke	:read	[0 nil]
+1	:invoke	:read	[0 nil]
+4	:invoke	:read	[0 nil]
+10	:invoke	:write	[0 1]
+5	:invoke	:read	[0 nil]
+6	:invoke	:cas	[0 [3 2]]
+6	:fail	:cas	[0 [3 2]]	[:not-supported nil]
+6	:invoke	:cas	[0 [4 0]]
+6	:fail	:cas	[0 [4 0]]	[:not-supported nil]
+6	:invoke	:cas	[0 [0 0]]
+6	:fail	:cas	[0 [0 0]]	[:not-supported nil]
+6	:invoke	:cas	[0 [1 2]]
+6	:fail	:cas	[0 [1 2]]	[:not-supported nil]
+6	:invoke	:cas	[0 [3 0]]
+6	:fail	:cas	[0 [3 0]]	[:not-supported nil]
+6	:invoke	:cas	[0 [4 1]]
+6	:fail	:cas	[0 [4 1]]	[:not-supported nil]
+2	:fail	:read	[0 nil]	:net-timeout
+2	:invoke	:read	[0 nil]
+6	:invoke	:write	[0 0]
+7	:invoke	:cas	[0 [0 0]]
+7	:fail	:cas	[0 [0 0]]	[:not-supported nil]
+3	:fail	:read	[0 nil]	:net-timeout
+8	:invoke	:cas	[0 [3 0]]
+8	:fail	:cas	[0 [3 0]]	[:not-supported nil]
+9	:invoke	:cas	[0 [4 4]]
+9	:fail	:cas	[0 [4 4]]	[:not-supported nil]
+11	:invoke	:cas	[0 [2 3]]
+11	:fail	:cas	[0 [2 3]]	[:not-supported nil]
+0	:fail	:read	[0 nil]	:net-timeout
+1	:fail	:read	[0 nil]	:net-timeout
+11	:invoke	:cas	[0 [1 1]]
+11	:fail	:cas	[0 [1 1]]	[:not-supported nil]
+4	:fail	:read	[0 nil]	:net-timeout
+10	:info	:write	[0 1]	:net-timeout
+0	:invoke	:read	[0 nil]
+5	:fail	:read	[0 nil]	:net-timeout
+7	:invoke	:cas	[0 [1 4]]
+7	:fail	:cas	[0 [1 4]]	[:not-supported nil]
+1	:invoke	:read	[0 nil]
+7	:invoke	:write	[0 2]
+8	:invoke	:write	[0 2]
+9	:invoke	:cas	[0 [4 1]]
+9	:fail	:cas	[0 [4 1]]	[:not-supported nil]
+2	:fail	:read	[0 nil]	:net-timeout
+6	:info	:write	[0 0]	:net-timeout
+5	:invoke	:read	[0 nil]
+18	:invoke	:cas	[0 [0 4]]
+9	:invoke	:cas	[0 [1 3]]
+9	:fail	:cas	[0 [1 3]]	[:not-supported nil]
+9	:invoke	:cas	[0 [1 2]]
+9	:fail	:cas	[0 [1 2]]	[:not-supported nil]
+2	:invoke	:read	[0 nil]
+3	:invoke	:read	[0 nil]
+0	:fail	:read	[0 nil]	:net-timeout
+11	:invoke	:cas	[0 [2 1]]
+11	:fail	:cas	[0 [2 1]]	[:not-supported nil]
+1	:fail	:read	[0 nil]	:net-timeout
+7	:info	:write	[0 2]	:net-timeout
+19	:invoke	:cas	[0 [3 4]]
+8	:info	:write	[0 2]	:net-timeout
+0	:invoke	:read	[0 nil]
+1	:invoke	:read	[0 nil]
+20	:invoke	:cas	[0 [3 2]]
+5	:fail	:read	[0 nil]	:net-timeout
+18	:info	:cas	[0 [0 4]]	:net-timeout
+4	:invoke	:read	[0 nil]
+30	:invoke	:write	[0 3]
+5	:invoke	:read	[0 nil]
+2	:fail	:read	[0 nil]	:net-timeout
+2	:invoke	:read	[0 nil]
+3	:fail	:read	[0 nil]	:net-timeout
+3	:invoke	:read	[0 nil]
+9	:invoke	:cas	[0 [2 0]]
+9	:fail	:cas	[0 [2 0]]	[:not-supported nil]
+9	:invoke	:cas	[0 [2 3]]
+9	:fail	:cas	[0 [2 3]]	[:not-supported nil]
+19	:info	:cas	[0 [3 4]]	:net-timeout
+22	:invoke	:write	[0 4]
+0	:fail	:read	[0 nil]	:net-timeout
+1	:fail	:read	[0 nil]	:net-timeout
+11	:invoke	:cas	[0 [1 0]]
+11	:fail	:cas	[0 [1 0]]	[:not-supported nil]
+20	:info	:cas	[0 [3 2]]	:net-timeout
+0	:invoke	:read	[0 nil]
+1	:invoke	:read	[0 nil]
+31	:invoke	:cas	[0 [4 0]]
+32	:invoke	:write	[0 1]
+4	:fail	:read	[0 nil]	:net-timeout
+30	:info	:write	[0 3]	:net-timeout
+4	:invoke	:read	[0 nil]
+42	:invoke	:cas	[0 [2 3]]
+5	:fail	:read	[0 nil]	:net-timeout
+5	:invoke	:read	[0 nil]
+2	:fail	:read	[0 nil]	:net-timeout
+2	:invoke	:read	[0 nil]
+9	:invoke	:cas	[0 [2 4]]
+9	:fail	:cas	[0 [2 4]]	[:not-supported nil]
+3	:fail	:read	[0 nil]	:net-timeout
+3	:invoke	:read	[0 nil]
+9	:invoke	:write	[0 0]
+11	:invoke	:write	[0 1]
+22	:info	:write	[0 4]	:net-timeout
+34	:invoke	:cas	[1 [1 1]]
+0	:fail	:read	[0 nil]	:net-timeout
+0	:invoke	:read	[1 nil]
+1	:fail	:read	[0 nil]	:net-timeout
+1	:invoke	:read	[1 nil]
+31	:info	:cas	[0 [4 0]]	:net-timeout
+43	:invoke	:write	[1 3]
+32	:info	:write	[0 1]	:net-timeout
+4	:fail	:read	[0 nil]	:net-timeout
+42	:info	:cas	[0 [2 3]]	:net-timeout
+54	:invoke	:cas	[1 [2 1]]
+5	:fail	:read	[0 nil]	:net-timeout
+44	:invoke	:cas	[1 [3 1]]
+2	:fail	:read	[0 nil]	:net-timeout
+4	:invoke	:read	[1 nil]
+5	:invoke	:read	[1 nil]
+3	:fail	:read	[0 nil]	:net-timeout
+2	:invoke	:read	[1 nil]
+9	:info	:write	[0 0]	:net-timeout
+21	:invoke	:write	[1 2]
+3	:invoke	:read	[1 nil]
+11	:info	:write	[0 1]	:net-timeout
+23	:invoke	:write	[1 3]
+34	:info	:cas	[1 [1 1]]	:net-timeout
+46	:invoke	:write	[1 0]
+0	:fail	:read	[1 nil]	:net-timeout
+0	:invoke	:read	[1 nil]
+1	:fail	:read	[1 nil]	:net-timeout
+1	:invoke	:read	[1 nil]
+43	:info	:write	[1 3]	:net-timeout
+55	:invoke	:write	[1 4]
+54	:info	:cas	[1 [2 1]]	:net-timeout
+66	:invoke	:cas	[1 [4 3]]
+44	:info	:cas	[1 [3 1]]	:net-timeout
+56	:invoke	:write	[2 2]
+4	:fail	:read	[1 nil]	:net-timeout
+4	:invoke	:read	[2 nil]
+5	:fail	:read	[1 nil]	:net-timeout
+5	:invoke	:read	[2 nil]
+2	:fail	:read	[1 nil]	:net-timeout
+2	:invoke	:read	[2 nil]
+21	:info	:write	[1 2]	:net-timeout
+3	:fail	:read	[1 nil]	:net-timeout
+33	:invoke	:cas	[2 [1 2]]
+33	:fail	:cas	[2 [1 2]]	[:not-supported nil]
+23	:info	:write	[1 3]	:net-timeout
+46	:info	:write	[1 0]	:net-timeout
+3	:invoke	:read	[2 nil]
+33	:invoke	:write	[2 0]
+0	:fail	:read	[1 nil]	:net-timeout
+0	:invoke	:read	[2 nil]
+1	:fail	:read	[1 nil]	:net-timeout
+58	:invoke	:cas	[2 [3 3]]
+1	:invoke	:read	[2 nil]
+55	:info	:write	[1 4]	:net-timeout
+67	:invoke	:write	[2 2]
+66	:info	:cas	[1 [4 3]]	:net-timeout
+78	:invoke	:cas	[2 [2 1]]
+56	:info	:write	[2 2]	:net-timeout
+4	:fail	:read	[2 nil]	:net-timeout
+4	:invoke	:read	[2 nil]
+5	:fail	:read	[2 nil]	:net-timeout
+5	:invoke	:read	[2 nil]
+2	:fail	:read	[2 nil]	:net-timeout
+2	:invoke	:read	[2 nil]
+68	:invoke	:write	[2 0]
+35	:invoke	:cas	[2 [4 1]]
+35	:fail	:cas	[2 [4 1]]	[:not-supported nil]
+3	:fail	:read	[2 nil]	:net-timeout
+33	:info	:write	[2 0]	:net-timeout
+0	:fail	:read	[2 nil]	:net-timeout
+45	:invoke	:write	[2 4]
+0	:invoke	:read	[2 nil]
+35	:invoke	:cas	[2 [3 1]]
+58	:info	:cas	[2 [3 3]]	:net-timeout
+35	:fail	:cas	[2 [3 1]]	[:not-supported nil]
+1	:fail	:read	[2 nil]	:net-timeout
+1	:invoke	:read	[2 nil]
+67	:info	:write	[2 2]	:net-timeout
+70	:invoke	:cas	[3 [3 4]]
+78	:info	:cas	[2 [2 1]]	:net-timeout
+3	:invoke	:read	[3 nil]
+90	:invoke	:write	[3 1]
+4	:fail	:read	[2 nil]	:net-timeout
+5	:fail	:read	[2 nil]	:net-timeout
+4	:invoke	:read	[3 nil]
+5	:invoke	:read	[3 nil]
+2	:fail	:read	[2 nil]	:net-timeout
+79	:invoke	:write	[3 0]
+35	:invoke	:cas	[3 [2 1]]
+35	:fail	:cas	[3 [2 1]]	[:not-supported nil]
+35	:invoke	:write	[3 4]
+2	:invoke	:read	[3 nil]
+68	:info	:write	[2 0]	:net-timeout
+80	:invoke	:write	[3 0]
+45	:info	:write	[2 4]	:net-timeout
+57	:invoke	:write	[3 1]
+0	:fail	:read	[2 nil]	:net-timeout
+0	:invoke	:read	[3 nil]
+1	:fail	:read	[2 nil]	:net-timeout
+1	:invoke	:read	[3 nil]
+70	:info	:cas	[3 [3 4]]	:net-timeout
+82	:invoke	:cas	[3 [2 1]]
+3	:fail	:read	[3 nil]	:net-timeout
+90	:info	:write	[3 1]	:net-timeout
+102	:invoke	:write	[3 4]
+4	:fail	:read	[3 nil]	:net-timeout
+5	:fail	:read	[3 nil]	:net-timeout
+3	:invoke	:read	[3 nil]
+79	:info	:write	[3 0]	:net-timeout
+35	:info	:write	[3 4]	:net-timeout
+2	:fail	:read	[3 nil]	:net-timeout
+2	:invoke	:read	[3 nil]
+91	:invoke	:write	[3 3]
+80	:info	:write	[3 0]	:net-timeout
+4	:invoke	:read	[3 nil]
+57	:info	:write	[3 1]	:net-timeout
+0	:fail	:read	[3 nil]	:net-timeout
+1	:fail	:read	[3 nil]	:net-timeout
+82	:info	:cas	[3 [2 1]]	:net-timeout
+102	:info	:write	[3 4]	:net-timeout
+3	:fail	:read	[3 nil]	:net-timeout
+2	:fail	:read	[3 nil]	:net-timeout
+91	:info	:write	[3 3]	:net-timeout
+4	:fail	:read	[3 nil]	:net-timeout

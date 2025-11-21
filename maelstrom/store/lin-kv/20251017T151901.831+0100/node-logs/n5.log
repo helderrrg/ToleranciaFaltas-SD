@@ -1,0 +1,4 @@
+  File "/home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/kit/lin-kv.py", line 71
+    reply(msg, type='cas_ok')
+    ^^^^^
+IndentationError: expected an indented block after 'while' statement on line 69

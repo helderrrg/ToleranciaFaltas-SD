@@ -1,0 +1,194 @@
+{:index 0, :time 9617829, :type :invoke, :process 6, :f :cas, :value [0 [3 2]]}
+{:index 1, :time 28063989, :type :fail, :process 6, :f :cas, :value [0 [3 2]], :error [:key-does-not-exist "Key does not exist"]}
+{:index 2, :time 112100491, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 3, :time 122304794, :type :fail, :process 1, :f :read, :value [0 nil], :error [:key-does-not-exist "Key does not exist"]}
+{:index 4, :time 292425906, :type :invoke, :process 6, :f :write, :value [0 0]}
+{:index 5, :time 330645564, :type :ok, :process 6, :f :write, :value [0 0]}
+{:index 6, :time 456810764, :type :invoke, :process 3, :f :read, :value [0 nil]}
+{:index 7, :time 467902920, :type :ok, :process 3, :f :read, :value [0 0]}
+{:index 8, :time 571668104, :type :invoke, :process 4, :f :read, :value [0 nil]}
+{:index 9, :time 580667227, :type :ok, :process 4, :f :read, :value [0 0]}
+{:index 10, :time 587007251, :type :invoke, :process 6, :f :write, :value [0 4]}
+{:index 11, :time 620529744, :type :ok, :process 6, :f :write, :value [0 4]}
+{:index 12, :time 723844268, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 13, :time 732157368, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 14, :time 922887654, :type :invoke, :process 7, :f :cas, :value [0 [3 1]]}
+{:index 15, :time 930465539, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 16, :time 931783092, :type :fail, :process 7, :f :cas, :value [0 [3 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 17, :time 936309689, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 18, :time 1030850908, :type :invoke, :process 9, :f :cas, :value [0 [2 0]]}
+{:index 19, :time 1039727153, :type :fail, :process 9, :f :cas, :value [0 [2 0]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 20, :time 1142721509, :type :invoke, :process 10, :f :write, :value [0 4]}
+{:index 21, :time 1178885648, :type :ok, :process 10, :f :write, :value [0 4]}
+{:index 22, :time 1222417177, :type :invoke, :process 11, :f :cas, :value [0 [2 1]]}
+{:index 23, :time 1225692492, :type :fail, :process 11, :f :cas, :value [0 [2 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 24, :time 1353359043, :type :invoke, :process 6, :f :cas, :value [0 [1 1]]}
+{:index 25, :time 1362279164, :type :fail, :process 6, :f :cas, :value [0 [1 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 26, :time 1490022856, :type :invoke, :process 6, :f :write, :value [0 4]}
+{:index 27, :time 1524811365, :type :ok, :process 6, :f :write, :value [0 4]}
+{:index 28, :time 1609932016, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 29, :time 1613415660, :type :ok, :process 1, :f :read, :value [0 4]}
+{:index 30, :time 1692165379, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 31, :time 1695567482, :type :ok, :process 2, :f :read, :value [0 4]}
+{:index 32, :time 1882024773, :type :invoke, :process 6, :f :cas, :value [0 [4 1]]}
+{:index 33, :time 1908102992, :type :ok, :process 6, :f :cas, :value [0 [4 1]]}
+{:index 34, :time 2039376822, :type :invoke, :process 4, :f :read, :value [0 nil]}
+{:index 35, :time 2046058275, :type :ok, :process 4, :f :read, :value [0 1]}
+{:index 36, :time 2172884293, :type :invoke, :process 6, :f :cas, :value [0 [0 3]]}
+{:index 37, :time 2180396561, :type :fail, :process 6, :f :cas, :value [0 [0 3]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 38, :time 2204257479, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 39, :time 2210470107, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 40, :time 2307668169, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 41, :time 2313374471, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 42, :time 2474993970, :type :invoke, :process 8, :f :cas, :value [0 [0 3]]}
+{:index 43, :time 2477903699, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 44, :time 2483875522, :type :fail, :process 8, :f :cas, :value [0 [0 3]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 45, :time 2484194572, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 46, :time 2503330095, :type :invoke, :process 10, :f :cas, :value [0 [4 0]]}
+{:index 47, :time 2510183061, :type :fail, :process 10, :f :cas, :value [0 [4 0]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 48, :time 2652795089, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 49, :time 2658380393, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 50, :time 2669391170, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 51, :time 2675050772, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 52, :time 2777823919, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 53, :time 2778417053, :type :invoke, :process 6, :f :write, :value [0 1]}
+{:index 54, :time 2781114033, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 55, :time 2807028099, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 56, :time 2808170131, :type :ok, :process 6, :f :write, :value [0 1]}
+{:index 57, :time 2811643892, :type :ok, :process 2, :f :read, :value [0 1]}
+{:index 58, :time 2982727952, :type :invoke, :process 6, :f :cas, :value [0 [3 0]]}
+{:index 59, :time 2989679255, :type :fail, :process 6, :f :cas, :value [0 [3 0]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 60, :time 3097425339, :type :invoke, :process 6, :f :write, :value [0 0]}
+{:index 61, :time 3110318494, :type :invoke, :process 7, :f :cas, :value [0 [3 2]]}
+{:index 62, :time 3118335551, :type :fail, :process 7, :f :cas, :value [0 [3 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 63, :time 3130680472, :type :ok, :process 6, :f :write, :value [0 0]}
+{:index 64, :time 3283829460, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 65, :time 3290039019, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 66, :time 3417355582, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 67, :time 3423913229, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 68, :time 3439215331, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 69, :time 3442132900, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 70, :time 3526748790, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 71, :time 3531907738, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 72, :time 3563331745, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 73, :time 3568717378, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 74, :time 3727418274, :type :invoke, :process 11, :f :cas, :value [0 [3 2]]}
+{:index 75, :time 3733515873, :type :fail, :process 11, :f :cas, :value [0 [3 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 76, :time 3748424349, :type :invoke, :process 6, :f :cas, :value [0 [1 4]]}
+{:index 77, :time 3754503776, :type :fail, :process 6, :f :cas, :value [0 [1 4]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 78, :time 3850496963, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 79, :time 3853105777, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 80, :time 3941559773, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 81, :time 3946798943, :type :ok, :process 1, :f :read, :value [0 0]}
+{:index 82, :time 4047145794, :type :invoke, :process 6, :f :cas, :value [0 [4 1]]}
+{:index 83, :time 4052894274, :type :fail, :process 6, :f :cas, :value [0 [4 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 84, :time 4125620407, :type :invoke, :process 3, :f :read, :value [0 nil]}
+{:index 85, :time 4128347214, :type :ok, :process 3, :f :read, :value [0 0]}
+{:index 86, :time 4138275995, :type :invoke, :process 4, :f :read, :value [0 nil]}
+{:index 87, :time 4142093588, :type :ok, :process 4, :f :read, :value [0 0]}
+{:index 88, :time 4273810621, :type :invoke, :process 6, :f :cas, :value [0 [1 1]]}
+{:index 89, :time 4280742615, :type :fail, :process 6, :f :cas, :value [0 [1 1]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 90, :time 4304483944, :type :invoke, :process 6, :f :write, :value [0 4]}
+{:index 91, :time 4329530934, :type :ok, :process 6, :f :write, :value [0 4]}
+{:index 92, :time 4416753861, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 93, :time 4421702092, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 94, :time 4549825230, :type :invoke, :process 8, :f :cas, :value [0 [1 2]]}
+{:index 95, :time 4555864680, :type :fail, :process 8, :f :cas, :value [0 [1 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 96, :time 4694831679, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 97, :time 4699536113, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 98, :time 4730708246, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 99, :time 4734509302, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 100, :time 4902809337, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 101, :time 4907968106, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 102, :time 4913825150, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 103, :time 4919043109, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 104, :time 5083785620, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 105, :time 5088904689, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 106, :time 5098973650, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 107, :time 5104285911, :type :ok, :process 1, :f :read, :value [0 4]}
+{:index 108, :time 5116972480, :type :invoke, :process 6, :f :write, :value [0 1]}
+{:index 109, :time 5143851356, :type :ok, :process 6, :f :write, :value [0 1]}
+{:index 110, :time 5231791952, :type :invoke, :process 3, :f :read, :value [0 nil]}
+{:index 111, :time 5237134794, :type :ok, :process 3, :f :read, :value [0 1]}
+{:index 112, :time 5318435896, :type :invoke, :process 6, :f :write, :value [0 2]}
+{:index 113, :time 5350520024, :type :ok, :process 6, :f :write, :value [0 2]}
+{:index 114, :time 5516992136, :type :invoke, :process 5, :f :read, :value [0 nil]}
+{:index 115, :time 5523416693, :type :ok, :process 5, :f :read, :value [0 2]}
+{:index 116, :time 5636308141, :type :invoke, :process 6, :f :cas, :value [0 [1 4]]}
+{:index 117, :time 5641790398, :type :fail, :process 6, :f :cas, :value [0 [1 4]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 118, :time 5750083516, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 119, :time 5755083762, :type :ok, :process 0, :f :read, :value [0 2]}
+{:index 120, :time 5833949031, :type :invoke, :process 8, :f :cas, :value [0 [4 2]]}
+{:index 121, :time 5838293869, :type :fail, :process 8, :f :cas, :value [0 [4 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 122, :time 6009905898, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 123, :time 6014473677, :type :ok, :process 0, :f :read, :value [0 2]}
+{:index 124, :time 6113719235, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 125, :time 6118392326, :type :ok, :process 0, :f :read, :value [0 2]}
+{:index 126, :time 6245071357, :type :invoke, :process 11, :f :cas, :value [0 [2 3]]}
+{:index 127, :time 6272027960, :type :ok, :process 11, :f :cas, :value [0 [2 3]]}
+{:index 128, :time 6409939307, :type :invoke, :process 6, :f :write, :value [0 3]}
+{:index 129, :time 6443250506, :type :ok, :process 6, :f :write, :value [0 3]}
+{:index 130, :time 6556246907, :type :invoke, :process 6, :f :cas, :value [0 [3 0]]}
+{:index 131, :time 6587929308, :type :ok, :process 6, :f :cas, :value [0 [3 0]]}
+{:index 132, :time 6740911888, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 133, :time 6745250019, :type :ok, :process 1, :f :read, :value [0 0]}
+{:index 134, :time 6767195723, :type :invoke, :process 2, :f :read, :value [0 nil]}
+{:index 135, :time 6771288285, :type :ok, :process 2, :f :read, :value [0 0]}
+{:index 136, :time 6966184647, :type :invoke, :process 6, :f :write, :value [0 4]}
+{:index 137, :time 6979674884, :type :invoke, :process 4, :f :read, :value [0 nil]}
+{:index 138, :time 6985001119, :type :ok, :process 4, :f :read, :value [0 4]}
+{:index 139, :time 6995488380, :type :ok, :process 6, :f :write, :value [0 4]}
+{:index 140, :time 7131203205, :type :invoke, :process 6, :f :write, :value [0 0]}
+{:index 141, :time 7161151161, :type :ok, :process 6, :f :write, :value [0 0]}
+{:index 142, :time 7278497762, :type :invoke, :process 6, :f :write, :value [0 1]}
+{:index 143, :time 7288432375, :type :invoke, :process 7, :f :write, :value [0 1]}
+{:index 144, :time 7310033018, :type :ok, :process 6, :f :write, :value [0 1]}
+{:index 145, :time 7322585407, :type :ok, :process 7, :f :write, :value [0 1]}
+{:index 146, :time 7417745280, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 147, :time 7422259756, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 148, :time 7527794270, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 149, :time 7532303679, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 150, :time 7647966455, :type :invoke, :process 10, :f :cas, :value [0 [3 4]]}
+{:index 151, :time 7653092106, :type :fail, :process 10, :f :cas, :value [0 [3 4]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 152, :time 7732432563, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 153, :time 7736701274, :type :ok, :process 0, :f :read, :value [0 1]}
+{:index 154, :time 7814938956, :type :invoke, :process 6, :f :write, :value [0 2]}
+{:index 155, :time 7839933292, :type :ok, :process 6, :f :write, :value [0 2]}
+{:index 156, :time 7895667483, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 157, :time 7897468189, :type :ok, :process 0, :f :read, :value [0 2]}
+{:index 158, :time 7935379725, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 159, :time 7937430405, :type :ok, :process 1, :f :read, :value [0 2]}
+{:index 160, :time 8097919800, :type :invoke, :process 6, :f :cas, :value [0 [1 3]]}
+{:index 161, :time 8102754283, :type :fail, :process 6, :f :cas, :value [0 [1 3]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 162, :time 8239545096, :type :invoke, :process 3, :f :read, :value [0 nil]}
+{:index 163, :time 8243723081, :type :ok, :process 3, :f :read, :value [0 2]}
+{:index 164, :time 8381013892, :type :invoke, :process 6, :f :cas, :value [0 [4 2]]}
+{:index 165, :time 8385963814, :type :fail, :process 6, :f :cas, :value [0 [4 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 166, :time 8532292033, :type :invoke, :process 6, :f :write, :value [0 3]}
+{:index 167, :time 8542316189, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 168, :time 8546011555, :type :ok, :process 0, :f :read, :value [0 3]}
+{:index 169, :time 8560393521, :type :ok, :process 6, :f :write, :value [0 3]}
+{:index 170, :time 8645582586, :type :invoke, :process 7, :f :cas, :value [0 [2 2]]}
+{:index 171, :time 8649688176, :type :fail, :process 7, :f :cas, :value [0 [2 2]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 172, :time 8714719621, :type :invoke, :process 8, :f :write, :value [0 4]}
+{:index 173, :time 8737321489, :type :ok, :process 8, :f :write, :value [0 4]}
+{:index 174, :time 8909879332, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 175, :time 8912616230, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 176, :time 9066600388, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 177, :time 9070681656, :type :ok, :process 0, :f :read, :value [0 4]}
+{:index 178, :time 9208591156, :type :invoke, :process 11, :f :cas, :value [0 [4 0]]}
+{:index 179, :time 9238237253, :type :ok, :process 11, :f :cas, :value [0 [4 0]]}
+{:index 180, :time 9244040994, :type :invoke, :process 0, :f :read, :value [0 nil]}
+{:index 181, :time 9247726835, :type :ok, :process 0, :f :read, :value [0 0]}
+{:index 182, :time 9290138665, :type :invoke, :process 6, :f :cas, :value [0 [4 0]]}
+{:index 183, :time 9291656375, :type :fail, :process 6, :f :cas, :value [0 [4 0]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 184, :time 9425703710, :type :invoke, :process 1, :f :read, :value [0 nil]}
+{:index 185, :time 9430254447, :type :ok, :process 1, :f :read, :value [0 0]}
+{:index 186, :time 9586640529, :type :invoke, :process 6, :f :write, :value [0 3]}
+{:index 187, :time 9616258021, :type :ok, :process 6, :f :write, :value [0 3]}
+{:index 188, :time 9779559399, :type :invoke, :process 3, :f :read, :value [0 nil]}
+{:index 189, :time 9783492182, :type :ok, :process 3, :f :read, :value [0 3]}
+{:index 190, :time 9811037675, :type :invoke, :process 6, :f :cas, :value [0 [4 0]]}
+{:index 191, :time 9815489535, :type :fail, :process 6, :f :cas, :value [0 [4 0]], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 192, :time 9841653691, :type :invoke, :process 6, :f :write, :value [0 0]}
+{:index 193, :time 9867867637, :type :ok, :process 6, :f :write, :value [0 0]}

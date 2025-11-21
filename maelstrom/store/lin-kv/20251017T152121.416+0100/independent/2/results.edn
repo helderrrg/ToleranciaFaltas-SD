@@ -1,0 +1,45 @@
+{:linearizable
+ {:valid? true,
+  :configs
+  ({:model {:value nil},
+    :last-op nil,
+    :pending
+    [{:process 21,
+      :type :invoke,
+      :f :cas,
+      :value [1 2],
+      :index 182,
+      :time 9459919120}
+     {:process 46,
+      :type :invoke,
+      :f :write,
+      :value 3,
+      :index 184,
+      :time 9658524791}
+     {:process 47,
+      :type :invoke,
+      :f :cas,
+      :value [0 2],
+      :index 187,
+      :time 9782605993}
+     {:process 66,
+      :type :invoke,
+      :f :cas,
+      :value [1 0],
+      :index 174,
+      :time 9031274995}
+     {:process 68,
+      :type :invoke,
+      :f :cas,
+      :value [1 1],
+      :index 180,
+      :time 9369306379}
+     {:process 79,
+      :type :invoke,
+      :f :cas,
+      :value [2 3],
+      :index 176,
+      :time 9138286616}]}),
+  :final-paths ()},
+ :timeline {:valid? true},
+ :valid? true}

@@ -1,0 +1,140 @@
+DEBUG:root:received {"id":4,"src":"c4","dest":"n1","body":{"type":"init","node_id":"n1","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:node n1 initialized
+DEBUG:root:sending {"dest": "c4", "src": "n1", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":13,"src":"n0","dest":"n1","body":{"msg_id":3,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 2, "in_reply_to": 3, "type": "quorum_timestamp_reply", "key": 0, "value": null}}
+DEBUG:root:received {"id":22,"src":"n0","dest":"n1","body":{"msg_id":9,"type":"write_quorum_update","key":0,"value":[3,1,"n0"]}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 3, "in_reply_to": 9, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":33,"src":"n0","dest":"n1","body":{"msg_id":16,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 4, "in_reply_to": 16, "type": "quorum_timestamp_reply", "key": 0, "value": [3, 1, "n0"]}}
+DEBUG:root:received {"id":42,"src":"n0","dest":"n1","body":{"msg_id":22,"type":"write_quorum_update","key":0,"value":[0,2,"n0"]}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 5, "in_reply_to": 22, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":54,"src":"n3","dest":"n1","body":{"msg_id":8,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 6, "in_reply_to": 8, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":65,"src":"n4","dest":"n1","body":{"msg_id":9,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 7, "in_reply_to": 9, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":76,"src":"n5","dest":"n1","body":{"msg_id":10,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 8, "in_reply_to": 10, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":86,"src":"n0","dest":"n1","body":{"msg_id":32,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 9, "in_reply_to": 32, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":96,"src":"c17","dest":"n1","body":{"key":0,"from":4,"to":3,"type":"cas","msg_id":1}}
+DEBUG:root:sending {"dest": "c17", "src": "n1", "body": {"msg_id": 10, "in_reply_to": 1, "type": "error", "code": 10, "info": "unsupported"}}
+DEBUG:root:received {"id":99,"src":"n0","dest":"n1","body":{"msg_id":39,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 11, "in_reply_to": 39, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":110,"src":"n0","dest":"n1","body":{"msg_id":46,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 12, "in_reply_to": 46, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":121,"src":"n0","dest":"n1","body":{"msg_id":53,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 13, "in_reply_to": 53, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":132,"src":"n0","dest":"n1","body":{"msg_id":60,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 14, "in_reply_to": 60, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":145,"src":"n0","dest":"n1","body":{"msg_id":68,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 15, "in_reply_to": 68, "type": "quorum_read_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":155,"src":"c18","dest":"n1","body":{"key":0,"type":"read","msg_id":1}}
+INFO:root:read request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 17, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n1", "body": {"msg_id": 18, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 19, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 20, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 21, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:received {"id":161,"src":"n0","dest":"n1","body":{"msg_id":74,"in_reply_to":17,"type":"quorum_read_reply","key":0,"value":[0,2,"n0"]}}
+DEBUG:root:received {"id":162,"src":"n4","dest":"n1","body":{"msg_id":21,"in_reply_to":20,"type":"quorum_read_reply","key":0,"value":[0,2,"n0"]}}
+DEBUG:root:received {"id":163,"src":"n5","dest":"n1","body":{"msg_id":21,"in_reply_to":21,"type":"quorum_read_reply","key":0,"value":[0,2,"n0"]}}
+DEBUG:root:received {"id":164,"src":"n3","dest":"n1","body":{"msg_id":21,"in_reply_to":19,"type":"quorum_read_reply","key":0,"value":[0,2,"n0"]}}
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 22, "in_reply_to": 1, "type": "error", "code": 20}}
+DEBUG:root:received {"id":169,"src":"n0","dest":"n1","body":{"msg_id":77,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 23, "in_reply_to": 77, "type": "quorum_timestamp_reply", "key": 0, "value": [0, 2, "n0"]}}
+DEBUG:root:received {"id":178,"src":"n0","dest":"n1","body":{"msg_id":83,"type":"write_quorum_update","key":0,"value":[1,3,"n0"]}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 24, "in_reply_to": 83, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":195,"src":"n0","dest":"n1","body":{"msg_id":93,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 25, "in_reply_to": 93, "type": "quorum_read_reply", "key": 0, "value": [1, 3, "n0"]}}
+DEBUG:root:received {"id":208,"src":"n0","dest":"n1","body":{"msg_id":100,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 26, "in_reply_to": 100, "type": "quorum_read_reply", "key": 0, "value": [1, 3, "n0"]}}
+DEBUG:root:received {"id":222,"src":"n5","dest":"n1","body":{"msg_id":28,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 27, "in_reply_to": 28, "type": "quorum_timestamp_reply", "key": 0, "value": [1, 3, "n0"]}}
+DEBUG:root:received {"id":231,"src":"n5","dest":"n1","body":{"msg_id":34,"type":"write_quorum_update","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 28, "in_reply_to": 34, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":244,"src":"c18","dest":"n1","body":{"key":0,"type":"read","msg_id":2}}
+INFO:root:read request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 30, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n1", "body": {"msg_id": 31, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 32, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 33, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 34, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:received {"id":250,"src":"n0","dest":"n1","body":{"msg_id":110,"in_reply_to":30,"type":"quorum_read_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":251,"src":"n3","dest":"n1","body":{"msg_id":28,"in_reply_to":32,"type":"quorum_read_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":252,"src":"n4","dest":"n1","body":{"msg_id":29,"in_reply_to":33,"type":"quorum_read_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":253,"src":"n5","dest":"n1","body":{"msg_id":39,"in_reply_to":34,"type":"quorum_read_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 35, "in_reply_to": 2, "type": "read_ok", "value": 2}}
+DEBUG:root:received {"id":265,"src":"n4","dest":"n1","body":{"msg_id":32,"type":"quorum_read_req","key":0}}
+DEBUG:root:received {"id":266,"src":"n3","dest":"n1","body":{"msg_id":31,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 36, "in_reply_to": 32, "type": "quorum_read_reply", "key": 0, "value": [2, 4, "n5"]}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 37, "in_reply_to": 31, "type": "quorum_read_reply", "key": 0, "value": [2, 4, "n5"]}}
+DEBUG:root:received {"id":285,"src":"n5","dest":"n1","body":{"msg_id":44,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 38, "in_reply_to": 44, "type": "quorum_read_reply", "key": 0, "value": [2, 4, "n5"]}}
+DEBUG:root:received {"id":295,"src":"n0","dest":"n1","body":{"msg_id":115,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 39, "in_reply_to": 115, "type": "quorum_read_reply", "key": 0, "value": [2, 4, "n5"]}}
+DEBUG:root:received {"id":305,"src":"c17","dest":"n1","body":{"key":0,"value":1,"type":"write","msg_id":2}}
+INFO:root:write request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 41, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n1", "body": {"msg_id": 42, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 43, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 44, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 45, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:received {"id":312,"src":"n0","dest":"n1","body":{"msg_id":121,"in_reply_to":41,"type":"quorum_timestamp_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":313,"src":"n3","dest":"n1","body":{"msg_id":39,"in_reply_to":43,"type":"quorum_timestamp_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":314,"src":"n4","dest":"n1","body":{"msg_id":40,"in_reply_to":44,"type":"quorum_timestamp_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":315,"src":"n5","dest":"n1","body":{"msg_id":50,"in_reply_to":45,"type":"quorum_timestamp_reply","key":0,"value":[2,4,"n5"]}}
+DEBUG:root:received {"id":316,"src":"n0","dest":"n1","body":{"msg_id":123,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 47, "type": "write_quorum_update", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:sending {"dest": "n2", "src": "n1", "body": {"msg_id": 48, "type": "write_quorum_update", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 49, "type": "write_quorum_update", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 50, "type": "write_quorum_update", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 51, "type": "write_quorum_update", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 52, "in_reply_to": 123, "type": "quorum_read_reply", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:received {"id":330,"src":"n0","dest":"n1","body":{"msg_id":128,"in_reply_to":47,"type":"write_quorum_update_ok"}}
+DEBUG:root:received {"id":331,"src":"n3","dest":"n1","body":{"msg_id":41,"in_reply_to":49,"type":"write_quorum_update_ok"}}
+DEBUG:root:received {"id":332,"src":"n4","dest":"n1","body":{"msg_id":42,"in_reply_to":50,"type":"write_quorum_update_ok"}}
+DEBUG:root:received {"id":333,"src":"n5","dest":"n1","body":{"msg_id":52,"in_reply_to":51,"type":"write_quorum_update_ok"}}
+DEBUG:root:sending {"dest": "c17", "src": "n1", "body": {"msg_id": 53, "in_reply_to": 2, "type": "write_ok"}}
+DEBUG:root:received {"id":338,"src":"n3","dest":"n1","body":{"msg_id":44,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 54, "in_reply_to": 44, "type": "quorum_timestamp_reply", "key": 0, "value": [1, 5, "n1"]}}
+DEBUG:root:received {"id":347,"src":"n3","dest":"n1","body":{"msg_id":50,"type":"write_quorum_update","key":0,"value":[0,6,"n3"]}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 55, "in_reply_to": 50, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":358,"src":"n4","dest":"n1","body":{"msg_id":47,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 56, "in_reply_to": 47, "type": "quorum_timestamp_reply", "key": 0, "value": [0, 6, "n3"]}}
+DEBUG:root:received {"id":367,"src":"n4","dest":"n1","body":{"msg_id":53,"type":"write_quorum_update","key":0,"value":[4,7,"n4"]}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 57, "in_reply_to": 53, "type": "write_quorum_update_ok"}}
+DEBUG:root:received {"id":377,"src":"n0","dest":"n1","body":{"msg_id":135,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 58, "in_reply_to": 135, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":388,"src":"n0","dest":"n1","body":{"msg_id":142,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 59, "in_reply_to": 142, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":399,"src":"n0","dest":"n1","body":{"msg_id":149,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 60, "in_reply_to": 149, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":409,"src":"c18","dest":"n1","body":{"key":0,"type":"read","msg_id":3}}
+INFO:root:read request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 62, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n1", "body": {"msg_id": 63, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n1", "body": {"msg_id": 64, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 65, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n1", "body": {"msg_id": 66, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:received {"id":415,"src":"n0","dest":"n1","body":{"msg_id":155,"in_reply_to":62,"type":"quorum_read_reply","key":0,"value":[4,7,"n4"]}}
+DEBUG:root:received {"id":416,"src":"n3","dest":"n1","body":{"msg_id":60,"in_reply_to":64,"type":"quorum_read_reply","key":0,"value":[4,7,"n4"]}}
+DEBUG:root:received {"id":417,"src":"n4","dest":"n1","body":{"msg_id":61,"in_reply_to":65,"type":"quorum_read_reply","key":0,"value":[4,7,"n4"]}}
+DEBUG:root:received {"id":418,"src":"n5","dest":"n1","body":{"msg_id":60,"in_reply_to":66,"type":"quorum_read_reply","key":0,"value":[4,7,"n4"]}}
+DEBUG:root:sending {"dest": "c18", "src": "n1", "body": {"msg_id": 67, "in_reply_to": 3, "type": "read_ok", "value": 4}}
+DEBUG:root:received {"id":425,"src":"n4","dest":"n1","body":{"msg_id":64,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n4", "src": "n1", "body": {"msg_id": 68, "in_reply_to": 64, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":437,"src":"n0","dest":"n1","body":{"msg_id":160,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 69, "in_reply_to": 160, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":448,"src":"n0","dest":"n1","body":{"msg_id":167,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 70, "in_reply_to": 167, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":459,"src":"n0","dest":"n1","body":{"msg_id":174,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 71, "in_reply_to": 174, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":470,"src":"n0","dest":"n1","body":{"msg_id":181,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 72, "in_reply_to": 181, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":481,"src":"n0","dest":"n1","body":{"msg_id":188,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 73, "in_reply_to": 188, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":492,"src":"n0","dest":"n1","body":{"msg_id":195,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 74, "in_reply_to": 195, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}
+DEBUG:root:received {"id":505,"src":"n0","dest":"n1","body":{"msg_id":203,"type":"quorum_read_req","key":0}}
+DEBUG:root:sending {"dest": "n0", "src": "n1", "body": {"msg_id": 75, "in_reply_to": 203, "type": "quorum_read_reply", "key": 0, "value": [4, 7, "n4"]}}

@@ -1,0 +1,39 @@
+DEBUG:root:received {"id":1,"src":"c1","dest":"n4","body":{"type":"init","node_id":"n4","node_ids":["n0","n1","n2","n3","n4","n5"],"msg_id":1}}
+INFO:root:Node n4 initialized
+DEBUG:root:sending {"dest": "c1", "src": "n4", "body": {"msg_id": 1, "in_reply_to": 1, "type": "init_ok"}}
+DEBUG:root:received {"id":18,"src":"n2","dest":"n4","body":{"msg_id":6,"type":"quorum_read_req","key":0}}
+WARNING:root:Unknown message type: quorum_read_req
+DEBUG:root:received {"id":24,"src":"n3","dest":"n4","body":{"msg_id":6,"type":"quorum_read_req","key":0}}
+WARNING:root:Unknown message type: quorum_read_req
+DEBUG:root:received {"id":46,"src":"n2","dest":"n4","body":{"msg_id":12,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n2", "src": "n4", "body": {"msg_id": 2, "in_reply_to": 12, "type": "quorum_timestamp_reply", "key": 0, "value": null}}
+DEBUG:root:received {"id":56,"src":"n3","dest":"n4","body":{"msg_id":13,"type":"quorum_timestamp_req","key":0}}
+DEBUG:root:sending {"dest": "n3", "src": "n4", "body": {"msg_id": 3, "in_reply_to": 13, "type": "quorum_timestamp_reply", "key": 0, "value": null}}
+DEBUG:root:received {"id":65,"src":"n1","dest":"n4","body":{"msg_id":9,"type":"quorum_read_req","key":0}}
+WARNING:root:Unknown message type: quorum_read_req
+DEBUG:root:received {"id":73,"src":"c20","dest":"n4","body":{"key":0,"type":"read","msg_id":1}}
+INFO:root:read request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n4", "body": {"msg_id": 5, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n1", "src": "n4", "body": {"msg_id": 6, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n4", "body": {"msg_id": 7, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n4", "body": {"msg_id": 8, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n4", "body": {"msg_id": 9, "type": "quorum_read_req", "key": 0}}
+DEBUG:root:received {"id":85,"src":"n5","dest":"n4","body":{"msg_id":9,"type":"quorum_read_req","key":0}}
+WARNING:root:Unknown message type: quorum_read_req
+DEBUG:root:received {"id":93,"src":"c22","dest":"n4","body":{"key":0,"value":1,"type":"write","msg_id":1}}
+INFO:root:write request for key 0
+DEBUG:root:sending {"dest": "n0", "src": "n4", "body": {"msg_id": 11, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n1", "src": "n4", "body": {"msg_id": 12, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n2", "src": "n4", "body": {"msg_id": 13, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n3", "src": "n4", "body": {"msg_id": 14, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:sending {"dest": "n5", "src": "n4", "body": {"msg_id": 15, "type": "quorum_timestamp_req", "key": 0}}
+DEBUG:root:received {"id":99,"src":"n1","dest":"n4","body":{"msg_id":14,"in_reply_to":12,"type":"quorum_timestamp_reply","key":0,"value":null}}
+ERROR:root:fatal exception in handler
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/kit/ms.py", line 27, in exitOnError
+    fn(*args)
+    ~~^^^^^^^
+  File "/home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/kit/lin-kv.py", line 89, in handle
+    timestamp_write_buffer.append(msg)
+    ^^^^^^^^^^^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'timestamp_write_buffer' where it is not associated with a value

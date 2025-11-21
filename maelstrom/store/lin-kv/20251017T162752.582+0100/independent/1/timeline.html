@@ -1,0 +1,317 @@
+<html><head><style>.ops        { position: absolute; }
+.op         { position: absolute; padding: 2px; border-radius: 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); transition: all 0.3s cubic-bezier(.25,.8,.25,1); overflow: hidden; }
+.op.invoke  { background: #eeeeee; }
+.op.ok      { background: #6DB6FE; }
+.op.info    { background: #FFAA26; }
+.op.fail    { background: #FEB5DA; }
+.op:target  { box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22); }
+</style></head><body><div><a href="/">jepsen</a> / <a href="/files/lin-kv">lin-kv</a> / <a href="/files/lin-kv/20251017T162752.582+0100">20251017T162752.582+0100</a> / <a href="/files/lin-kv/20251017T162752.582+0100/">independent</a> / <a href="/files/lin-kv/20251017T162752.582+0100/independent/1">1</a></div><h1>lin-kv key 1</h1><div class="ops"><a href="#i0"><div class="op info" id="i0" style="width:100;left:0;top:0;height:16" title="Msg: :majority
+Err: nil
+Wall-clock Time: 2025-10-17T15:27:52.592Z
+
+Op:
+{:process :nemesis
+ :type :info
+ :f :start-partition
+ :index 0
+ :value :majority}">:nemesis start-partition <br /></div></a><a href="#i2"><div class="op info" id="i2" style="width:100;left:0;top:16;height:16" title="Msg: [:isolated {&quot;n5&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n4&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n0&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n2&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}, &quot;n1&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}, &quot;n3&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}}]
+Err: nil
+Wall-clock Time: 2025-10-17T15:27:52.603Z
+
+Op:
+{:process :nemesis
+ :type :info
+ :f :start-partition
+ :index 2
+ :value [:isolated {&quot;n5&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n4&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n0&quot; #{&quot;n2&quot; &quot;n1&quot; &quot;n3&quot;}, &quot;n2&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}, &quot;n1&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}, &quot;n3&quot; #{&quot;n5&quot; &quot;n4&quot; &quot;n0&quot;}}]}">:nemesis start-partition <br /></div></a><a href="#i140"><div class="op fail" id="i140" style="width:100;left:424;top:32;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.448Z
+
+Op:
+{:process 21
+ :type :fail
+ :f :cas
+ :index 140
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [4 0]}">21 cas [4 0]</div></a><a href="#i142"><div class="op fail" id="i142" style="width:100;left:424;top:64;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.628Z
+
+Op:
+{:process 21
+ :type :fail
+ :f :cas
+ :index 142
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [4 2]}">21 cas [4 2]</div></a><a href="#i145"><div class="op fail" id="i145" style="width:100;left:106;top:96;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.736Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 145
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">0 read </div></a><a href="#i148"><div class="op fail" id="i148" style="width:100;left:106;top:128;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.827Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 148
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">0 read </div></a><a href="#i150"><div class="op fail" id="i150" style="width:100;left:848;top:160;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.930Z
+
+Op:
+{:process 46
+ :type :fail
+ :f :cas
+ :index 150
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 2]}">46 cas [1 2]</div></a><a href="#i152"><div class="op fail" id="i152" style="width:100;left:106;top:192;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:27:59.998Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 152
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">0 read </div></a><a href="#i155"><div class="op fail" id="i155" style="width:100;left:636;top:224;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.177Z
+
+Op:
+{:process 42
+ :type :fail
+ :f :cas
+ :index 155
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 1]}">42 cas [0 1]</div></a><a href="#i157"><div class="op fail" id="i157" style="width:100;left:106;top:256;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.191Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 157
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">0 read </div></a><a href="#i159"><div class="op fail" id="i159" style="width:100;left:636;top:288;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.318Z
+
+Op:
+{:process 42
+ :type :fail
+ :f :cas
+ :index 159
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 1]}">42 cas [1 1]</div></a><a href="#i162"><div class="op fail" id="i162" style="width:100;left:212;top:336;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.493Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 162
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">3 read </div></a><a href="#i164"><div class="op fail" id="i164" style="width:100;left:742;top:368;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.663Z
+
+Op:
+{:process 43
+ :type :fail
+ :f :cas
+ :index 164
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 3]}">43 cas [0 3]</div></a><a href="#i166"><div class="op fail" id="i166" style="width:100;left:742;top:400;height:16" title="Dur: 4 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:00.822Z
+
+Op:
+{:process 43
+ :type :fail
+ :f :cas
+ :index 166
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [2 3]}">43 cas [2 3]</div></a><a href="#i168"><div class="op ok" id="i168" style="width:100;left:106;top:432;height:16" title="Dur: 4 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:00.839Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 168
+ :value 2}">0 read <br />2</div></a><a href="#i170"><div class="op ok" id="i170" style="width:100;left:106;top:464;height:16" title="Dur: 5 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:00.981Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 170
+ :value 2}">0 read <br />2</div></a><a href="#i172"><div class="op ok" id="i172" style="width:100;left:106;top:496;height:16" title="Dur: 4 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:00.994Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 172
+ :value 2}">0 read <br />2</div></a><a href="#i174"><div class="op ok" id="i174" style="width:100;left:106;top:528;height:16" title="Dur: 2 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:01.043Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 174
+ :value 2}">0 read <br />2</div></a><a href="#i176"><div class="op ok" id="i176" style="width:100;left:106;top:560;height:16" title="Dur: 4 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:01.219Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 176
+ :value 2}">0 read <br />2</div></a><a href="#i179"><div class="op fail" id="i179" style="width:100;left:742;top:608;height:16" title="Dur: 4 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:01.389Z
+
+Op:
+{:process 43
+ :type :fail
+ :f :cas
+ :index 179
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [4 2]}">43 cas [4 2]</div></a><a href="#i181"><div class="op ok" id="i181" style="width:100;left:106;top:640;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:01.429Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 181
+ :value 0}">0 read <br />0</div></a><a href="#i182"><div class="op info" id="i182" style="width:100;left:636;top:320;height:688" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T15:28:01.461Z
+
+Op:
+{:process 42
+ :type :info
+ :f :write
+ :index 182
+ :error :net-timeout
+ :value 2}">42 write 2</div></a><a href="#i184"><div class="op fail" id="i184" style="width:100;left:954;top:688;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T15:28:01.526Z
+
+Op:
+{:process 54
+ :type :fail
+ :f :cas
+ :index 184
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [4 0]}">54 cas [4 0]</div></a><a href="#i187"><div class="op fail" id="i187" style="width:100;left:212;top:736;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:01.780Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 187
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value }">3 read </div></a><a href="#i189"><div class="op fail" id="i189" style="width:100;left:742;top:768;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:01.945Z
+
+Op:
+{:process 43
+ :type :fail
+ :f :cas
+ :index 189
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [3 1]}">43 cas [3 1]</div></a><a href="#i191"><div class="op fail" id="i191" style="width:100;left:742;top:800;height:16" title="Dur: 4 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:02.145Z
+
+Op:
+{:process 43
+ :type :fail
+ :f :cas
+ :index 191
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 2]}">43 cas [1 2]</div></a><a href="#i193"><div class="op ok" id="i193" style="width:100;left:106;top:832;height:16" title="Dur: 4 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:02.276Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 193
+ :value 0}">0 read <br />0</div></a><a href="#i194"><div class="op info" id="i194" style="width:100;left:318;top:592;height:416" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T15:28:02.365Z
+
+Op:
+{:process 11
+ :type :info
+ :f :write
+ :index 194
+ :error :net-timeout
+ :value 0}">11 write 0</div></a><a href="#i196"><div class="op ok" id="i196" style="width:100;left:106;top:880;height:16" title="Dur: 2 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:02.421Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 196
+ :value 0}">0 read <br />0</div></a><a href="#i198"><div class="op fail" id="i198" style="width:100;left:530;top:912;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T15:28:02.465Z
+
+Op:
+{:process 32
+ :type :fail
+ :f :cas
+ :index 198
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 2]}">32 cas [1 2]</div></a><a href="#i200"><div class="op ok" id="i200" style="width:100;left:106;top:944;height:16" title="Dur: 2 ms
+Err: nil
+Wall-clock Time: 2025-10-17T15:28:02.475Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 200
+ :value 0}">0 read <br />0</div></a><a href="#i201"><div class="op info" id="i201" style="width:100;left:954;top:720;height:288" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T15:28:02.587Z
+
+Op:
+{:process 54
+ :type :info
+ :f :write
+ :index 201
+ :error :net-timeout
+ :value 0}">54 write 0</div></a></div></body></html>

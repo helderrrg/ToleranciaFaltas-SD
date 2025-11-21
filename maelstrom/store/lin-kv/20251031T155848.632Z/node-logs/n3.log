@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/kit/lin-kv.py", line 5, in <module>
+    from ms import receiveAll, reply, exitOnError, send, get_msg_id
+ImportError: cannot import name 'get_msg_id' from 'ms' (/home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/kit/ms.py)

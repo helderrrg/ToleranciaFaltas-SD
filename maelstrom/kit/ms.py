@@ -28,3 +28,8 @@ def exitOnError(fn, *args):
     except:
         logging.exception("fatal exception in handler")
         _exit(1)
+
+def get_msg_id():
+    global msg_id
+    msg_id += 1
+    return msg_id

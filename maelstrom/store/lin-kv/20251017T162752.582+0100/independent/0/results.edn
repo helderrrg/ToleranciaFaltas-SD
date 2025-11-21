@@ -1,0 +1,343 @@
+{:linearizable
+ {:valid? false,
+  :configs
+  ({:model {:value 2},
+    :last-op
+    {:process 0,
+     :type :ok,
+     :f :read,
+     :value 2,
+     :index 128,
+     :time 5933510902},
+    :pending
+    [{:process 2,
+      :type :invoke,
+      :f :read,
+      :value 4,
+      :index 131,
+      :time 6329302690}
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636}
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821}]}
+   {:model {:value 2},
+    :last-op
+    {:process 0,
+     :type :ok,
+     :f :read,
+     :value 2,
+     :index 128,
+     :time 5933510902},
+    :pending
+    [{:process 2,
+      :type :invoke,
+      :f :read,
+      :value 4,
+      :index 131,
+      :time 6329302690}
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636}
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821}
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541}]}),
+  :final-paths
+  ([{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821},
+     :model {:msg "can't CAS 1 from 0 to 4"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821},
+     :model {:msg "can't CAS 2 from 0 to 4"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 2,
+      :type :ok,
+      :f :read,
+      :value 4,
+      :index 132,
+      :time 6335225800},
+     :model {:msg "can't read 4 from register 1"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 2,
+      :type :ok,
+      :f :read,
+      :value 4,
+      :index 132,
+      :time 6335225800},
+     :model {:msg "can't read 4 from register 2"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821},
+     :model {:msg "can't CAS 1 from 0 to 4"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 2,
+      :type :ok,
+      :f :read,
+      :value 4,
+      :index 132,
+      :time 6335225800},
+     :model {:msg "can't read 4 from register 2"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821},
+     :model {:msg "can't CAS 2 from 0 to 4"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 30,
+      :type :invoke,
+      :f :cas,
+      :value [2 1],
+      :index 129,
+      :time 6103103636},
+     :model {:value 1}}
+    {:op
+     {:process 2,
+      :type :ok,
+      :f :read,
+      :value 4,
+      :index 132,
+      :time 6335225800},
+     :model {:msg "can't read 4 from register 1"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 31,
+      :type :invoke,
+      :f :cas,
+      :value [0 4],
+      :index 130,
+      :time 6210151821},
+     :model {:msg "can't CAS 2 from 0 to 4"}}]
+   [{:op
+     {:process 0,
+      :type :ok,
+      :f :read,
+      :value 2,
+      :index 128,
+      :time 5933510902},
+     :model {:value 2}}
+    {:op
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 123,
+      :time 5841421541},
+     :model {:value 2}}
+    {:op
+     {:process 2,
+      :type :ok,
+      :f :read,
+      :value 4,
+      :index 132,
+      :time 6335225800},
+     :model {:msg "can't read 4 from register 2"}}]),
+  :previous-ok
+  {:process 0,
+   :type :ok,
+   :f :read,
+   :value 2,
+   :index 128,
+   :time 5933510902},
+  :last-op
+  {:process 0,
+   :type :ok,
+   :f :read,
+   :value 2,
+   :index 128,
+   :time 5933510902},
+  :op
+  {:process 2,
+   :type :ok,
+   :f :read,
+   :value 4,
+   :index 132,
+   :time 6335225800}},
+ :timeline {:valid? true},
+ :valid? false}

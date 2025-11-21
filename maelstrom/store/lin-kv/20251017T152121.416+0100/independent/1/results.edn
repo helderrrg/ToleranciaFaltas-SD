@@ -1,0 +1,75 @@
+{:linearizable
+ {:valid? true,
+  :configs
+  ({:model {:value nil},
+    :last-op nil,
+    :pending
+    [{:process 9,
+      :type :invoke,
+      :f :write,
+      :value 2,
+      :index 162,
+      :time 8266499534}
+     {:process 22,
+      :type :invoke,
+      :f :write,
+      :value 1,
+      :index 143,
+      :time 7330378396}
+     {:process 23,
+      :type :invoke,
+      :f :cas,
+      :value [0 0],
+      :index 145,
+      :time 7401574768}
+     {:process 34,
+      :type :invoke,
+      :f :write,
+      :value 1,
+      :index 165,
+      :time 8422556612}
+     {:process 35,
+      :type :invoke,
+      :f :cas,
+      :value [4 4],
+      :index 166,
+      :time 8463496244}
+     {:process 42,
+      :type :invoke,
+      :f :cas,
+      :value [4 1],
+      :index 124,
+      :time 6536796354}
+     {:process 44,
+      :type :invoke,
+      :f :cas,
+      :value [3 0],
+      :index 133,
+      :time 6897944499}
+     {:process 54,
+      :type :invoke,
+      :f :cas,
+      :value [3 0],
+      :index 150,
+      :time 7680556188}
+     {:process 55,
+      :type :invoke,
+      :f :cas,
+      :value [4 0],
+      :index 129,
+      :time 6637086258}
+     {:process 56,
+      :type :invoke,
+      :f :write,
+      :value 4,
+      :index 154,
+      :time 7925692363}
+     {:process 67,
+      :type :invoke,
+      :f :write,
+      :value 1,
+      :index 151,
+      :time 7849741121}]}),
+  :final-paths ()},
+ :timeline {:valid? true},
+ :valid? true}

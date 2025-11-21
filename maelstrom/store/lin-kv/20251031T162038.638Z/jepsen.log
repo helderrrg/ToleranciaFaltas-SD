@@ -1,0 +1,392 @@
+2025-10-31 16:20:38,661{GMT}	INFO	[jepsen test runner] jepsen.core: Test version 2d6c614b84cdf864db6ac74a1f55c22de414799e (plus uncommitted changes)
+2025-10-31 16:20:38,661{GMT}	INFO	[jepsen test runner] jepsen.core: Command line:
+lein run test -w lin-kv --bin kit/lin-kv.py --time-limit 10 --node-count 6 --concurrency 12 --nemesis partition
+2025-10-31 16:20:38,715{GMT}	INFO	[jepsen test runner] jepsen.core: Running test:
+{:args []
+ :remote
+ #jepsen.control.retry.Remote{:remote #jepsen.control.scp.Remote{:cmd-remote #jepsen.control.sshj.SSHJRemote{:concurrency-limit 6,
+                                                                                                             :conn-spec nil,
+                                                                                                             :client nil,
+                                                                                                             :semaphore nil},
+                                                                 :conn-spec nil},
+                              :conn nil}
+ :log-net-send false
+ :node-count 6
+ :availability nil
+ :max-txn-length 4
+ :concurrency 12
+ :db
+ #object[maelstrom.db$db$reify__16612
+         "0x7d26b390"
+         "maelstrom.db$db$reify__16612@7d26b390"]
+ :max-writes-per-key 16
+ :leave-db-running? false
+ :name "lin-kv"
+ :logging-json? false
+ :start-time
+ #object[org.joda.time.DateTime "0x6acedf54" "2025-10-31T16:20:38.638Z"]
+ :nemesis-interval 10
+ :net
+ #object[maelstrom.net$jepsen_net$reify__15721
+         "0x2a0cc666"
+         "maelstrom.net$jepsen_net$reify__15721@2a0cc666"]
+ :client
+ #object[maelstrom.workload.lin_kv$client$reify__20973
+         "0x77f43f3e"
+         "maelstrom.workload.lin_kv$client$reify__20973@77f43f3e"]
+ :barrier
+ #object[java.util.concurrent.CyclicBarrier
+         "0x379ddab2"
+         "java.util.concurrent.CyclicBarrier@379ddab2"]
+ :log-stderr false
+ :pure-generators true
+ :ssh {:dummy? true}
+ :rate 5
+ :checker
+ #object[jepsen.checker$compose$reify__11089
+         "0x2b35976a"
+         "jepsen.checker$compose$reify__11089@2b35976a"]
+ :argv
+ ("test"
+  "-w"
+  "lin-kv"
+  "--bin"
+  "kit/lin-kv.py"
+  "--time-limit"
+  "10"
+  "--node-count"
+  "6"
+  "--concurrency"
+  "12"
+  "--nemesis"
+  "partition")
+ :nemesis
+ (jepsen.nemesis.ReflCompose
+  {:fm {:start-partition 0,
+        :stop-partition 0,
+        :kill 1,
+        :start 1,
+        :pause 1,
+        :resume 1},
+   :nemeses [#unprintable "jepsen.nemesis.combined$partition_nemesis$reify__16905@67c64b9c"
+             #unprintable "jepsen.nemesis.combined$db_nemesis$reify__16886@311d8595"]})
+ :nodes ["n0" "n1" "n2" "n3" "n4" "n5"]
+ :test-count 1
+ :latency {:mean 0, :dist :constant}
+ :bin "kit/lin-kv.py"
+ :generator
+ #object[jepsen.util.Forgettable
+         "0x17c95612"
+         (jepsen.generator.TimeLimit
+          {:limit 10000000000,
+           :cutoff nil,
+           :gen (jepsen.generator.Any
+                 {:gens [(jepsen.generator.OnThreads
+                          {:f #{:nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x7dfc0fda"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@7dfc0fda"],
+                           :gen (jepsen.generator.Stagger
+                                 {:dt 20000000000,
+                                  :next-time nil,
+                                  :gen (jepsen.generator.FlipFlop
+                                        {:gens [#object[jepsen.nemesis.combined$partition_package$start__16909
+                                                        "0x775c865f"
+                                                        "jepsen.nemesis.combined$partition_package$start__16909@775c865f"]
+                                                (jepsen.generator.Repeat
+                                                 {:remaining -1,
+                                                  :gen {:type :info,
+                                                        :f :stop-partition,
+                                                        :value nil}})],
+                                         :i 0})})})
+                         (jepsen.generator.OnThreads
+                          {:f #jepsen.generator.context.AllBut{:element :nemesis},
+                           :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                   "0x5410bbdf"
+                                                   "jepsen.generator.context$make_thread_filter$lazy_filter__12077@5410bbdf"],
+                           :gen (jepsen.generator.Stagger
+                                 {:dt 400000000,
+                                  :next-time nil,
+                                  :gen (jepsen.generator.OnThreads
+                                        {:f #jepsen.generator.context.AllBut{:element :nemesis},
+                                         :context-filter #object[jepsen.generator.context$make_thread_filter$lazy_filter__12077
+                                                                 "0x323dd422"
+                                                                 "jepsen.generator.context$make_thread_filter$lazy_filter__12077@323dd422"],
+                                         :gen (jepsen.independent.ConcurrentGenerator
+                                               {:n 12,
+                                                :fgen #object[jepsen.tests.linearizable_register$test$fn__17385
+                                                              "0x2f229f60"
+                                                              "jepsen.tests.linearizable_register$test$fn__17385@2f229f60"],
+                                                :group->threads nil,
+                                                :thread->group nil,
+                                                :group->context-filter nil,
+                                                :keys (0 1 2 3 4 5 6 7 ...),
+                                                :gens nil})})})})]})})]
+ :log-net-recv false
+ :os
+ #object[maelstrom.net$jepsen_os$reify__15724
+         "0x6dc010a2"
+         "maelstrom.net$jepsen_os$reify__15724@6dc010a2"]
+ :time-limit 10
+ :workload :lin-kv
+ :consistency-models [:strict-serializable]
+ :topology :grid}
+
+2025-10-31 16:20:39,974{GMT}	INFO	[jepsen node n0] maelstrom.net: Starting Maelstrom network
+2025-10-31 16:20:39,974{GMT}	INFO	[jepsen test runner] jepsen.db: Tearing down DB
+2025-10-31 16:20:39,976{GMT}	INFO	[jepsen test runner] jepsen.db: Setting up DB
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n1] maelstrom.db: Setting up n1
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n5] maelstrom.db: Setting up n5
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n2] maelstrom.db: Setting up n2
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n4] maelstrom.db: Setting up n4
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n2] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n1] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n5] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:39,979{GMT}	INFO	[jepsen node n3] maelstrom.db: Setting up n3
+2025-10-31 16:20:39,979{GMT}	INFO	[jepsen node n3] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:39,978{GMT}	INFO	[jepsen node n4] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:39,980{GMT}	INFO	[jepsen node n0] maelstrom.service: Starting services: (lin-kv lin-tso lww-kv seq-kv)
+2025-10-31 16:20:39,983{GMT}	INFO	[jepsen node n0] maelstrom.db: Setting up n0
+2025-10-31 16:20:39,983{GMT}	INFO	[jepsen node n0] maelstrom.process: launching kit/lin-kv.py []
+2025-10-31 16:20:40,054{GMT}	INFO	[jepsen test runner] jepsen.core: Relative time begins now
+2025-10-31 16:20:40,071{GMT}	INFO	[jepsen worker nemesis] jepsen.util: :nemesis	:info	:start-partition	:majorities-ring
+2025-10-31 16:20:40,074{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:cas	[0 [1 3]]
+2025-10-31 16:20:40,077{GMT}	INFO	[jepsen worker nemesis] jepsen.util: :nemesis	:info	:start-partition	[:isolated {"n0" #{"n2" "n5"}, "n1" #{"n5" "n4"}, "n2" #{"n0" "n3"}, "n3" #{"n2" "n4"}, "n4" #{"n1" "n3"}, "n5" #{"n1" "n0"}}]
+2025-10-31 16:20:40,084{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:fail	:cas	[0 [1 3]]	[:not-supported nil]
+2025-10-31 16:20:40,466{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:invoke	:write	[0 2]
+2025-10-31 16:20:40,766{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:invoke	:write	[0 3]
+2025-10-31 16:20:41,150{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[0 nil]
+2025-10-31 16:20:41,188{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:invoke	:write	[0 3]
+2025-10-31 16:20:41,468{GMT}	INFO	[jepsen worker 6] jepsen.util: 6	:info	:write	[0 2]	:net-timeout
+2025-10-31 16:20:41,486{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-31 16:20:41,769{GMT}	INFO	[jepsen worker 7] jepsen.util: 7	:info	:write	[0 3]	:net-timeout
+2025-10-31 16:20:41,788{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-31 16:20:41,839{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:invoke	:write	[0 1]
+2025-10-31 16:20:42,153{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:42,155{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:invoke	:cas	[0 [4 0]]
+2025-10-31 16:20:42,162{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:fail	:cas	[0 [4 0]]	[:not-supported nil]
+2025-10-31 16:20:42,190{GMT}	INFO	[jepsen worker 8] jepsen.util: 8	:info	:write	[0 3]	:net-timeout
+2025-10-31 16:20:42,487{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:42,534{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-31 16:20:42,692{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-31 16:20:42,791{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:42,807{GMT}	INFO	[jepsen worker 6] jepsen.util: 18	:invoke	:write	[0 0]
+2025-10-31 16:20:42,840{GMT}	INFO	[jepsen worker 9] jepsen.util: 9	:info	:write	[0 1]	:net-timeout
+2025-10-31 16:20:43,101{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-31 16:20:43,405{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[0 nil]
+2025-10-31 16:20:43,535{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:43,679{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:invoke	:cas	[0 [4 1]]
+2025-10-31 16:20:43,684{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:fail	:cas	[0 [4 1]]	[:not-supported nil]
+2025-10-31 16:20:43,693{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:43,808{GMT}	INFO	[jepsen worker 6] jepsen.util: 18	:info	:write	[0 0]	:net-timeout
+2025-10-31 16:20:44,074{GMT}	INFO	[jepsen worker 6] jepsen.util: 30	:invoke	:write	[0 0]
+2025-10-31 16:20:44,102{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:44,152{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[0 nil]
+2025-10-31 16:20:44,247{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:invoke	:cas	[0 [4 0]]
+2025-10-31 16:20:44,252{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:fail	:cas	[0 [4 0]]	[:not-supported nil]
+2025-10-31 16:20:44,407{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:44,588{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:invoke	:write	[0 1]
+2025-10-31 16:20:44,894{GMT}	INFO	[jepsen worker 8] jepsen.util: 20	:invoke	:write	[0 3]
+2025-10-31 16:20:45,005{GMT}	INFO	[jepsen worker nemesis] jepsen.util: :nemesis	:info	:stop-partition	nil
+2025-10-31 16:20:45,007{GMT}	INFO	[jepsen worker nemesis] jepsen.util: :nemesis	:info	:stop-partition	:network-healed
+2025-10-31 16:20:45,075{GMT}	INFO	[jepsen worker 6] jepsen.util: 30	:info	:write	[0 0]	:net-timeout
+2025-10-31 16:20:45,152{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:45,222{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[0 nil]
+2025-10-31 16:20:45,343{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:invoke	:write	[0 4]
+2025-10-31 16:20:45,426{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:invoke	:cas	[0 [2 2]]
+2025-10-31 16:20:45,429{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:fail	:cas	[0 [2 2]]	[:not-supported nil]
+2025-10-31 16:20:45,589{GMT}	INFO	[jepsen worker 7] jepsen.util: 19	:info	:write	[0 1]	:net-timeout
+2025-10-31 16:20:45,673{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[0 nil]
+2025-10-31 16:20:45,895{GMT}	INFO	[jepsen worker 8] jepsen.util: 20	:info	:write	[0 3]	:net-timeout
+2025-10-31 16:20:46,025{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[0 nil]
+2025-10-31 16:20:46,223{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:46,250{GMT}	INFO	[jepsen worker 6] jepsen.util: 42	:invoke	:write	[0 1]
+2025-10-31 16:20:46,311{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[0 nil]
+2025-10-31 16:20:46,343{GMT}	INFO	[jepsen worker 10] jepsen.util: 10	:info	:write	[0 4]	:net-timeout
+2025-10-31 16:20:46,674{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:46,686{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[1 nil]
+2025-10-31 16:20:46,725{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:read	[1 nil]
+2025-10-31 16:20:46,729{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:fail	:read	[1 nil]	[:key-does-not-exist nil]
+2025-10-31 16:20:46,955{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:invoke	:read	[1 nil]
+2025-10-31 16:20:46,968{GMT}	INFO	[jepsen worker 5] jepsen.util: 5	:fail	:read	[1 nil]	[:key-does-not-exist nil]
+2025-10-31 16:20:47,026{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:47,098{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[1 nil]
+2025-10-31 16:20:47,251{GMT}	INFO	[jepsen worker 6] jepsen.util: 42	:info	:write	[0 1]	:net-timeout
+2025-10-31 16:20:47,312{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[0 nil]	:net-timeout
+2025-10-31 16:20:47,438{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[1 nil]
+2025-10-31 16:20:47,532{GMT}	INFO	[jepsen worker 8] jepsen.util: 32	:invoke	:write	[1 2]
+2025-10-31 16:20:47,688{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:47,918{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[1 nil]
+2025-10-31 16:20:48,066{GMT}	INFO	[jepsen worker 10] jepsen.util: 22	:invoke	:cas	[1 [4 3]]
+2025-10-31 16:20:48,071{GMT}	INFO	[jepsen worker 10] jepsen.util: 22	:fail	:cas	[1 [4 3]]	[:not-supported nil]
+2025-10-31 16:20:48,099{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:48,293{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:invoke	:cas	[1 [1 3]]
+2025-10-31 16:20:48,297{GMT}	INFO	[jepsen worker 11] jepsen.util: 11	:fail	:cas	[1 [1 3]]	[:not-supported nil]
+2025-10-31 16:20:48,385{GMT}	INFO	[jepsen worker 6] jepsen.util: 54	:invoke	:cas	[1 [3 2]]
+2025-10-31 16:20:48,389{GMT}	INFO	[jepsen worker 6] jepsen.util: 54	:fail	:cas	[1 [3 2]]	[:not-supported nil]
+2025-10-31 16:20:48,439{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:48,533{GMT}	INFO	[jepsen worker 8] jepsen.util: 32	:info	:write	[1 2]	:net-timeout
+2025-10-31 16:20:48,579{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:invoke	:read	[1 nil]
+2025-10-31 16:20:48,588{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:invoke	:read	[1 nil]
+2025-10-31 16:20:48,750{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:invoke	:read	[1 nil]
+2025-10-31 16:20:48,919{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:49,050{GMT}	INFO	[jepsen worker 6] jepsen.util: 54	:invoke	:write	[1 3]
+2025-10-31 16:20:49,277{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:invoke	:read	[1 nil]
+2025-10-31 16:20:49,338{GMT}	INFO	[jepsen worker 7] jepsen.util: 31	:invoke	:write	[1 1]
+2025-10-31 16:20:49,497{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:invoke	:read	[1 nil]
+2025-10-31 16:20:49,580{GMT}	INFO	[jepsen worker 0] jepsen.util: 0	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:49,588{GMT}	INFO	[jepsen worker 1] jepsen.util: 1	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:49,751{GMT}	INFO	[jepsen worker 3] jepsen.util: 3	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:49,892{GMT}	INFO	[jepsen worker 8] jepsen.util: 44	:invoke	:cas	[1 [3 3]]
+2025-10-31 16:20:49,897{GMT}	INFO	[jepsen worker 8] jepsen.util: 44	:fail	:cas	[1 [3 3]]	[:not-supported nil]
+2025-10-31 16:20:50,051{GMT}	INFO	[jepsen worker 6] jepsen.util: 54	:info	:write	[1 3]	:net-timeout
+2025-10-31 16:20:50,278{GMT}	INFO	[jepsen worker 4] jepsen.util: 4	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:50,338{GMT}	INFO	[jepsen worker 7] jepsen.util: 31	:info	:write	[1 1]	:net-timeout
+2025-10-31 16:20:50,498{GMT}	INFO	[jepsen worker 2] jepsen.util: 2	:fail	:read	[1 nil]	:net-timeout
+2025-10-31 16:20:50,522{GMT}	INFO	[jepsen test runner] jepsen.core: Run complete, writing
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n0] maelstrom.db: Tearing down n0
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n3] maelstrom.db: Tearing down n3
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n4] maelstrom.db: Tearing down n4
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n1] maelstrom.db: Tearing down n1
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n5] maelstrom.db: Tearing down n5
+2025-10-31 16:20:50,559{GMT}	INFO	[jepsen node n2] maelstrom.db: Tearing down n2
+2025-10-31 16:20:51,989{GMT}	INFO	[jepsen node n0] maelstrom.net: Shutting down Maelstrom network
+2025-10-31 16:20:51,992{GMT}	INFO	[jepsen test runner] jepsen.core: Analyzing...
+2025-10-31 16:20:52,081{GMT}	INFO	[clojure-agent-send-pool-1] jepsen.independent: Wrote /home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/store/lin-kv/20251031T162038.638Z/independent/1/results.edn
+2025-10-31 16:20:52,085{GMT}	INFO	[clojure-agent-send-pool-1] jepsen.independent: Wrote /home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/store/lin-kv/20251031T162038.638Z/independent/1/history.edn
+2025-10-31 16:20:52,115{GMT}	INFO	[clojure-agent-send-pool-0] jepsen.independent: Wrote /home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/store/lin-kv/20251031T162038.638Z/independent/0/results.edn
+2025-10-31 16:20:52,118{GMT}	INFO	[clojure-agent-send-pool-0] jepsen.independent: Wrote /home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/store/lin-kv/20251031T162038.638Z/independent/0/history.edn
+2025-10-31 16:20:52,282{GMT}	INFO	[jepsen test runner] jepsen.core: Analysis complete
+2025-10-31 16:20:52,299{GMT}	INFO	[jepsen results] jepsen.store: Wrote /home/helder/uni/4ano/1sem/tf/ToleranciaFaltas-SD/maelstrom/store/lin-kv/20251031T162038.638Z/results.edn
+2025-10-31 16:20:52,334{GMT}	INFO	[jepsen test runner] jepsen.core: {:perf {:latency-graph {:valid? true},
+        :rate-graph {:valid? true},
+        :valid? true},
+ :timeline {:valid? true},
+ :exceptions {:valid? true},
+ :stats {:valid? false,
+         :count 45,
+         :ok-count 0,
+         :fail-count 32,
+         :info-count 13,
+         :by-f {:cas {:valid? false,
+                      :count 9,
+                      :ok-count 0,
+                      :fail-count 9,
+                      :info-count 0},
+                :read {:valid? false,
+                       :count 23,
+                       :ok-count 0,
+                       :fail-count 23,
+                       :info-count 0},
+                :write {:valid? false,
+                        :count 13,
+                        :ok-count 0,
+                        :fail-count 0,
+                        :info-count 13}}},
+ :availability {:valid? true, :ok-fraction 0.0},
+ :net {:all {:send-count 170,
+             :recv-count 152,
+             :msg-count 170,
+             :msgs-per-op 3.7777777},
+       :clients {:send-count 68, :recv-count 68, :msg-count 68},
+       :servers {:send-count 102,
+                 :recv-count 84,
+                 :msg-count 102,
+                 :msgs-per-op 2.2666667},
+       :valid? true},
+ :workload {:valid? true,
+            :results {0 {:linearizable {:valid? true,
+                                        :configs ({:model #knossos.model.CASRegister{:value nil},
+                                                   :last-op nil,
+                                                   :pending [{:process 6,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 2,
+                                                              :index 4,
+                                                              :time 410513836}
+                                                             {:process 7,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 3,
+                                                              :index 5,
+                                                              :time 711534558}
+                                                             {:process 8,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 3,
+                                                              :index 7,
+                                                              :time 1133852558}
+                                                             {:process 9,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 1,
+                                                              :index 12,
+                                                              :time 1784922189}
+                                                             {:process 10,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 4,
+                                                              :index 43,
+                                                              :time 5288133919}
+                                                             {:process 18,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 0,
+                                                              :index 21,
+                                                              :time 2753511494}
+                                                             {:process 19,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 1,
+                                                              :index 36,
+                                                              :time 4532773883}
+                                                             {:process 20,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 3,
+                                                              :index 37,
+                                                              :time 4839205361}
+                                                             {:process 30,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 0,
+                                                              :index 30,
+                                                              :time 4018443945}
+                                                             {:process 42,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 1,
+                                                              :index 51,
+                                                              :time 6195071094}]}),
+                                        :final-paths ()},
+                         :timeline {:valid? true},
+                         :valid? true},
+                      1 {:linearizable {:valid? true,
+                                        :configs ({:model #knossos.model.CASRegister{:value nil},
+                                                   :last-op nil,
+                                                   :pending [{:process 31,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 1,
+                                                              :index 83,
+                                                              :time 9283554533}
+                                                             {:process 32,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 2,
+                                                              :index 65,
+                                                              :time 7477270766}
+                                                             {:process 54,
+                                                              :type :invoke,
+                                                              :f :write,
+                                                              :value 3,
+                                                              :index 81,
+                                                              :time 8996060966}]}),
+                                        :final-paths ()},
+                         :timeline {:valid? true},
+                         :valid? true}},
+            :failures []},
+ :valid? false}
+
+
+Analysis invalid! (ﾉಥ益ಥ）ﾉ ┻━┻

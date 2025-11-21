@@ -1,0 +1,118 @@
+{:index 0, :time 10376071, :type :invoke, :process 6, :f :cas, :value [3 3]}
+{:index 1, :time 32485726, :type :fail, :process 6, :f :cas, :value [3 3], :error [:key-does-not-exist "Key does not exist"]}
+{:index 2, :time 62307354, :type :invoke, :process 1, :f :read, :value nil}
+{:index 3, :time 65548290, :type :fail, :process 1, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 4, :time 104837095, :type :invoke, :process 2, :f :read, :value nil}
+{:index 5, :time 107958273, :type :fail, :process 2, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 6, :time 138125418, :type :invoke, :process 3, :f :read, :value nil}
+{:index 7, :time 141812648, :type :fail, :process 3, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 8, :time 189423778, :type :invoke, :process 4, :f :read, :value nil}
+{:index 9, :time 192370337, :type :fail, :process 4, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 10, :time 244363022, :type :invoke, :process 5, :f :read, :value nil}
+{:index 11, :time 249910545, :type :fail, :process 5, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 12, :time 428819995, :type :invoke, :process 0, :f :read, :value nil}
+{:index 13, :time 436782295, :type :fail, :process 0, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 14, :time 586969466, :type :invoke, :process 7, :f :write, :value 2}
+{:index 15, :time 673943254, :type :invoke, :process 0, :f :read, :value nil}
+{:index 16, :time 675840690, :type :ok, :process 0, :f :read, :value 2}
+{:index 17, :time 751649391, :type :invoke, :process 9, :f :cas, :value [3 4]}
+{:index 18, :time 753988683, :type :fail, :process 9, :f :cas, :value [3 4], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 19, :time 844418657, :type :invoke, :process 0, :f :read, :value nil}
+{:index 20, :time 846337659, :type :ok, :process 0, :f :read, :value 2}
+{:index 21, :time 918501326, :type :invoke, :process 11, :f :write, :value 1}
+{:index 22, :time 975465027, :type :invoke, :process 0, :f :read, :value nil}
+{:index 23, :time 977359952, :type :ok, :process 0, :f :read, :value 1}
+{:index 24, :time 1084265917, :type :invoke, :process 0, :f :read, :value nil}
+{:index 25, :time 1086000043, :type :ok, :process 0, :f :read, :value 1}
+{:index 26, :time 1173429970, :type :invoke, :process 1, :f :read, :value nil}
+{:index 27, :time 1235008293, :type :invoke, :process 2, :f :read, :value nil}
+{:index 28, :time 1236795374, :type :ok, :process 2, :f :read, :value 1}
+{:index 29, :time 1405098042, :type :invoke, :process 6, :f :cas, :value [4 2]}
+{:index 30, :time 1407138628, :type :fail, :process 6, :f :cas, :value [4 2], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 31, :time 1556018925, :type :invoke, :process 4, :f :read, :value nil}
+{:index 32, :time 1557747796, :type :ok, :process 4, :f :read, :value 1}
+{:index 33, :time 1566321784, :type :invoke, :process 5, :f :read, :value nil}
+{:index 34, :time 1591358799, :type :info, :process 7, :f :write, :value 2, :error :net-timeout}
+{:index 35, :time 1604063126, :type :invoke, :process 0, :f :read, :value nil}
+{:index 36, :time 1605665713, :type :ok, :process 0, :f :read, :value 1}
+{:index 37, :time 1769284001, :type :invoke, :process 0, :f :read, :value nil}
+{:index 38, :time 1770947040, :type :ok, :process 0, :f :read, :value 1}
+{:index 39, :time 1919128921, :type :info, :process 11, :f :write, :value 1, :error :net-timeout}
+{:index 40, :time 1944452119, :type :invoke, :process 8, :f :cas, :value [3 3]}
+{:index 41, :time 1946550341, :type :fail, :process 8, :f :cas, :value [3 3], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 42, :time 2083908308, :type :invoke, :process 9, :f :cas, :value [0 0]}
+{:index 43, :time 2085943447, :type :fail, :process 9, :f :cas, :value [0 0], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 44, :time 2173612621, :type :fail, :process 1, :f :read, :value nil, :error :net-timeout}
+{:index 45, :time 2218316452, :type :invoke, :process 10, :f :cas, :value [3 3]}
+{:index 46, :time 2220489724, :type :fail, :process 10, :f :cas, :value [3 3], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 47, :time 2256857244, :type :invoke, :process 0, :f :read, :value nil}
+{:index 48, :time 2258610484, :type :ok, :process 0, :f :read, :value 1}
+{:index 49, :time 2324083929, :type :invoke, :process 0, :f :read, :value nil}
+{:index 50, :time 2325813598, :type :ok, :process 0, :f :read, :value 1}
+{:index 51, :time 2370180367, :type :invoke, :process 0, :f :read, :value nil}
+{:index 52, :time 2371868282, :type :ok, :process 0, :f :read, :value 1}
+{:index 53, :time 2456640655, :type :invoke, :process 6, :f :cas, :value [1 3]}
+{:index 54, :time 2565204227, :type :invoke, :process 19, :f :write, :value 1}
+{:index 55, :time 2566133296, :type :fail, :process 5, :f :read, :value nil, :error :net-timeout}
+{:index 56, :time 2696172778, :type :invoke, :process 3, :f :read, :value nil}
+{:index 57, :time 2697867593, :type :ok, :process 3, :f :read, :value 3}
+{:index 58, :time 2784239874, :type :invoke, :process 8, :f :cas, :value [1 4]}
+{:index 59, :time 2786226986, :type :fail, :process 8, :f :cas, :value [1 4], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 60, :time 2860897218, :type :invoke, :process 5, :f :read, :value nil}
+{:index 61, :time 2937405706, :type :invoke, :process 8, :f :write, :value 4}
+{:index 62, :time 3007340113, :type :invoke, :process 9, :f :cas, :value [3 4]}
+{:index 63, :time 3009306866, :type :fail, :process 9, :f :cas, :value [3 4], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 64, :time 3172255185, :type :invoke, :process 9, :f :cas, :value [1 0]}
+{:index 65, :time 3174337739, :type :fail, :process 9, :f :cas, :value [1 0], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 66, :time 3315704313, :type :invoke, :process 9, :f :cas, :value [2 1]}
+{:index 67, :time 3317674640, :type :fail, :process 9, :f :cas, :value [2 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 68, :time 3348602173, :type :invoke, :process 10, :f :cas, :value [2 1]}
+{:index 69, :time 3350588315, :type :fail, :process 10, :f :cas, :value [2 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 70, :time 3404538991, :type :invoke, :process 0, :f :read, :value nil}
+{:index 71, :time 3456819164, :type :info, :process 6, :f :cas, :value [1 3], :error :net-timeout}
+{:index 72, :time 3553228780, :type :invoke, :process 1, :f :read, :value nil}
+{:index 73, :time 3565314571, :type :info, :process 19, :f :write, :value 1, :error :net-timeout}
+{:index 74, :time 3725151630, :type :invoke, :process 18, :f :cas, :value [3 0]}
+{:index 75, :time 3857679107, :type :invoke, :process 31, :f :write, :value 0}
+{:index 76, :time 3860981051, :type :fail, :process 5, :f :read, :value nil, :error :net-timeout}
+{:index 77, :time 3937473764, :type :info, :process 8, :f :write, :value 4, :error :net-timeout}
+{:index 78, :time 3967957300, :type :invoke, :process 2, :f :read, :value nil}
+{:index 79, :time 4111165269, :type :invoke, :process 3, :f :read, :value nil}
+{:index 80, :time 4112753925, :type :ok, :process 3, :f :read, :value 4}
+{:index 81, :time 4158568517, :type :invoke, :process 20, :f :cas, :value [2 2]}
+{:index 82, :time 4184547195, :type :invoke, :process 5, :f :read, :value nil}
+{:index 83, :time 4258055841, :type :invoke, :process 3, :f :read, :value nil}
+{:index 84, :time 4260298891, :type :ok, :process 3, :f :read, :value 4}
+{:index 85, :time 4403990572, :type :invoke, :process 9, :f :cas, :value [0 2]}
+{:index 86, :time 4405093722, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}
+{:index 87, :time 4406457692, :type :fail, :process 9, :f :cas, :value [0 2], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 88, :time 4484326869, :type :invoke, :process 0, :f :read, :value nil}
+{:index 89, :time 4553461348, :type :fail, :process 1, :f :read, :value nil, :error :net-timeout}
+{:index 90, :time 4640054980, :type :invoke, :process 9, :f :cas, :value [3 0]}
+{:index 91, :time 4641929737, :type :fail, :process 9, :f :cas, :value [3 0], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 92, :time 4725425854, :type :info, :process 18, :f :cas, :value [3 0], :error :net-timeout}
+{:index 93, :time 4782231923, :type :invoke, :process 10, :f :write, :value 4}
+{:index 94, :time 4801971880, :type :invoke, :process 1, :f :read, :value nil}
+{:index 95, :time 4850301357, :type :invoke, :process 30, :f :write, :value 1}
+{:index 96, :time 4857860148, :type :info, :process 31, :f :write, :value 0, :error :net-timeout}
+{:index 97, :time 4906672927, :type :invoke, :process 43, :f :cas, :value [1 3]}
+{:index 98, :time 4968019320, :type :fail, :process 2, :f :read, :value nil, :error :net-timeout}
+{:index 99, :time 5048614815, :type :invoke, :process 9, :f :cas, :value [1 2]}
+{:index 100, :time 5051052363, :type :fail, :process 9, :f :cas, :value [1 2], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 101, :time 5158780034, :type :info, :process 20, :f :cas, :value [2 2], :error :net-timeout}
+{:index 102, :time 5184825045, :type :fail, :process 5, :f :read, :value nil, :error :net-timeout}
+{:index 103, :time 5205330833, :type :invoke, :process 2, :f :read, :value nil}
+{:index 104, :time 5287903456, :type :invoke, :process 3, :f :read, :value nil}
+{:index 105, :time 5292094557, :type :ok, :process 3, :f :read, :value 4}
+{:index 106, :time 5475761603, :type :invoke, :process 4, :f :read, :value nil}
+{:index 107, :time 5484520690, :type :fail, :process 0, :f :read, :value nil, :error :net-timeout}
+{:index 108, :time 5640225846, :type :invoke, :process 32, :f :cas, :value [1 4]}
+{:index 109, :time 5772021202, :type :invoke, :process 9, :f :cas, :value [3 1]}
+{:index 110, :time 5774125333, :type :fail, :process 9, :f :cas, :value [3 1], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 111, :time 5782373874, :type :info, :process 10, :f :write, :value 4, :error :net-timeout}
+{:index 112, :time 5802168801, :type :fail, :process 1, :f :read, :value nil, :error :net-timeout}
+{:index 113, :time 5850775525, :type :info, :process 30, :f :write, :value 1, :error :net-timeout}
+{:index 114, :time 5906846212, :type :info, :process 43, :f :cas, :value [1 3], :error :net-timeout}
+{:index 119, :time 6205706587, :type :fail, :process 2, :f :read, :value nil, :error :net-timeout}
+{:index 123, :time 6475859130, :type :fail, :process 4, :f :read, :value nil, :error :net-timeout}
+{:index 130, :time 6640825231, :type :info, :process 32, :f :cas, :value [1 4], :error :net-timeout}

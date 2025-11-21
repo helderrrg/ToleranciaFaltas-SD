@@ -1,0 +1,62 @@
+{:index 0, :time 10062061, :type :info, :process :nemesis, :f :start-partition, :value :majority}
+{:index 2, :time 21668393, :type :info, :process :nemesis, :f :start-partition, :value [:isolated {"n5" #{"n2" "n1" "n3"}, "n4" #{"n2" "n1" "n3"}, "n0" #{"n2" "n1" "n3"}, "n2" #{"n5" "n4" "n0"}, "n1" #{"n5" "n4" "n0"}, "n3" #{"n5" "n4" "n0"}}]}
+{:index 139, :time 6864266534, :type :invoke, :process 21, :f :cas, :value [4 0]}
+{:index 140, :time 6866510555, :type :fail, :process 21, :f :cas, :value [4 0], :error [:key-does-not-exist "Key does not exist"]}
+{:index 141, :time 7040784955, :type :invoke, :process 21, :f :cas, :value [4 2]}
+{:index 142, :time 7046152742, :type :fail, :process 21, :f :cas, :value [4 2], :error [:key-does-not-exist "Key does not exist"]}
+{:index 144, :time 7151699872, :type :invoke, :process 0, :f :read, :value nil}
+{:index 145, :time 7154819965, :type :fail, :process 0, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 147, :time 7241418223, :type :invoke, :process 0, :f :read, :value nil}
+{:index 148, :time 7245095996, :type :fail, :process 0, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 149, :time 7342683798, :type :invoke, :process 46, :f :cas, :value [1 2]}
+{:index 150, :time 7348308783, :type :fail, :process 46, :f :cas, :value [1 2], :error [:key-does-not-exist "Key does not exist"]}
+{:index 151, :time 7413824706, :type :invoke, :process 0, :f :read, :value nil}
+{:index 152, :time 7416421831, :type :fail, :process 0, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 153, :time 7589197420, :type :invoke, :process 42, :f :cas, :value [0 1]}
+{:index 155, :time 7595110172, :type :fail, :process 42, :f :cas, :value [0 1], :error [:key-does-not-exist "Key does not exist"]}
+{:index 156, :time 7603982731, :type :invoke, :process 0, :f :read, :value nil}
+{:index 157, :time 7609718329, :type :fail, :process 0, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 158, :time 7733004825, :type :invoke, :process 42, :f :cas, :value [1 1]}
+{:index 159, :time 7736450412, :type :fail, :process 42, :f :cas, :value [1 1], :error [:key-does-not-exist "Key does not exist"]}
+{:index 160, :time 7877767935, :type :invoke, :process 42, :f :write, :value 2}
+{:index 161, :time 7909502898, :type :invoke, :process 3, :f :read, :value nil}
+{:index 162, :time 7911791153, :type :fail, :process 3, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 163, :time 8076260413, :type :invoke, :process 43, :f :cas, :value [0 3]}
+{:index 164, :time 8081950764, :type :fail, :process 43, :f :cas, :value [0 3], :error [:key-does-not-exist "Key does not exist"]}
+{:index 165, :time 8236033571, :type :invoke, :process 43, :f :cas, :value [2 3]}
+{:index 166, :time 8240153482, :type :fail, :process 43, :f :cas, :value [2 3], :error [:key-does-not-exist "Key does not exist"]}
+{:index 167, :time 8252247942, :type :invoke, :process 0, :f :read, :value nil}
+{:index 168, :time 8257142345, :type :ok, :process 0, :f :read, :value 2}
+{:index 169, :time 8394253007, :type :invoke, :process 0, :f :read, :value nil}
+{:index 170, :time 8399400254, :type :ok, :process 0, :f :read, :value 2}
+{:index 171, :time 8407979438, :type :invoke, :process 0, :f :read, :value nil}
+{:index 172, :time 8412356965, :type :ok, :process 0, :f :read, :value 2}
+{:index 173, :time 8459858510, :type :invoke, :process 0, :f :read, :value nil}
+{:index 174, :time 8461894903, :type :ok, :process 0, :f :read, :value 2}
+{:index 175, :time 8633234560, :type :invoke, :process 0, :f :read, :value nil}
+{:index 176, :time 8637282208, :type :ok, :process 0, :f :read, :value 2}
+{:index 177, :time 8781061717, :type :invoke, :process 11, :f :write, :value 0}
+{:index 178, :time 8803142464, :type :invoke, :process 43, :f :cas, :value [4 2]}
+{:index 179, :time 8807961486, :type :fail, :process 43, :f :cas, :value [4 2], :error [:key-does-not-exist "Key does not exist"]}
+{:index 180, :time 8845534810, :type :invoke, :process 0, :f :read, :value nil}
+{:index 181, :time 8847334503, :type :ok, :process 0, :f :read, :value 0}
+{:index 182, :time 8879177802, :type :info, :process 42, :f :write, :value 2, :error :net-timeout}
+{:index 183, :time 8942193672, :type :invoke, :process 54, :f :cas, :value [4 0]}
+{:index 184, :time 8944938206, :type :fail, :process 54, :f :cas, :value [4 0], :error [:precondition-failed "CAS pre-condition failed"]}
+{:index 185, :time 9003796452, :type :invoke, :process 54, :f :write, :value 0}
+{:index 186, :time 9193293716, :type :invoke, :process 3, :f :read, :value nil}
+{:index 187, :time 9198487905, :type :fail, :process 3, :f :read, :value nil, :error [:key-does-not-exist "Key does not exist"]}
+{:index 188, :time 9357762641, :type :invoke, :process 43, :f :cas, :value [3 1]}
+{:index 189, :time 9363311978, :type :fail, :process 43, :f :cas, :value [3 1], :error [:key-does-not-exist "Key does not exist"]}
+{:index 190, :time 9558234985, :type :invoke, :process 43, :f :cas, :value [1 2]}
+{:index 191, :time 9563017313, :type :fail, :process 43, :f :cas, :value [1 2], :error [:key-does-not-exist "Key does not exist"]}
+{:index 192, :time 9690253735, :type :invoke, :process 0, :f :read, :value nil}
+{:index 193, :time 9694814986, :type :ok, :process 0, :f :read, :value 0}
+{:index 194, :time 9783223245, :type :info, :process 11, :f :write, :value 0, :error :net-timeout}
+{:index 195, :time 9836847561, :type :invoke, :process 0, :f :read, :value nil}
+{:index 196, :time 9839017990, :type :ok, :process 0, :f :read, :value 0}
+{:index 197, :time 9881063334, :type :invoke, :process 32, :f :cas, :value [1 2]}
+{:index 198, :time 9883741627, :type :fail, :process 32, :f :cas, :value [1 2], :error [:key-does-not-exist "Key does not exist"]}
+{:index 199, :time 9890764102, :type :invoke, :process 0, :f :read, :value nil}
+{:index 200, :time 9893001273, :type :ok, :process 0, :f :read, :value 0}
+{:index 201, :time 10005073308, :type :info, :process 54, :f :write, :value 0, :error :net-timeout}

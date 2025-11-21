@@ -1,0 +1,993 @@
+<html><head><style>.ops        { position: absolute; }
+.op         { position: absolute; padding: 2px; border-radius: 2px; box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); transition: all 0.3s cubic-bezier(.25,.8,.25,1); overflow: hidden; }
+.op.invoke  { background: #eeeeee; }
+.op.ok      { background: #6DB6FE; }
+.op.info    { background: #FFAA26; }
+.op.fail    { background: #FEB5DA; }
+.op:target  { box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22); }
+</style></head><body><div><a href="/">jepsen</a> / <a href="/files/lin-kv">lin-kv</a> / <a href="/files/lin-kv/20251017T152121.416+0100">20251017T152121.416+0100</a> / <a href="/files/lin-kv/20251017T152121.416+0100/">independent</a> / <a href="/files/lin-kv/20251017T152121.416+0100/independent/"></a></div><h1>lin-kv key </h1><div class="ops"><a href="#i1"><div class="op fail" id="i1" style="width:100;left:636;top:0;height:16" title="Dur: 22 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.448Z
+
+Op:
+{:process 6
+ :type :fail
+ :f :cas
+ :index 1
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 [3 3]]}">6 cas [0 [3 3]]</div></a><a href="#i3"><div class="op fail" id="i3" style="width:100;left:106;top:32;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.481Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 3
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">1 read [0 nil]</div></a><a href="#i5"><div class="op fail" id="i5" style="width:100;left:212;top:64;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.523Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 5
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">2 read [0 nil]</div></a><a href="#i7"><div class="op fail" id="i7" style="width:100;left:318;top:96;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.557Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 7
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">3 read [0 nil]</div></a><a href="#i9"><div class="op fail" id="i9" style="width:100;left:424;top:128;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.608Z
+
+Op:
+{:process 4
+ :type :fail
+ :f :read
+ :index 9
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">4 read [0 nil]</div></a><a href="#i11"><div class="op fail" id="i11" style="width:100;left:530;top:160;height:16" title="Dur: 5 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.665Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 11
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">5 read [0 nil]</div></a><a href="#i13"><div class="op fail" id="i13" style="width:100;left:0;top:192;height:16" title="Dur: 7 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:21.852Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 13
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [0 nil]}">0 read [0 nil]</div></a><a href="#i16"><div class="op ok" id="i16" style="width:100;left:0;top:240;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.091Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 16
+ :value [0 2]}">0 read [0 nil]<br />[0 2]</div></a><a href="#i18"><div class="op fail" id="i18" style="width:100;left:954;top:272;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:22.169Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 18
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 4]]}">9 cas [0 [3 4]]</div></a><a href="#i20"><div class="op ok" id="i20" style="width:100;left:0;top:304;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.262Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 20
+ :value [0 2]}">0 read [0 nil]<br />[0 2]</div></a><a href="#i23"><div class="op ok" id="i23" style="width:100;left:0;top:352;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.393Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 23
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i25"><div class="op ok" id="i25" style="width:100;left:0;top:384;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.502Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 25
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i28"><div class="op ok" id="i28" style="width:100;left:212;top:432;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.652Z
+
+Op:
+{:process 2
+ :type :ok
+ :f :read
+ :index 28
+ :value [0 1]}">2 read [0 nil]<br />[0 1]</div></a><a href="#i30"><div class="op fail" id="i30" style="width:100;left:636;top:464;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:22.823Z
+
+Op:
+{:process 6
+ :type :fail
+ :f :cas
+ :index 30
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [4 2]]}">6 cas [0 [4 2]]</div></a><a href="#i32"><div class="op ok" id="i32" style="width:100;left:424;top:496;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:22.973Z
+
+Op:
+{:process 4
+ :type :ok
+ :f :read
+ :index 32
+ :value [0 1]}">4 read [0 nil]<br />[0 1]</div></a><a href="#i34"><div class="op info" id="i34" style="width:100;left:742;top:224;height:2992" title="Dur: 1004 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:23.007Z
+
+Op:
+{:process 7
+ :type :info
+ :f :write
+ :index 34
+ :error :net-timeout
+ :value [0 2]}">7 write [0 2]</div></a><a href="#i36"><div class="op ok" id="i36" style="width:100;left:0;top:560;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:23.021Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 36
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i38"><div class="op ok" id="i38" style="width:100;left:0;top:592;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:23.186Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 38
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i39"><div class="op info" id="i39" style="width:100;left:1166;top:336;height:2880" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:23.335Z
+
+Op:
+{:process 11
+ :type :info
+ :f :write
+ :index 39
+ :error :net-timeout
+ :value [0 1]}">11 write [0 1]</div></a><a href="#i41"><div class="op fail" id="i41" style="width:100;left:848;top:640;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:23.362Z
+
+Op:
+{:process 8
+ :type :fail
+ :f :cas
+ :index 41
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 3]]}">8 cas [0 [3 3]]</div></a><a href="#i43"><div class="op fail" id="i43" style="width:100;left:954;top:672;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:23.501Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 43
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [0 0]]}">9 cas [0 [0 0]]</div></a><a href="#i44"><div class="op fail" id="i44" style="width:100;left:106;top:416;height:288" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:23.589Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 44
+ :error :net-timeout
+ :value [0 nil]}">1 read [0 nil]</div></a><a href="#i46"><div class="op fail" id="i46" style="width:100;left:1060;top:720;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:23.636Z
+
+Op:
+{:process 10
+ :type :fail
+ :f :cas
+ :index 46
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 3]]}">10 cas [0 [3 3]]</div></a><a href="#i48"><div class="op ok" id="i48" style="width:100;left:0;top:752;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:23.674Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 48
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i50"><div class="op ok" id="i50" style="width:100;left:0;top:784;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:23.741Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 50
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i52"><div class="op ok" id="i52" style="width:100;left:0;top:816;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:23.787Z
+
+Op:
+{:process 0
+ :type :ok
+ :f :read
+ :index 52
+ :value [0 1]}">0 read [0 nil]<br />[0 1]</div></a><a href="#i55"><div class="op fail" id="i55" style="width:100;left:530;top:528;height:352" title="Dur: 999 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:23.982Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 55
+ :error :net-timeout
+ :value [0 nil]}">5 read [0 nil]</div></a><a href="#i57"><div class="op ok" id="i57" style="width:100;left:318;top:896;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:24.113Z
+
+Op:
+{:process 3
+ :type :ok
+ :f :read
+ :index 57
+ :value [0 3]}">3 read [0 nil]<br />[0 3]</div></a><a href="#i59"><div class="op fail" id="i59" style="width:100;left:848;top:928;height:16" title="Dur: 1 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:24.202Z
+
+Op:
+{:process 8
+ :type :fail
+ :f :cas
+ :index 59
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [1 4]]}">8 cas [0 [1 4]]</div></a><a href="#i63"><div class="op fail" id="i63" style="width:100;left:954;top:992;height:16" title="Dur: 1 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:24.425Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 63
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 4]]}">9 cas [0 [3 4]]</div></a><a href="#i65"><div class="op fail" id="i65" style="width:100;left:954;top:1024;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:24.590Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 65
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [1 0]]}">9 cas [0 [1 0]]</div></a><a href="#i67"><div class="op fail" id="i67" style="width:100;left:954;top:1056;height:16" title="Dur: 1 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:24.733Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 67
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [2 1]]}">9 cas [0 [2 1]]</div></a><a href="#i69"><div class="op fail" id="i69" style="width:100;left:1060;top:1088;height:16" title="Dur: 1 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:24.766Z
+
+Op:
+{:process 10
+ :type :fail
+ :f :cas
+ :index 69
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [2 1]]}">10 cas [0 [2 1]]</div></a><a href="#i71"><div class="op info" id="i71" style="width:100;left:636;top:848;height:2368" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:24.872Z
+
+Op:
+{:process 6
+ :type :info
+ :f :cas
+ :index 71
+ :error :net-timeout
+ :value [0 [1 3]]}">6 cas [0 [1 3]]</div></a><a href="#i73"><div class="op info" id="i73" style="width:100;left:1378;top:864;height:2352" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:24.981Z
+
+Op:
+{:process 19
+ :type :info
+ :f :write
+ :index 73
+ :error :net-timeout
+ :value [0 1]}">19 write [0 1]</div></a><a href="#i76"><div class="op fail" id="i76" style="width:100;left:530;top:960;height:256" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:25.276Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 76
+ :error :net-timeout
+ :value [0 nil]}">5 read [0 nil]</div></a><a href="#i77"><div class="op info" id="i77" style="width:100;left:848;top:976;height:2240" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:25.353Z
+
+Op:
+{:process 8
+ :type :info
+ :f :write
+ :index 77
+ :error :net-timeout
+ :value [0 4]}">8 write [0 4]</div></a><a href="#i80"><div class="op ok" id="i80" style="width:100;left:318;top:1264;height:16" title="Dur: 1 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:25.528Z
+
+Op:
+{:process 3
+ :type :ok
+ :f :read
+ :index 80
+ :value [0 4]}">3 read [0 nil]<br />[0 4]</div></a><a href="#i84"><div class="op ok" id="i84" style="width:100;left:318;top:1328;height:16" title="Dur: 2 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:25.676Z
+
+Op:
+{:process 3
+ :type :ok
+ :f :read
+ :index 84
+ :value [0 4]}">3 read [0 nil]<br />[0 4]</div></a><a href="#i86"><div class="op fail" id="i86" style="width:100;left:0;top:1120;height:256" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:25.821Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 86
+ :error :net-timeout
+ :value [0 nil]}">0 read [0 nil]</div></a><a href="#i87"><div class="op fail" id="i87" style="width:100;left:954;top:1360;height:32" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:25.822Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 87
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [0 2]]}">9 cas [0 [0 2]]</div></a><a href="#i89"><div class="op fail" id="i89" style="width:100;left:106;top:1152;height:272" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:25.969Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 89
+ :error :net-timeout
+ :value [0 nil]}">1 read [0 nil]</div></a><a href="#i91"><div class="op fail" id="i91" style="width:100;left:954;top:1440;height:16" title="Dur: 1 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:26.057Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 91
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 0]]}">9 cas [0 [3 0]]</div></a><a href="#i92"><div class="op info" id="i92" style="width:100;left:1272;top:1184;height:2032" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.141Z
+
+Op:
+{:process 18
+ :type :info
+ :f :cas
+ :index 92
+ :error :net-timeout
+ :value [0 [3 0]]}">18 cas [0 [3 0]]</div></a><a href="#i96"><div class="op info" id="i96" style="width:100;left:2014;top:1200;height:2016" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.273Z
+
+Op:
+{:process 31
+ :type :info
+ :f :write
+ :index 96
+ :error :net-timeout
+ :value [0 0]}">31 write [0 0]</div></a><a href="#i98"><div class="op fail" id="i98" style="width:100;left:212;top:1248;height:320" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.384Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 98
+ :error :net-timeout
+ :value [0 nil]}">2 read [0 nil]</div></a><a href="#i100"><div class="op fail" id="i100" style="width:100;left:954;top:1584;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:26.467Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 100
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [1 2]]}">9 cas [0 [1 2]]</div></a><a href="#i101"><div class="op info" id="i101" style="width:100;left:1484;top:1296;height:1920" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.574Z
+
+Op:
+{:process 20
+ :type :info
+ :f :cas
+ :index 101
+ :error :net-timeout
+ :value [0 [2 2]]}">20 cas [0 [2 2]]</div></a><a href="#i102"><div class="op fail" id="i102" style="width:100;left:530;top:1312;height:320" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.600Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 102
+ :error :net-timeout
+ :value [0 nil]}">5 read [0 nil]</div></a><a href="#i105"><div class="op ok" id="i105" style="width:100;left:318;top:1664;height:16" title="Dur: 4 ms
+Err: nil
+Wall-clock Time: 2025-10-17T14:21:26.708Z
+
+Op:
+{:process 3
+ :type :ok
+ :f :read
+ :index 105
+ :value [0 4]}">3 read [0 nil]<br />[0 4]</div></a><a href="#i107"><div class="op fail" id="i107" style="width:100;left:0;top:1408;height:304" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:26.900Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 107
+ :error :net-timeout
+ :value [0 nil]}">0 read [0 nil]</div></a><a href="#i110"><div class="op fail" id="i110" style="width:100;left:954;top:1744;height:16" title="Dur: 2 ms
+Err: [:precondition-failed &quot;CAS pre-condition failed&quot;]
+Wall-clock Time: 2025-10-17T14:21:27.190Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 110
+ :error [:precondition-failed &quot;CAS pre-condition failed&quot;]
+ :value [0 [3 1]]}">9 cas [0 [3 1]]</div></a><a href="#i111"><div class="op info" id="i111" style="width:100;left:1060;top:1488;height:1728" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.198Z
+
+Op:
+{:process 10
+ :type :info
+ :f :write
+ :index 111
+ :error :net-timeout
+ :value [0 4]}">10 write [0 4]</div></a><a href="#i112"><div class="op fail" id="i112" style="width:100;left:106;top:1504;height:288" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.218Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 112
+ :error :net-timeout
+ :value [0 nil]}">1 read [0 nil]</div></a><a href="#i113"><div class="op info" id="i113" style="width:100;left:1908;top:1520;height:1696" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.266Z
+
+Op:
+{:process 30
+ :type :info
+ :f :write
+ :index 113
+ :error :net-timeout
+ :value [0 1]}">30 write [0 1]</div></a><a href="#i114"><div class="op info" id="i114" style="width:100;left:2544;top:1552;height:1664" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.322Z
+
+Op:
+{:process 43
+ :type :info
+ :f :cas
+ :index 114
+ :error :net-timeout
+ :value [0 [1 3]]}">43 cas [0 [1 3]]</div></a><a href="#i117"><div class="op fail" id="i117" style="width:100;left:954;top:1856;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:27.563Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 117
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 [3 4]]}">9 cas [1 [3 4]]</div></a><a href="#i119"><div class="op fail" id="i119" style="width:100;left:212;top:1648;height:256" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.621Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 119
+ :error :net-timeout
+ :value [0 nil]}">2 read [0 nil]</div></a><a href="#i122"><div class="op fail" id="i122" style="width:100;left:318;top:1936;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:27.864Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 122
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i123"><div class="op fail" id="i123" style="width:100;left:424;top:1696;height:272" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:27.891Z
+
+Op:
+{:process 4
+ :type :fail
+ :f :read
+ :index 123
+ :error :net-timeout
+ :value [0 nil]}">4 read [0 nil]</div></a><a href="#i126"><div class="op fail" id="i126" style="width:100;left:318;top:2000;height:16" title="Dur: 1 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.017Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 126
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i128"><div class="op fail" id="i128" style="width:100;left:318;top:2032;height:16" title="Dur: 1 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.026Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 128
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i130"><div class="op info" id="i130" style="width:100;left:2120;top:1728;height:1488" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:28.056Z
+
+Op:
+{:process 32
+ :type :info
+ :f :cas
+ :index 130
+ :error :net-timeout
+ :value [0 [1 4]]}">32 cas [0 [1 4]]</div></a><a href="#i132"><div class="op fail" id="i132" style="width:100;left:318;top:2096;height:16" title="Dur: 3 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.149Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 132
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i135"><div class="op fail" id="i135" style="width:100;left:0;top:1840;height:320" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:28.379Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 135
+ :error :net-timeout
+ :value [1 nil]}">0 read [1 nil]</div></a><a href="#i137"><div class="op fail" id="i137" style="width:100;left:106;top:1888;height:304" title="Dur: 999 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:28.571Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 137
+ :error :net-timeout
+ :value [1 nil]}">1 read [1 nil]</div></a><a href="#i140"><div class="op fail" id="i140" style="width:100;left:318;top:2224;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.653Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 140
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i142"><div class="op fail" id="i142" style="width:100;left:318;top:2256;height:16" title="Dur: 1 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.690Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 142
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i144"><div class="op fail" id="i144" style="width:100;left:212;top:1920;height:384" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:28.765Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 144
+ :error :net-timeout
+ :value [1 nil]}">2 read [1 nil]</div></a><a href="#i147"><div class="op fail" id="i147" style="width:100;left:954;top:2336;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:28.901Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 147
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 [1 3]]}">9 cas [1 [1 3]]</div></a><a href="#i148"><div class="op info" id="i148" style="width:100;left:2438;top:1984;height:1232" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:28.953Z
+
+Op:
+{:process 42
+ :type :info
+ :f :cas
+ :index 148
+ :error :net-timeout
+ :value [1 [4 1]]}">42 cas [1 [4 1]]</div></a><a href="#i149"><div class="op info" id="i149" style="width:100;left:3074;top:2064;height:1152" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.053Z
+
+Op:
+{:process 55
+ :type :info
+ :f :cas
+ :index 149
+ :error :net-timeout
+ :value [1 [4 0]]}">55 cas [1 [4 0]]</div></a><a href="#i152"><div class="op info" id="i152" style="width:100;left:2650;top:2128;height:1088" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.314Z
+
+Op:
+{:process 44
+ :type :info
+ :f :cas
+ :index 152
+ :error :net-timeout
+ :value [1 [3 0]]}">44 cas [1 [3 0]]</div></a><a href="#i153"><div class="op fail" id="i153" style="width:100;left:530;top:2144;height:304" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.335Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 153
+ :error :net-timeout
+ :value [1 nil]}">5 read [1 nil]</div></a><a href="#i156"><div class="op fail" id="i156" style="width:100;left:318;top:2480;height:16" title="Dur: 1 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:29.369Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 156
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 nil]}">3 read [1 nil]</div></a><a href="#i158"><div class="op fail" id="i158" style="width:100;left:954;top:2512;height:16" title="Dur: 2 ms
+Err: [:key-does-not-exist &quot;Key does not exist&quot;]
+Wall-clock Time: 2025-10-17T14:21:29.448Z
+
+Op:
+{:process 9
+ :type :fail
+ :f :cas
+ :index 158
+ :error [:key-does-not-exist &quot;Key does not exist&quot;]
+ :value [1 [3 1]]}">9 cas [1 [3 1]]</div></a><a href="#i159"><div class="op fail" id="i159" style="width:100;left:0;top:2176;height:368" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.471Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 159
+ :error :net-timeout
+ :value [1 nil]}">0 read [1 nil]</div></a><a href="#i161"><div class="op fail" id="i161" style="width:100;left:106;top:2208;height:368" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.592Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 161
+ :error :net-timeout
+ :value [1 nil]}">1 read [1 nil]</div></a><a href="#i163"><div class="op info" id="i163" style="width:100;left:1696;top:2288;height:928" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.747Z
+
+Op:
+{:process 22
+ :type :info
+ :f :write
+ :index 163
+ :error :net-timeout
+ :value [1 1]}">22 write [1 1]</div></a><a href="#i164"><div class="op info" id="i164" style="width:100;left:1802;top:2320;height:896" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:29.818Z
+
+Op:
+{:process 23
+ :type :info
+ :f :cas
+ :index 164
+ :error :net-timeout
+ :value [1 [0 0]]}">23 cas [1 [0 0]]</div></a><a href="#i168"><div class="op info" id="i168" style="width:100;left:2968;top:2400;height:816" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.098Z
+
+Op:
+{:process 54
+ :type :info
+ :f :cas
+ :index 168
+ :error :net-timeout
+ :value [1 [3 0]]}">54 cas [1 [3 0]]</div></a><a href="#i171"><div class="op info" id="i171" style="width:100;left:3392;top:2416;height:800" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.266Z
+
+Op:
+{:process 67
+ :type :info
+ :f :write
+ :index 171
+ :error :net-timeout
+ :value [1 1]}">67 write [1 1]</div></a><a href="#i172"><div class="op info" id="i172" style="width:100;left:3180;top:2464;height:752" title="Dur: 999 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.341Z
+
+Op:
+{:process 56
+ :type :info
+ :f :write
+ :index 172
+ :error :net-timeout
+ :value [1 4]}">56 write [1 4]</div></a><a href="#i175"><div class="op fail" id="i175" style="width:100;left:530;top:2560;height:240" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.532Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 175
+ :error :net-timeout
+ :value [1 nil]}">5 read [1 nil]</div></a><a href="#i178"><div class="op info" id="i178" style="width:100;left:954;top:2592;height:624" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.683Z
+
+Op:
+{:process 9
+ :type :info
+ :f :write
+ :index 178
+ :error :net-timeout
+ :value [1 2]}">9 write [1 2]</div></a><a href="#i181"><div class="op info" id="i181" style="width:100;left:2226;top:2640;height:576" title="Dur: 1003 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.842Z
+
+Op:
+{:process 34
+ :type :info
+ :f :write
+ :index 181
+ :error :net-timeout
+ :value [1 1]}">34 write [1 1]</div></a><a href="#i183"><div class="op info" id="i183" style="width:100;left:2332;top:2656;height:560" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:30.880Z
+
+Op:
+{:process 35
+ :type :info
+ :f :cas
+ :index 183
+ :error :net-timeout
+ :value [1 [4 4]]}">35 cas [1 [4 4]]</div></a><a href="#i185"><div class="op fail" id="i185" style="width:100;left:0;top:2672;height:288" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.078Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 185
+ :error :net-timeout
+ :value [1 nil]}">0 read [1 nil]</div></a><a href="#i186"><div class="op fail" id="i186" style="width:100;left:106;top:2704;height:272" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.121Z
+
+Op:
+{:process 1
+ :type :fail
+ :f :read
+ :index 186
+ :error :net-timeout
+ :value [1 nil]}">1 read [1 nil]</div></a><a href="#i188"><div class="op fail" id="i188" style="width:100;left:212;top:2720;height:288" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.220Z
+
+Op:
+{:process 2
+ :type :fail
+ :f :read
+ :index 188
+ :error :net-timeout
+ :value [1 nil]}">2 read [1 nil]</div></a><a href="#i190"><div class="op fail" id="i190" style="width:100;left:318;top:2768;height:272" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.360Z
+
+Op:
+{:process 3
+ :type :fail
+ :f :read
+ :index 190
+ :error :net-timeout
+ :value [2 nil]}">3 read [2 nil]</div></a><a href="#i191"><div class="op info" id="i191" style="width:100;left:3286;top:2784;height:432" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.447Z
+
+Op:
+{:process 66
+ :type :info
+ :f :cas
+ :index 191
+ :error :net-timeout
+ :value [2 [1 0]]}">66 cas [2 [1 0]]</div></a><a href="#i192"><div class="op info" id="i192" style="width:100;left:3604;top:2816;height:400" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.555Z
+
+Op:
+{:process 79
+ :type :info
+ :f :cas
+ :index 192
+ :error :net-timeout
+ :value [2 [2 3]]}">79 cas [2 [2 3]]</div></a><a href="#i193"><div class="op fail" id="i193" style="width:100;left:424;top:2832;height:256" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.593Z
+
+Op:
+{:process 4
+ :type :fail
+ :f :read
+ :index 193
+ :error :net-timeout
+ :value [2 nil]}">4 read [2 nil]</div></a><a href="#i194"><div class="op fail" id="i194" style="width:100;left:530;top:2864;height:240" title="Dur: 1002 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.741Z
+
+Op:
+{:process 5
+ :type :fail
+ :f :read
+ :index 194
+ :error :net-timeout
+ :value [2 nil]}">5 read [2 nil]</div></a><a href="#i195"><div class="op info" id="i195" style="width:100;left:3498;top:2880;height:336" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.785Z
+
+Op:
+{:process 68
+ :type :info
+ :f :cas
+ :index 195
+ :error :net-timeout
+ :value [2 [1 1]]}">68 cas [2 [1 1]]</div></a><a href="#i196"><div class="op info" id="i196" style="width:100;left:1590;top:2912;height:304" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:31.876Z
+
+Op:
+{:process 21
+ :type :info
+ :f :cas
+ :index 196
+ :error :net-timeout
+ :value [2 [1 2]]}">21 cas [2 [1 2]]</div></a><a href="#i197"><div class="op info" id="i197" style="width:100;left:2756;top:2944;height:272" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:32.074Z
+
+Op:
+{:process 46
+ :type :info
+ :f :write
+ :index 197
+ :error :net-timeout
+ :value [2 3]}">46 write [2 3]</div></a><a href="#i198"><div class="op info" id="i198" style="width:100;left:2862;top:2992;height:224" title="Dur: 1000 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:32.199Z
+
+Op:
+{:process 47
+ :type :info
+ :f :cas
+ :index 198
+ :error :net-timeout
+ :value [2 [0 2]]}">47 cas [2 [0 2]]</div></a><a href="#i199"><div class="op fail" id="i199" style="width:100;left:0;top:3024;height:160" title="Dur: 1001 ms
+Err: :net-timeout
+Wall-clock Time: 2025-10-17T14:21:32.355Z
+
+Op:
+{:process 0
+ :type :fail
+ :f :read
+ :index 199
+ :error :net-timeout
+ :value [2 nil]}">0 read [2 nil]</div></a></div></body></html>
